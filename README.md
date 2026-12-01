@@ -2,7 +2,7 @@
 
 Carbon ink on carbonised papyrus has almost no X-ray density contrast. This repository holds seven texture
 features that locate the ink in flattened surface volumes of PHerc. Paris 4 (Scroll 1) without labels and
-without training, the code that scores them, and a 3-D viewer of whole segments.
+without training, the code that scores them, and a 3-D viewer of whole segments (direct 3D ink segmentation based on the texture descriptors).
 
 Write-up: [`docs/gradient_ink_cue.pdf`](docs/gradient_ink_cue.pdf).
 Features: [`research/directional_change/notes/features.py`](research/directional_change/notes/features.py).
