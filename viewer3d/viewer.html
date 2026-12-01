@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset='utf-8'><title>Segment 3-D viewer</title>
+<link rel='stylesheet' href='viewer.css'>
+<script type='importmap'>
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.163.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.163.0/examples/jsm/"
+} }
+</script>
+</head><body>
+<div id='panel'>
+  <div id='title'>Segment viewer</div>
+  <div class='row'><label for='seg'>Segment</label><select id='seg'></select></div>
+  <div class='row'><label for='vol'>Volume</label><select id='vol'></select></div>
+  <hr>
+  <div class='row' title='Voxels below this value (0–255, one scale per segment) are hidden'><label for='thr'>Threshold</label><input id='thr' type='range' min='0' max='255' step='1'/><span id='thrVal' class='val'></span></div>
+  <div class='row'><label for='zlo'>From layer</label><input id='zlo' type='range' min='0' step='1' value='0'/><span id='zloVal' class='val'></span></div>
+  <div class='row'><label for='zhi'>To layer</label><input id='zhi' type='range' min='0' step='1'/><span id='zhiVal' class='val'></span></div>
+  <div class='row' title='Stretch of the depth axis'><label for='zs'>Depth scale</label><input id='zs' type='range' min='1' max='12' step='0.5' value='4'/><span id='zsVal' class='val'></span></div>
+  <div class='row'><label for='ps'>Point size</label><input id='ps' type='range' min='1' max='6' step='0.5' value='2'/><span id='psVal' class='val'></span></div>
+  <hr>
+  <div id='checks' class='checks'></div>   <!-- the toggles of js/config.js -->
+  <hr>
+  <div class='row'><label>Shown</label><span id='count'></span></div>
+  <div id='note'></div>
+</div>
+<div id='map'>
+  <select id='ov'></select>
+  <select id='bx' title='size of the shown box'><option value='1'>Box 1 × 1 (4 mm)</option><option value='2'>Box 2 × 2 (8 mm)</option><option value='3'>Box 3 × 3 (12 mm)</option></select>
+  <canvas id='ovc'></canvas>
+  <div id='reg'></div>
+</div>
+<div id='busy'><div class='spin'></div><span id='busyTxt'></span><div class='bar'><i id='busyBar'></i></div></div>
+<div id='err'></div>
+<script type='module' src='js/main.js'></script>
+</body></html>

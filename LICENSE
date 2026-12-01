@@ -1,0 +1,12 @@
+Label-free texture features for ink detection in flattened CT surface volumes of PHerc. Paris 4
+Code, write-up and figures. Copyright (c) 2026 Oleksandr Korotetskyi.
+
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International Licence
+(CC BY-NC 4.0). You may copy, redistribute and adapt it for non-commercial purposes, provided that you give
+appropriate credit, link to the licence and indicate changes.
+
+Full text of the licence: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+The CT volumes, ink labels and ink predictions shown or fetched by this work are not covered by this notice. They
+belong to the EduceLab-Scrolls dataset and the Vesuvius Challenge open data (CC BY-NC 4.0 unless otherwise noted
+for specific assets; EduceLab-Scrolls data copyright EduceLab / The University of Kentucky).

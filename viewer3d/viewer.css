@@ -1,0 +1,25 @@
+html,body{margin:0;background:#111;color:#ddd;font:13px sans-serif;overflow:hidden}
+#panel{position:absolute;top:8px;left:8px;padding:10px 12px 9px;background:#000c;border-radius:6px;z-index:10;width:316px;font-variant-numeric:tabular-nums}
+#panel .row{display:flex;align-items:center;gap:8px;height:24px;white-space:nowrap}
+#panel label{flex:0 0 72px;color:#9a9a9a;overflow:hidden;text-overflow:ellipsis}
+#panel input[type=range],#panel select{flex:1;min-width:0;margin:0}
+#panel select{background:#1c1c1f;color:#ddd;border:1px solid #333;border-radius:4px;padding:2px 4px;font:inherit;text-overflow:ellipsis}
+#panel .val{flex:0 0 38px;text-align:right;color:#ccc}
+#panel hr{border:0;border-top:1px solid #2a2a2e;margin:6px 0}
+#panel .checks{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
+#panel .checks label{display:flex;align-items:center;gap:6px;height:22px;color:#ddd;white-space:nowrap;cursor:pointer}
+#panel .checks input{margin:0}
+#title{font-weight:600;letter-spacing:.02em;margin-bottom:4px}
+#note{margin-top:6px;color:#8a8a8a;font-size:11px;height:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#count{flex:1;color:#ccc;overflow:hidden;text-overflow:ellipsis}
+#map{position:absolute;bottom:8px;left:8px;padding:8px;background:#000b;border-radius:6px;z-index:10}
+#map canvas{display:block;cursor:crosshair;margin-top:6px}
+#map select{background:#1c1c1f;color:#ddd;border:1px solid #333;border-radius:4px;padding:2px 4px;font:inherit}
+#reg{margin-top:6px;color:#9a9a9a;font-size:11px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#busy{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:none;align-items:center;gap:10px;padding:10px 14px;background:#000c;border-radius:6px;z-index:9;white-space:nowrap;font-variant-numeric:tabular-nums}
+#busy .spin{width:16px;height:16px;border:2px solid #555;border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
+#busy .bar{width:120px;height:4px;background:#333;border-radius:2px;overflow:hidden}
+#busy .bar i{display:block;height:100%;width:0;background:#7fd1b0;transition:width .2s}
+@keyframes spin{to{transform:rotate(360deg)}}
+#err{position:absolute;top:8px;right:8px;padding:6px 9px;background:#600d;color:#fee;border-radius:4px;z-index:10;display:none;max-width:80vw}
+canvas{display:block}

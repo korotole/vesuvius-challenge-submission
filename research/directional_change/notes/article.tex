@@ -1,0 +1,542 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,multirow}
+\usepackage[section]{placeins}
+\usepackage{float}
+\usepackage{wrapfig}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\newcommand{\fig}{fig}
+\newcommand{\um}{\,\ensuremath{\mu}m}
+\makeatletter\let\tabinput\@@input\makeatother   % expandable \input for table rows
+% names of the features (change here only)
+\newcommand{\FBX}{\mathcal{X}}             % the face-band exceedance read (no acronym)
+\newcommand{\SAXM}{SPEX}                  % speck-pocket exceedance
+\newcommand{\SAXMp}{SPEX$^{+}$}
+\newcommand{\SAXMm}{SPEX$^{-}$}
+\newcommand{\SAXG}{GREX}                  % gradient exceedance
+\newcommand{\SAXJ}{IGREX}                 % isotropic gradient exceedance
+\newcommand{\SAXL}{LEX}                   % Laws exceedance
+\newcommand{\GRMS}{GRMS}                  % gradient root mean square at the strongest layers
+% texts that depend on runs still in progress
+\newcommand{\DEPTHPEAK}{For all six features the best centre lies between the face and $24\mu$m past it in every segment ($8\mu$m in five of eight for \SAXM, six of eight for \SAXG).}
+\title{Label-free texture features for ink detection in flattened CT surface volumes of PHerc.~Paris~4}
+\author{Oleksandr Korotetskyi$^{1}$ \and Michal Haindl$^{2}$}
+\date{\small $^{1}$Faculty of Information Technology, Czech Technical University in Prague, Th\'akurova 9, 160~00 Prague~6, Czech Republic, \texttt{korotole@cvut.cz}\\[2pt]
+$^{2}$Institute of Information Theory and Automation, Czech Academy of Sciences, Pod Vod\'arenskou v\v{e}\v{z}\'i 4, 182~08 Prague~8, Czech Republic, \texttt{haindl@utia.cas.cz}\\[6pt]
+\normalsize 30 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Carbon ink on carbonised papyrus usually has almost no X-ray density contrast, and the neural networks that detect it still lack explainability.
+We show that several texture features, extracted without labels or training, can spot this nearly contrast-free ink in flattened surface volumes of PHerc.~Paris~4 from the EduceLab-Scrolls and Vesuvius Challenge open data:
+the speck--pocket feature, which counts small bright and dark spots at the written face of the papyrus;
+the gradient feature, which counts the steepest intensity changes there;
+the isotropic gradient feature, which counts where the intensity changes in every direction;
+Laws masks, a classical filter bank read in the same way;
+and the gradient energy at its strongest layers, which needs no surface.
+Against human ink labels on $80$ tiles of eight segments they reach a mean area under the receiver operating characteristic curve (AUC) of $0.68$--$0.79$, and on nine whole segments they agree with the community ink prediction at $0.60$--$0.69$.
+The maps locate inked areas at a scale of a few hundred micrometres, revealing parts and silhouettes of letters.
+On three labelled tiles of a second scroll, PHerc.~0009B, the same settings score lower, so the operator size, the percentile and the depth have to be chosen for each scroll.
+By naming a texture, a depth and a statistic that carry the ink signal, these findings contribute to the explainability of ink-detection networks.
+\end{abstract}
+
+\section{Introduction}
+The ink of the Herculaneum papyri is carbon-based and its X-ray attenuation is close to that of the carbonised papyrus, so the text is not visible as a density difference in conventional X-ray computed tomography (CT)~\cite{parker2019,parsons2023}.
+Scanning electron microscopy of a papyrus phantom coated with carbon ink showed that the ink-coated surface carries crack lines~\cite{parker2019}.
+In 2023 a cracked surface texture, named \emph{crackle}, was found by eye in flattened surface volumes of a closed scroll and led to the first letters read from one~\cite{crackle}.
+Since then ink has been recovered mostly with networks trained on fragment photographs or on pseudo-labels~\cite{parsons2023,openproblems}. The cues these networks use are not specified.
+The Vesuvius Challenge names this among its open problems: a model that fails on a new scroll ``may not be exploiting the right features'', and sometimes there is no explanation~\cite{openproblems}.
+Optical profilometry of opened fragments showed that surface topography alone carries a usable ink signal for a learned model~\cite{angelotti2026topo}. In a high-resolution scan of the scroll PHerc.~Paris~4 (\emph{Papyrus Herculanensis} Paris~4, Scroll~1 of the Vesuvius Challenge) at the beamline BM18 of the European Synchrotron Radiation Facility the ink is reported to be directly visible in the tomographic volume~\cite{angelotti2026unwrap}.
+
+This article asks how much of the ink signal of PHerc.~Paris~4 a specified texture feature can capture without labels, and what such a feature has to measure.
+We contribute one read, which we call the \emph{face-band exceedance}: the share of extreme values of a local amplitude operator, weighted in depth around the written surface.
+We apply it to four operators: the amplitude of small bright and dark spots, the steepness of intensity changes, the part of that steepness without a preferred direction, and Laws masks.
+We also report the plain gradient energy taken at its strongest depth, which needs no surface and overlaps least with the other maps.
+All operators are classical: morphological top-hats~\cite{serra1982,meyer1979}, the gradient and the structure tensor~\cite{forstner1987,bigun1987}, and Laws masks~\cite{laws1980}.
+To our knowledge, reading them in this way is new.
+We test each step of the read on human ink labels of PHerc.~Paris~4.
+A second scroll, PHerc.~0009B, enters in two places.
+Three of its labelled tiles show which settings carry over and which do not (Section~\ref{sec:discussion}), and the maps of five of its segments are shown without scores (Appendix~\ref{app:other}).
+All scores characterise an association between texture and ink within one scroll.
+
+\section{Data}\label{sec:data}
+\textbf{Surface volumes.} A \emph{segment} is a piece of a papyrus sheet traced in the CT scan and flattened; its \emph{surface volume} is a stack of layers sampled along the normal of the sheet, so that a layer is an image of the sheet at one depth.
+The open data hold each surface volume as a multi-resolution pyramid (OME-Zarr)\footnote{\raggedright Surface volumes: \url{s3://vesuvius-challenge-open-data/PHercParis4/segments/<segment>/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr}, with \texttt{<segment>} one of the nine segment numbers of Table~\ref{tab:seg}. The bucket can be browsed at \url{https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/index.html}.}. Level~0 is the scan raster of $2.4\mu$m and each further level halves the in-plane sampling.
+
+\textbf{Human-labelled tiles.} The ink labels are the \texttt{inklabels} and \texttt{supervision} rasters published with the segments of PHerc.~Paris~4\footnote{\raggedright Ink labels: \url{s3://vesuvius-challenge-open-data/PHercParis4/segments/<segment>/ink-labels/2.4um-volume-20260411134726/20260918/}.}; \texttt{supervision} marks the area in which the annotators decided between ink and no ink; everything outside it is unlabelled and not scored.
+Tiles of $1688\times1688$\,px at the $2.4\mu$m scan raster ($4.05$\,mm) cover the supervised area greedily without overlap: $8$ segments, $10$ tiles each ($80$ tiles; mean ink share of the scored area $0.27$).
+The surface volume ($109$ layers) is read from level~1 of the pyramid and area-resampled to $7.91\mu$m in-plane and in depth ($33\times512\times512$ voxels per tile).
+Labels and volume are used as published, with no registration offset (a cross-correlation check within $\pm190\mu$m found no shift).
+For the resolution check the $80$ tiles were also read at $4.8\mu$m and at $2.4\mu$m.
+
+\textbf{Whole segments.} Nine segments at $7.91\mu$m ($33$ layers): the eight labelled ones, 20230702185753, 20230929220926, 20231007101619, 20231012184424, 20231016151002, 20231031143852, 20231106155351 and 20231210121321, and segment 20231221180251, each with a community ink prediction (the ink-detection image published by the Vesuvius Challenge, an 8-bit map with ink bright)\footnote{\raggedright Predictions: \url{s3://vesuvius-challenge-open-data/PHercParis4/segments/<segment>/ink-detection/PHercParis4-<segment>-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif}.}.
+The prediction is a network output, so whole-segment scores measure agreement with a network.
+
+\textbf{A second scroll.} PHerc.~0009B was scanned at $2.4\mu$m like PHerc.~Paris~4, and its segments are published in the same form\footnote{\raggedright PHerc.~0009B: \url{s3://vesuvius-challenge-open-data/PHerc0009B/segments/<segment>/}, surface volumes \texttt{2.401um-0.35m-77keV-volume-20250820154339.zarr}.}.
+Three human-labelled tiles of its segment 20250919125754, cut and resampled like the tiles above, are used in the Discussion.
+Five further segments, 20250510172639, 20250919123506, 20250919124722, 20250919131642 and 20250919133208, are prepared like the whole segments above and shown in Appendix~\ref{app:other}.
+
+\textbf{Sources and licence.} Data used in the preparation of this article were obtained from the EduceLab-Scrolls dataset~\cite{parsons2023} and from the Vesuvius Challenge open data~\cite{vcdata}, as listed in the footnotes above.
+The data are licensed CC~BY-NC~4.0~\cite{ccbync} unless otherwise noted for specific assets; the EduceLab-Scrolls data are copyrighted by EduceLab / The University of Kentucky.
+The figures of this article show these data and carry the same licence.
+
+\section{Method}
+We first locate the written face of the sheet in the surface volume (Section~\ref{sec:face}). We then apply an operator to each layer and count the pixels where its output is unusually high near that face (Section~\ref{sec:read}). Section~\ref{sec:ops} defines the operators, Section~\ref{sec:scoring} describes how we score the resulting maps, and Section~\ref{sec:settings} lists the settings. We give all sizes in micrometres, so the same settings apply at every sampling.
+
+\subsection{The written face}\label{sec:face}
+Papyrus is denser than what lies next to it, so along the depth axis of a surface volume the intensity rises where the sheet begins and falls where it ends.
+We call the side where the intensity falls the \emph{written face}, because the ink signal peaks there or just past it in all eight labelled segments (Section~\ref{sec:depth}).
+It is located in three steps (Fig.~\ref{fig:face}).
+First, the whole volume is smoothed with a three-dimensional Gaussian of standard deviation $7.9\mu$m, one voxel at the working raster, which removes voxel noise.
+Second, for every column $(x,y)$ we take the layer at which the smoothed intensity falls most steeply with depth, and refine it to a fraction of a layer with a parabola through the fall at that layer and its two neighbours.
+Third, this per-column depth is noisy and often jumps to another sheet, so it is averaged in cells of $63\mu$m, the cells are passed through a $7\times7$ median ($0.45$\,mm), and the result is interpolated back to every column and rounded to a layer.
+This gives the face depth $\ell(x,y)$, which follows the waviness of the sheet.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{\fig/fig_face.pdf}
+\caption{Locating the written face on tile 20230702185753/t01. (a) Intensity along depth in one column, before and after the Gaussian smoothing. (b) How much the smoothed intensity falls from one layer to the next (positive: falling). Orange: the layer of the strongest fall, taken as the face in this column. Green: the depth weight $w_z$ of Eq.~\ref{eq:sax}, drawn at arbitrary height, centred $8\mu$m (one layer) past the face. (c) Per-column fall depth over the tile and (d) the face depth $\ell(x,y)$ after the cell average and median; dotted: the row of (e). (e) Cross-section (depth $\times$ x) through that row with the per-column fall depth (orange), the face $\ell$ (white) and the depth weight (green, centre $\pm\sigma_z$); dotted: the column of (a) and (b); black bars above: labelled ink.}
+\label{fig:face}
+\end{figure}
+
+\subsection{The face-band exceedance read}\label{sec:read}
+Let $I_z$ be layer $z$ of the volume, $z=1,\dots,D$ with $D$ the number of layers, and $A$ an operator that turns a layer into a non-negative amplitude image.
+An \emph{event} is a pixel where the amplitude exceeds the $q$-th percentile $\tau_z$ of that layer,
+\begin{equation}
+E_z(x,y) = \bigl[\,A(I_z)(x,y) > \tau_z\,\bigr], \qquad \tau_z = \mathrm{percentile}_q\bigl(A(I_z)\bigr),\quad q = 97,
+\end{equation}
+where $[\cdot]$ is $1$ if the condition holds and $0$ otherwise. The face-band exceedance $\FBX[A]$ of $A$ is the share of events in depth around the face,
+\begin{equation}
+\FBX[A] \;=\; g * b * \frac{\sum_z w_z\,E_z}{\sum_z w_z},
+\qquad w_z(x,y) = \exp\!\Bigl(-\frac{\bigl(z\,\Delta - \ell(x,y)\,\Delta - \delta\bigr)^2}{2\sigma_z^2}\Bigr),
+\label{eq:sax}
+\end{equation}
+with $w_z$ a normal depth weight, $\Delta$ the layer pitch, $\delta=8\mu$m (the weight is centred $8\mu$m past the face), $\sigma_z=20\mu$m, $b$ a box of side $324\mu$m, $g$ a Gaussian of standard deviation $95\mu$m and $*$ the in-plane convolution (Fig.~\ref{fig:face}e).
+The percentile is computed over the pixels of a layer that lie inside the segment, within one tile ($4$\,mm) or, for whole segments, within one block of $8$\,mm.
+Each event counts once whatever its amplitude, so a single dense grain has little influence.
+A change of gain or offset of the CT intensity leaves the events unchanged.
+The depth weight is fixed by the face, so the result is independent of the number of layers in the volume.
+
+\subsection{Operators}\label{sec:ops}
+Five operators are read in this article (Fig.~\ref{fig:ops}).
+Four of them enter Eq.~\ref{eq:sax} as the amplitude $A$; the fifth, \GRMS, is an energy read without a surface.
+We group the four into three operator families: \emph{morphological} (\SAXM\ with its polarities \SAXMp\ and \SAXMm), \emph{gradient} (\SAXG\ and \SAXJ) and \emph{Laws masks} (\SAXL).
+
+Throughout, $I$ is one layer, $u$ and $x$ are in-plane positions, $g_s(u) = (2\pi s^2)^{-1}\exp(-|u|^2/2s^2)$ is a Gaussian of standard deviation $s$, $I_\sigma = g_\sigma * I$ is the smoothed layer and $\nabla = (\partial_x,\partial_y)$ the in-plane gradient.
+
+\subsubsection{\SAXM: speck--pocket exceedance}
+Let $B_r = \{u : |u|\le r\}$ be a disk of radius $r=16\mu$m.
+Grey-level erosion, dilation, opening and closing~\cite{serra1982} are
+\begin{equation}
+(I\ominus B_r)(x) = \min_{u\in B_r} I(x+u),\quad
+(I\oplus B_r)(x) = \max_{u\in B_r} I(x+u),\quad
+I\circ B_r = (I\ominus B_r)\oplus B_r,\quad
+I\bullet B_r = (I\oplus B_r)\ominus B_r .
+\end{equation}
+The white and black top-hats~\cite{meyer1979} keep what the opening and the closing remove,
+\begin{equation}
+W = I - (I\circ B_r), \qquad K = (I\bullet B_r) - I, \qquad A_{\mathrm{M}} = W + K = (I\bullet B_r) - (I\circ B_r).
+\end{equation}
+$W$ is large on bright specks narrower than the disk and $K$ on dark pockets, so the morphological contrast $A_{\mathrm{M}}$ is the amplitude of every small feature, bright or dark.
+The features are
+\begin{equation}
+\mathrm{\SAXM} = \FBX[A_{\mathrm{M}}], \qquad \mathrm{SPEX}^{+} = \FBX[W], \qquad \mathrm{SPEX}^{-} = \FBX[K].
+\end{equation}
+\SAXM\ is one feature with a size $r$ and a polarity: \SAXMp\ takes bright specks alone and \SAXMm\ dark pockets alone.
+
+\subsubsection{\SAXG: gradient exceedance}
+The operator is the magnitude of the in-plane gradient of the smoothed layer, with $\sigma=4\mu$m,
+\begin{equation}
+A_{\mathrm{G}} = |\nabla I_\sigma| = \sqrt{(\partial_x I_\sigma)^2 + (\partial_y I_\sigma)^2}, \qquad \mathrm{\SAXG} = \FBX[A_{\mathrm{G}}].
+\end{equation}
+At $7.91\mu$m this scale is half a pixel, the finest the raster supports. At $4.8$ and $2.4\mu$m it is resolved.
+$A_{\mathrm{G}}$ is the small-disk end of the morphological family: $(I\oplus B_\rho) - (I\ominus B_\rho)$ tends to $2\rho\,|\nabla I|$ as $\rho\to0$.
+
+\subsubsection{\SAXJ: isotropic gradient exceedance}
+The structure tensor~\cite{forstner1987,bigun1987} averages the outer product of the gradient in a Gaussian window of standard deviation $w$,
+\begin{equation}
+J = g_w * \begin{pmatrix} (\partial_x I_\sigma)^2 & \partial_x I_\sigma\,\partial_y I_\sigma\\ \partial_x I_\sigma\,\partial_y I_\sigma & (\partial_y I_\sigma)^2 \end{pmatrix}
+= \begin{pmatrix} J_{xx} & J_{xy}\\ J_{xy} & J_{yy}\end{pmatrix},
+\qquad
+\lambda_{1,2} = \tfrac12\Bigl(J_{xx}+J_{yy} \pm \sqrt{(J_{xx}-J_{yy})^2 + 4J_{xy}^2}\Bigr).
+\end{equation}
+The larger eigenvalue $\lambda_1$ is the gradient energy along the dominant orientation and $\lambda_2$ the energy across it.
+With $w=32\mu$m,
+\begin{equation}
+A_{\mathrm{J}} = \sqrt{\lambda_2}, \qquad \mathrm{\SAXJ} = \FBX[A_{\mathrm{J}}],
+\end{equation}
+which tests whether the ink texture is isotropic.
+The coherence $(\lambda_1-\lambda_2)/(\lambda_1+\lambda_2)$ is used in Section~\ref{sec:abl}.
+
+\subsubsection{\SAXL: Laws exceedance}\label{sec:lexdef}
+Laws' three masks of length $3$, Level $L_3=(1,2,1)$, Edge $E_3=(-1,0,1)$ and Spot $S_3=(-1,2,-1)$~\cite{laws1980}, give $27$ separable three-dimensional masks as outer products,
+\begin{equation}
+M_{abc} = a\otimes b\otimes c, \qquad a,b,c\in\{L_3,E_3,S_3\},
+\end{equation}
+with $a$ along $x$, $b$ along $y$ and $c$ along depth.
+$M_{L_3L_3L_3}$ is a weighted local mean and is left out; the other $26$ masks, indexed by $m$, sum to zero, so a constant offset of the intensity does not change their responses.
+The $12$ masks without an $L_3$ factor along $x$ or $y$ are band-pass along both in-plane axes.
+Let $\tilde V$ be the volume averaged by $2$ in-plane and $R_m = \tilde V \star M_m$ its response, with $\star$ the three-dimensional convolution with reflected borders.
+Events are taken per mask and layer, their local share $S_m$ in a box $N$ of $9\times9\times3$ voxels, and the shares of the $26$ masks are summed and read as in Eq.~\ref{eq:sax}:
+\begin{equation}
+E^m_z = \bigl[\,|R_m|_z > \mathrm{percentile}_{97}(|R_m|_z)\,\bigr], \qquad
+S_m(\mathbf{v}) = \frac{1}{|N|}\sum_{\mathbf{v}'\in N(\mathbf{v})} E^m(\mathbf{v}'), \qquad
+\mathrm{\SAXL} = g * b * \frac{\sum_z w_z \sum_{m} S_{m,z}}{\sum_z w_z}.
+\end{equation}
+The Laws texture energy (LTE) of the ablation (Section~\ref{sec:abl}) is the usual box mean of the absolute responses, summed over the masks,
+\begin{equation}
+\mathrm{LTE}(\mathbf{v}) = \sum_{m} \frac{1}{|N|}\sum_{\mathbf{v}'\in N(\mathbf{v})}\bigl|R_m(\mathbf{v}')\bigr| . \label{eq:lte}
+\end{equation}
+
+\subsubsection{\GRMS: gradient root mean square}
+The local root-mean-square gradient of a layer is the square root of the trace of the structure tensor with a window of $w=160\mu$m,
+\begin{equation}
+G_z = \sqrt{g_w * |\nabla I_{z,\sigma}|^2} = \sqrt{J_{xx}+J_{yy}}, \qquad
+\mathrm{\GRMS}(x,y) = \frac13\sum_{k=1}^{3} G_{(k)}(x,y),
+\end{equation}
+where $G_{(1)}\ge G_{(2)}\ge\dots$ are the values $G_z(x,y)$ of a column sorted over its layers ($33$ at $7.91\mu$m; the three largest need not be adjacent).
+\GRMS\ uses the same gradient as \SAXG\ with a different read: the mean energy in a smooth window, taken at the strongest depth.
+It was the first cue of this study and needs no surface estimate, so we use it as the reference of the ablation and as a complementary map (Section~\ref{sec:reveal}).
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{\fig/fig_operators.pdf}
+\caption{The operators on tile 20230702185753/t01. Top: the output of each operator on the layer one step past the median face depth. Middle: its events, the pixels above the layer's $97$th percentile; for \SAXL\ the number of masks with an event. \GRMS\ has no events, and its place shows the ink label. Bottom: the resulting map, scaled to its 1st--99th percentile, with the tile AUC. First column: the layer, and the mean and the maximum of the intensity over depth, in which the ink has no contrast. Orange: outline of the ink label.}
+\label{fig:ops}
+\end{figure}
+
+\subsection{Scoring}\label{sec:scoring}
+Every map is compared with a reference, the human ink label on tiles or the community prediction on whole segments, and the result is checked against a null of shifted labels (Fig.~\ref{fig:scoring}).
+
+\textbf{Score.} We score a map by the area under the receiver operating characteristic curve (AUC) against the ink label (tiles) or the prediction $>127$ (segments): the probability that a random ink pixel has a higher map value than a random papyrus pixel, $0.5$ for an uninformative map. The polarity is fixed (higher map value = ink); on tiles the per-tile AUC is averaged over tiles.
+A band of $32\mu$m on both sides of every label edge is excluded.
+For a binary map we also give the Matthews correlation coefficient (MCC) at the Otsu threshold of the map (the threshold that best splits the histogram of the map into two classes; no labels) and at the best threshold (an oracle value, for reference only).
+
+\textbf{Shifted-label null.} A smooth map can score far from $0.5$ against a blob-like label by chance.
+For each tile the label and its scoring mask are shifted inside the tile, with wrap-around, by $99$ random vectors of length $1$--$2$\,mm (seed fixed per tile). The Monte Carlo $p$-value is $(1+n)/100$, with $n$ the number of shifted labels whose AUC is at least the AUC of the true label, and its two-sided version uses $|\mathrm{AUC}-0.5|$.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.8\linewidth]{\fig/fig_scoring.pdf}
+\caption{Scoring on one tile (20230702185753/t01, \SAXM). (a) Map and label outline. (b) Otsu cut: ink found (white), missed (blue), papyrus marked as ink (red). (c) Map values of ink and papyrus; dashed: Otsu threshold. (d) AUC against $99$ shifted labels (grey) and the true label (orange).}
+\label{fig:scoring}
+\end{figure}
+
+\subsection{Settings}\label{sec:settings}
+We fixed the settings once and use them for all tiles, segments and samplings. Section~\ref{sec:depends} shows how the score changes when one of them moves.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Disk radius of \SAXM, $r=16\mu$m.} The features that carry the ink signal are narrower than about $30\mu$m. Larger disks also pass papyrus grains, and the score falls (Section~\ref{sec:depth}).
+\item \emph{Percentile, $q=97$.} One pixel in $33$ of a layer counts as an event. The score is flat between the $96$th and the $99$th percentile.
+\item \emph{Depth weight, $\delta=8\mu$m and $\sigma_z=20\mu$m.} The ink signal peaks about $8\mu$m past the face and spans about $60\mu$m of depth.
+\item \emph{Pooling, a $324\mu$m box and a $95\mu$m Gaussian.} A few hundred micrometres hold enough events for a stable share. Wider pooling scores slightly higher and blurs the map.
+\item \emph{Face smoothing, $0.45$\,mm.} Smoothing over $0.2$ to $1$\,mm removes jumps of the face to another sheet, with the same score.
+\item \emph{Derivative scale of \SAXG, $\sigma=4\mu$m.} This is the finest scale the $7.91\mu$m raster supports, and coarser scales score lower.
+\item \emph{\GRMS, $\sigma=4\mu$m, window $160\mu$m, three strongest layers.} The window spans several fibres, and the strongest layers need no surface.
+\end{itemize}
+The disk radius, the percentile and the depth weight were chosen on the $80$ labelled tiles, with one $q$, $\delta$ and $\sigma_z$ for all operators.
+With size and percentile chosen on seven segments and scored on the eighth, \SAXM\ reaches $0.796$ and \SAXG\ $0.762$, against $0.793$ and $0.761$.
+
+\section{Results}\label{sec:results}
+We first score the features against human ink labels on $80$ tiles and against the community prediction on nine whole segments.
+We then test what the result depends on and what each feature reveals.
+
+\subsection{Human-labelled tiles}
+All features read at the face separate ink from papyrus (Table~\ref{tab:s1}, Fig.~\ref{fig:box}a).
+Tiles of one segment are not independent, so we bootstrap over the eight segments. Every interval stays above $0.5$.
+The Otsu threshold needs no labels, and its MCC is close to that of the oracle threshold.
+Against shifted copies of the label (Section~\ref{sec:scoring}) \SAXM\ has $p\le0.05$ on $89\,\%$ of the tiles.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\caption{$80$ tiles at $7.91\mu$m, against human labels. Interval: $95\,\%$ bootstrap interval of the mean per-tile AUC, resampling the eight segments and then their tiles. Interior: ink eroded by $63\mu$m, papyrus at least $127\mu$m from ink. MCC: mean per tile at the Otsu threshold (no labels) and at the oracle threshold.}
+\label{tab:s1}
+\begin{tabular}{l c c c c c c}
+\toprule
+ & AUC & interval & tiles $>0.5$ & interior & MCC, Otsu & MCC, oracle\\
+\midrule
+\SAXM   & \textbf{0.793} & 0.75--0.83 & 0.99 & 0.809 & 0.42 & 0.45\\
+\quad\SAXMp  & 0.786 & 0.74--0.82 & 0.99 & 0.801 & 0.41 & 0.44\\
+\quad\SAXMm  & 0.731 & 0.69--0.77 & 0.96 & 0.745 & 0.31 & 0.36\\
+\SAXG   & 0.761 & 0.71--0.81 & 0.97 & 0.775 & 0.37 & 0.41\\
+\SAXJ   & 0.745 & 0.70--0.79 & 0.96 & 0.759 & 0.33 & 0.38\\
+\midrule
+\SAXL   & 0.776 & 0.73--0.82 & 0.99 & 0.791 & 0.40 & 0.43\\
+\midrule
+\GRMS{} (no surface) & 0.676 & 0.65--0.71 & 0.95 & 0.686 & 0.23 & 0.28\\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+The same holds in each of the eight segments (Table~\ref{tab:s1seg}, Fig.~\ref{fig:box}b).
+\SAXM\ is above \SAXG\ in all eight, by $0.032$ on average, and \SAXMp\ is above \SAXMm\ in all eight, by $0.054$.
+
+\begin{table}[!tp]\centering\footnotesize\setlength{\tabcolsep}{0pt}
+\caption{The eight labelled segments at $7.91\mu$m, against human labels: mean over the ten tiles of each segment, AUC and MCC at the Otsu threshold. Colour: viridis, scaled within each block.}
+\label{tab:s1seg}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}} l ccccccc c ccccccc}
+\toprule
+ & \multicolumn{7}{c}{AUC} & & \multicolumn{7}{c}{MCC, Otsu}\\
+\cmidrule{2-8}\cmidrule{10-16}
+segment & \SAXM & \SAXMp & \SAXMm & \SAXG & \SAXJ & \SAXL & \GRMS{} & & \SAXM & \SAXMp & \SAXMm & \SAXG & \SAXJ & \SAXL & \GRMS{}\\
+\midrule
+\tabinput \fig/tiletable.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{\fig/fig_box.pdf}
+\caption{Per-tile AUC against human labels. (a) Boxes: quartiles; whiskers: the furthest tile within $1.5$ box heights; dots: all tiles. (b) Mean over all ten labelled tiles of each segment. The dotted line is chance.}
+\label{fig:box}
+\end{figure}
+\FloatBarrier
+
+\begin{wrapfigure}[16]{l}{0.4\linewidth}\centering
+\vspace{-8pt}
+\includegraphics[width=\linewidth]{\fig/fig_corr.pdf}
+\caption{Correlation of the maps of the seven features inside the supervised area, mean over the $80$ labelled tiles.}
+\label{fig:corr}
+\end{wrapfigure}
+The maps are bright along the strokes and look alike across the three operator families (Fig.~\ref{fig:tiles}).
+Their correlation is high within the features read at the face, and \GRMS{} stands apart from all of them (Fig.~\ref{fig:corr}).
+In the colour composite of the same figure the strokes come out white, where \SAXM, \SAXJ\ and \SAXL\ agree.
+
+\emph{Stroke interiors.} We checked whether the maps mark the strokes or only their outlines.
+We shrank the ink label inward by $0$, $63$, $127$ and $190\mu$m, which leaves $100$, $82$, $61$ and $42\,\%$ of the ink pixels in all $80$ tiles, and kept papyrus at least $127\mu$m from ink.
+If the maps marked only outlines, the AUC would fall.
+The AUC of \SAXM\ rises from $0.790$ to $0.809$, $0.824$ and $0.837$, and that of \SAXG\ from $0.759$ to $0.801$.
+Part of this rise may come from the label, which is least certain at its edge.
+The pooling of Eq.~\ref{eq:sax} is also wider than the largest erosion, so signal from the edge can reach the core.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{\fig/fig_tiles.pdf}
+\caption{The eight labelled segments, from each the tile with the most supervised ink (no selection on scores). Rows: ink label (white ink, black papyrus, grey unsupervised); mean and maximum of the CT intensity over depth; the seven maps (number: tile AUC); a colour composite, red \SAXM, green \SAXJ, blue \SAXL. Everything but the label is scaled to its 1st--99th percentile; orange: label outline. For the composite we took one map from each of three families (Section~\ref{sec:ops}, with \GRMS{} counted as a fourth) and kept the triple whose channel sum has the highest mean AUC on the $80$ tiles ($0.785$).}
+\label{fig:tiles}
+\end{figure}
+
+\subsection{Whole segments}\label{sec:whole}
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{0pt}
+\caption{Whole segments at $7.91\mu$m against the community prediction ($>127$ = ink) inside the segment mask eroded by $316\mu$m: AUC, and MCC at the Otsu threshold of the map. Ink: share of the scored area that the prediction marks as ink. Colour: viridis, scaled within each block.}
+\label{tab:seg}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}} l c ccccccc c ccccccc}
+\toprule
+ & & \multicolumn{7}{c}{AUC} & & \multicolumn{7}{c}{MCC, Otsu}\\
+\cmidrule{3-9}\cmidrule{11-17}
+segment & ink & \SAXM & \SAXMp & \SAXMm & \SAXG & \SAXJ & \SAXL & \GRMS{} & & \SAXM & \SAXMp & \SAXMm & \SAXG & \SAXJ & \SAXL & \GRMS{}\\
+\midrule
+\tabinput \fig/segtable.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The ranking of the features holds on whole segments (Table~\ref{tab:seg}).
+The scores are lower than against human labels, because the scored area includes large unwritten and damaged parts and the reference is a network output.
+In the colour composites of Appendix~\ref{app:segments} (red \SAXM, green \SAXL, blue \GRMS) the written lines appear yellow to white, where \SAXM\ and \SAXL\ agree, on a blue ground of texture to which only \GRMS{} responds.
+Parts of single letters can be followed, and the text as a whole remains illegible.
+
+\subsection{What the result depends on}\label{sec:depends}\label{sec:abl}\label{sec:depth}
+The scores above come from one fixed read.
+To see which parts of it carry the result, we changed one part at a time and scored the $80$ tiles again.
+The read makes two choices: what to measure in a layer, and which layers to use.
+We changed them one at a time for every operator, and then moved each setting of the read (Fig.~\ref{fig:sweep}).
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{\fig/fig_sweep.pdf}
+\caption{$80$ tiles at $7.91\mu$m, mean per-tile AUC of the six features read at the face with one setting changed; black marks: the setting of the article. (a) Centre of the depth weight relative to the face (positive: past the face); shaded: range of the eight segment means for \SAXM. (b) Width of the depth weight. (c) Side of the pooling box. \GRMS{} has none of these settings.}
+\label{fig:sweep}
+\end{figure}
+
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Statistic.} With the same depth weight, the share of events scores above the mean of the operator output: $0.793$ against $0.727$ for \SAXM, $0.761$ against $0.715$ for \SAXG\ and $0.776$ against $0.708$ for \SAXL. The operator of \SAXJ\ already averages over a window, and for it the events add nothing.
+\item \emph{Depth.} With the same statistic, the depth weight scores $0.05$--$0.10$ above all layers for every operator ($0.793$ against $0.701$ for \SAXM). The score is highest with the weight centred $8\mu$m past the face and falls on both sides (Fig.~\ref{fig:sweep}a). \DEPTHPEAK{} The texture difference is confined to about $60\mu$m of depth.
+\item \emph{Width.} Widths $\sigma_z$ of $12$ to $28\mu$m score within $0.01$ of each other for every feature (Fig.~\ref{fig:sweep}b), and a hard band of $32\mu$m at the face scores up to $0.01$ below the depth weight.
+\item \emph{One depth per tile.} A single peak layer per tile scores $0.64$--$0.72$ with the same events. The intensity peak of a tile lies a median of three layers before the face, and one depth per tile cannot follow the sheet.
+\item \emph{Surface estimate.} With the face of each column taken alone \SAXM\ scores $0.772$. Smoothed over $0.2$ to $1$\,mm it scores $0.792$--$0.793$.
+\item \emph{Usual energy read.} The mean of the operator output at its three strongest layers scores $0.703$ for the operator of \SAXM, $0.678$ for that of \SAXG\ and $0.733$ for the Laws masks. Each is below the feature read at the face.
+\item \emph{Texture.} The CT intensity scores at most $0.62$ under any of these reads, and its local standard deviation (window $160\mu$m) $0.54$--$0.60$. The features respond to texture.
+\item \emph{Isotropy.} Of the structure tensor (window $160\mu$m) the minor eigenvalue scores highest ($0.749$) and the major eigenvalue lowest ($0.716$), and the coherence is lower on ink. The ink texture has no preferred direction, and the papyrus fibres add energy along one.
+\item \emph{Size and percentile.} We scored ten percentiles from the $80$th to the $99$th, disk radii of $8$ to $63\mu$m and derivative scales of $4$ and $8\mu$m. \SAXM, \SAXMp, \SAXG\ and \SAXL\ change by less than $0.01$ between the $96$th and the $98$th percentile. Larger disks and coarser derivative scales score lower, so the features that carry the signal are narrower than about $30\mu$m. \SAXMm\ and \SAXJ\ would gain from a percentile of their own: \SAXMm\ scores $0.761$ at the $99$th and \SAXJ\ $0.778$ at the $90$th. We keep one percentile for all features.
+\item \emph{Pooling.} The AUC of every feature rises with the pooling (Fig.~\ref{fig:sweep}c). A $475\mu$m box with a $190\mu$m Gaussian scores $0.809$ for \SAXM\ and $0.777$ for \SAXG, and wider pooling gains nothing more. We keep $324\mu$m and $95\mu$m, because the wider setting makes the map $1.5$ to $1.8$ times coarser, about the width of a stroke.
+\item \emph{Resolution.} From $7.91$ to $2.4\mu$m \SAXM\ loses $0.011$ (Table~\ref{tab:res}). \SAXG\ gains $0.014$ and is higher on $63$ of the $80$ tiles, because the finer rasters resolve its derivative scale. In-plane and depth sampling change together here, so we cannot separate their effects.
+\item \emph{Strongest layers of \GRMS.} The maximum, the mean of the two to five largest and the best three adjacent layers all give $0.67$--$0.68$.
+\end{itemize}
+
+\begin{table}[H]\centering\small
+\begin{minipage}[c]{0.4\linewidth}\centering
+\begin{tabular}{l ccc}
+\toprule
+ & $7.91\mu$m & $4.8\mu$m & $2.4\mu$m\\
+\midrule
+\tabinput \fig/restable.tex
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.56\linewidth}
+\caption{Mean per-tile AUC of the $80$ tiles at three samplings of the same scan: the scan raster ($2.4\mu$m, $109$ layers), level~1 of the pyramid ($4.8\mu$m in-plane, $109$ layers) and the raster of the article ($7.91\mu$m, $33$ layers). All sizes of the read stay the same in micrometres. \SAXL\ and \GRMS{} are computed at $7.91\mu$m only.}
+\label{tab:res}
+\end{minipage}
+\end{table}
+
+\subsection{What each feature reveals}\label{sec:reveal}
+\begin{table}[H]\centering\small
+\begin{minipage}[c]{0.46\linewidth}\centering
+\setlength{\tabcolsep}{5pt}\begin{tabular}{l ccc}
+\toprule
+ & ink reached & precision & only this map\\
+\midrule
+\tabinput \fig/revealtable.tex
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.5\linewidth}
+\caption{In each tile we mark the quarter of the scored pixels with the highest values of a map. Ink reached: percentage of the ink pixels that are marked. Precision: percentage of the marked pixels that are ink ($27\,\%$ of the scored pixels are ink). Only this map: percentage of the ink pixels that this map marks and none of the other six does. Means over the $80$ tiles.}
+\label{tab:reveal}
+\end{minipage}
+\end{table}
+
+We marked the highest quarter of each map, about the size of the inked area, and counted the ink in it (Table~\ref{tab:reveal}).
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Single features.} Each feature read at the face reaches about half of the ink, at twice the precision of chance.
+\item \emph{What each adds.} The features read at the face add little to each other, at most $2\,\%$ of the ink each. They measure one texture (Fig.~\ref{fig:corr}).
+\item \emph{\GRMS.} \GRMS{} reaches the least ink and adds the most, $5\,\%$ that no other feature reaches. These are stroke parts outside the depth weight or under the percentile threshold. Its precision is the lowest, so its lone responses should be read with caution.
+\end{itemize}
+
+\section{Discussion}\label{sec:discussion}
+\textbf{What the features measure.} On Scroll~1 the inked area carries a larger share of extreme local amplitudes than bare papyrus.
+They are bright and dark, have no preferred direction, are smaller than about $30\mu$m in radius and lie within about $60\mu$m of the written face.
+This is consistent with a cracked or particulate ink film on the surface~\cite{parker2019,crackle}.
+We did not test the physical origin, and effects of reconstruction, flattening or intensity scaling at the surface remain possible.
+Brightness and local contrast alone carry little of the signal, and the oriented energy of the fibres dilutes it.
+
+\textbf{The read matters more than the operator.} With the read of Eq.~\ref{eq:sax}, four different operators score $0.74$--$0.79$.
+Read as a mean at their strongest layers, three of them score $0.68$--$0.73$.
+We see two reasons.
+Counting events ignores how large the largest values are, and those come from dense grains.
+Weighting the depth at the face leaves out the layers that hold only papyrus.
+
+\textbf{\SAXG\ and \GRMS.} Both use the gradient.
+\SAXG\ needs the face and a threshold. \GRMS{} needs neither and mixes all depths.
+Ink that both maps mark is the most reliable.
+Where only \GRMS{} marks ink, a wrong face or the threshold may have hidden it from \SAXG.
+
+\textbf{Use.} A \SAXM\ map needs no labels and takes minutes on an ordinary processor.
+Its highest quarter holds $55\,\%$ of the ink at a precision of $59\,\%$ (Table~\ref{tab:reveal}), and cut at the Otsu threshold it has an MCC of $0.42$.
+That is enough to seed or filter pseudo-labels and to show a detector which depth to look at.
+It is not enough to read plain text, though.
+
+\textbf{Other descriptors.} We also took a first look at other texture descriptors read in the same way, among them run-length emphasis, co-occurrence entropy and local binary patterns.
+None of them scored above \SAXM.
+This test was shallow, and a comparison with many more descriptors remains to be done.
+
+\textbf{Other scrolls.} The settings of this article fit PHerc.~Paris~4.
+On three human-labelled tiles of PHerc.~0009B, scanned at the same pitch, the features score $0.51$--$0.77$ with these settings, against $0.68$--$0.79$ on PHerc.~Paris~4.
+Sweeps on these tiles suggest what has to be set for each scroll:
+the size of the operators (a disk of $63\mu$m and a derivative scale of $8\mu$m score higher there),
+the percentile (the $80$th to $85$th is better than the $97$th),
+the depth (bright specks and the gradient do not peak at the written face, and dark pockets peak $24\mu$m before it),
+and the polarity (dark pockets are stronger than bright specks).
+A read for all scrolls would probably set these four things from a few labelled tiles of each scroll.
+Without labels they can be found by brute force: the maps of one segment are cheap, so a grid of settings can be run and judged by eye or against an existing prediction.
+Three tiles are too few to fix such settings.
+
+\textbf{Limits.}
+\begin{enumerate}\renewcommand{\labelenumi}{(\roman{enumi})}\setlength{\itemsep}{1pt}
+\item All scores are for PHerc.~Paris~4. On the other scrolls we examined the texture difference was weaker or reversed, so the direction of the features has to be checked on each scroll. On PHerc.~0009B the same settings score lower (Section~\ref{sec:discussion}). Appendix~\ref{app:other} shows maps of one other scroll, PHerc.~0009B, without scores.
+\item The extraction uses no labels, and the settings were chosen on the scored tiles (Section~\ref{sec:settings}). The leave-one-segment-out estimates, the bootstrap over segments and the shifted-label null bound this effect. Independent labelled segments were unavailable.
+\item No single operator reveals all of the ink. The highest quarter of each map holds $41$--$55\,\%$ of the labelled ink, and each feature reaches some ink that no other feature reaches, up to $5\,\%$ for \GRMS{} (Table~\ref{tab:reveal}). The features have to be used together.
+\item The operators are classical. The contribution is the read of Eq.~\ref{eq:sax}: a share of extreme values, weighted in depth at the written face of a flattened CT volume. We found no earlier use of it for ink detection.
+\end{enumerate}
+
+\section{Conclusion}
+The share of exceedances of a local amplitude operator, weighted in depth just past the written face, separates ink from papyrus on Scroll~1, and its extraction needs no labels.
+The per-tile AUC is $0.79$ with \SAXM\ and $0.76$ with \SAXG\ at $7.91\mu$m, in all eight segments, and $0.78$ with both at $2.4\mu$m.
+The exceedance share and the surface anchor matter more than the operator, and the same read brings the Laws masks to $0.78$ with the same maps.
+The gradient energy read without a surface, \GRMS{}, is weaker ($0.68$) and less redundant, and we report it as a complementary view.
+On this scroll the ink signal that label-free texture reaches appears to be one texture within about $60\mu$m of the written face.
+
+The main use of these findings is to explain what ink-detection networks can respond to.
+The read is a closed-form statement of an ink signal: which operator, which statistic and which depth separate ink from papyrus, and by how much.
+This gives testable hypotheses about a trained network.
+One can check whether its output correlates with these maps, whether it fails where they do, and whether it loses accuracy when the layers around the written face are removed from its input.
+The same statement can be built into a detector, as input channels, as a depth weighting of the input, or as label-free pseudo-labels for pre-training, and may improve it where human labels are scarce.
+We have not run these tests, so this is a prediction of the study.
+
+Future work is to compare the maps with the activations of trained detectors, to sharpen them toward the width of a stroke, and to set the size of the operators, the percentile, the depth and the polarity for each scroll.
+Whether these settings can be found without labels, for example from the depth profile of the events, is open.
+
+\section{Code and data}\label{sec:code}
+The submission consists of this article and a repository with everything needed to repeat it:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item the features as one module, \texttt{features.py}, and one script per result of Sections~\ref{sec:results} and~\ref{sec:discussion};
+\item scripts that fetch the labelled tiles and the whole segments from the open data;
+\item the values behind every table and figure, as JSON files;
+\item a viewer that shows every voxel of a segment for each operator, with the depth weight and the events as filters;
+\item a README that lists the command for each section of this article.
+\end{itemize}
+The volumes, labels and predictions come from the EduceLab-Scrolls dataset~\cite{parsons2023} and the Vesuvius Challenge open data~\cite{vcdata} and are licensed CC~BY-NC~4.0~\cite{ccbync}.
+The code, this article and its figures carry the same licence, CC~BY-NC~4.0.
+
+\section{Author contributions}
+\noindent\textbf{O.~Korotetskyi:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft.
+
+\noindent\textbf{M.~Haindl:} Supervision, Formal analysis, Project administration, Writing -- review \& editing.
+
+\appendix
+\clearpage
+\section{Whole segments}\label{app:segments}
+One page per segment of Table~\ref{tab:seg}. Full-resolution maps of every feature are written by \texttt{notes/segments.py}.
+\IfFileExists{\fig/segappendix.tex}{\input{\fig/segappendix.tex}}{}
+
+\clearpage
+\section{Segments of PHerc.~0009B}\label{app:other}
+The pages below show the same maps on five published segments of another scroll, PHerc.~0009B, from the Vesuvius Challenge open data~\cite{vcdata}.
+On these segments the published ink prediction shows scattered spots and little text that we can read, so there is no reference to score against and we give no numbers here.
+
+We looked through the maps of all sixteen published segments of this scroll.
+In the five shown here we saw shapes that could be parts of letters, and we marked them with numbered boxes drawn by hand.
+We chose the segments and the places by eye, and we cannot tell these shapes from fibres, cracks, folds or sheet edges with the means of this study.
+On three labelled tiles of another segment of this scroll the features score lower than on PHerc.~Paris~4 (Section~\ref{sec:discussion}), so the maps are less reliable here.
+We show the pages so that readers who know the scroll can judge whether they hold letters that have not been seen yet.
+On segment 20250919131642 such shapes can also be seen as contrast in the CT intensity itself, in the maximum over depth.
+
+
+The scroll was scanned at $2.4\mu$m like PHerc.~Paris~4, and the segments are prepared like those of Appendix~\ref{app:segments} and processed with the settings of Section~\ref{sec:settings}.
+
+\IfFileExists{\fig/otherappendix.tex}{\input{\fig/otherappendix.tex}}{}
+
+\clearpage
+For the last segment, 20250919131642, we also computed the fusion map of our earlier texture study~\cite{vtidcode}, which combines the Laws texture energy, a wavelet energy and the long-run emphasis without labels (Fig.~\ref{fig:fusion}).
+We ran it on three depth bands of the surface volume.
+In the shallow and the middle band we see rows of shapes that could be letters, at places where the published prediction of this segment marks little.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{\fig/fig_fusion.pdf}
+\caption{PHerc.~0009B, segment 20250919131642: published ink prediction, and the fusion map of~\cite{vtidcode} in three depth bands of the $33$ layers, each shown above its adaptive threshold.}
+\label{fig:fusion}
+\end{figure}
+\clearpage
+
+\begin{thebibliography}{15}\small
+\bibitem{parker2019} C.~S. Parker, S.~Parsons, J.~Bandy, C.~Chapman, F.~Coppens, W.~B. Seales. From invisibility to readability: Recovering the ink of Herculaneum. \emph{PLoS ONE} 14(5):e0215775, 2019.
+\bibitem{parsons2023} S.~Parsons, C.~S. Parker, C.~Chapman, M.~Hayashida, W.~B. Seales. EduceLab-Scrolls: Verifiable recovery of text from Herculaneum papyri using X-ray CT. arXiv:2304.02084, 2023, doi:10.48550/arXiv.2304.02084.
+\bibitem{crackle} Vesuvius Challenge. First word discovered in unopened Herculaneum scroll by 21yo computer science student (crackle texture found by C.~Handmer, August 2023). \url{https://scrollprize.org/firstletters}, 2023.
+\bibitem{openproblems} Vesuvius Challenge. Open problems: why reading every Herculaneum scroll is still a challenge. \url{https://scrollprize.org/2026_open_problems}, last updated 14 October 2026.
+\bibitem{angelotti2026topo} G.~Angelotti, F.~Nicolardi, P.~Henderson, W.~B. Seales. Ink detection from surface topography of the Herculaneum papyri. \emph{Scientific Reports}, 2026, doi:10.1038/s41598-026-58467-1 (arXiv:2603.27698).
+\bibitem{angelotti2026unwrap} G.~Angelotti, S.~Parsons, F.~Nicolardi, et al. Complete virtual unwrapping and reading of a rolled Herculaneum papyrus. arXiv:2606.29085, 2026.
+\bibitem{serra1982} J.~Serra. \emph{Image Analysis and Mathematical Morphology}. Academic Press, 1982.
+\bibitem{meyer1979} F.~Meyer. Iterative image transformations for an automatic screening of cervical smears. \emph{Journal of Histochemistry and Cytochemistry} 27(1):128--135, 1979, doi:10.1177/27.1.438499.
+\bibitem{forstner1987} W.~F\"orstner, E.~G\"ulch. A fast operator for detection and precise location of distinct points, corners and centres of circular features. \emph{Proc. ISPRS Intercommission Conference on Fast Processing of Photogrammetric Data}, Interlaken, 281--305, 1987.
+\bibitem{bigun1987} J.~Big\"un, G.~H. Granlund. Optimal orientation detection of linear symmetry. \emph{Proc. IEEE First International Conference on Computer Vision}, London, 433--438, 1987.
+\bibitem{laws1980} K.~I. Laws. Textured image segmentation. PhD thesis, University of Southern California, 1980.
+\bibitem{vcdata} G.~Angelotti, S.~Parsons, S.~Johnson, E.~R. Dal~Pr\`a, J.~Rudolph, P.~Tafforeau, A.~Mirone, P.~Henderson, H.~Schilling, F.~McDonald, D.~Josey, Y.~Nader, C.~S. Parker, W.~B. Seales. Vesuvius Challenge -- CT Scans of Herculaneum Papyri. Dataset, Vesuvius Challenge. \url{https://scrollprize.org/data}.
+\bibitem{ccbync} Creative Commons. Attribution-NonCommercial 4.0 International (CC~BY-NC~4.0). \url{https://creativecommons.org/licenses/by-nc/4.0/}.
+\bibitem{vtidcode} O.~Korotetskyi, M.~Haindl. Code and data for: 3-D texture pattern analysis for training-free ink detection in Herculaneum papyrus PHerc.~172, version~2.0. Software, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.24392114}. Manuscript: \url{https://doi.org/10.5281/zenodo.24391747}.
+\end{thebibliography}
+
+\end{document}

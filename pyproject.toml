@@ -1,0 +1,25 @@
+[project]
+name = "gradient-cue"
+version = "0.2.0"
+description = "Label-free texture features for ink detection in flattened CT surface volumes of PHerc. Paris 4"
+requires-python = ">=3.11"
+license = {text = "CC-BY-NC-4.0"}
+authors = [{name = "Oleksandr Korotetskyi"}]
+dependencies = [
+  "numpy",
+  "scipy",
+  "opencv-python-headless",
+  "matplotlib",
+  "zarr>=3",
+  "s3fs",
+  "fsspec",
+  "tifffile",
+  "imagecodecs",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []

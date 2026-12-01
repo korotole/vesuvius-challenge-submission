@@ -1,0 +1,722 @@
+[
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t00",
+  "top3 mean (article)": 0.8264370280638482,
+  "max": 0.8200478911106105,
+  "top2 mean": 0.8228119450196095,
+  "top5 mean": 0.8256749097892973,
+  "best 3 adjacent layers (mean)": 0.8189130403783829
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t01",
+  "top3 mean (article)": 0.8529807846359782,
+  "max": 0.8472853541353672,
+  "top2 mean": 0.8503637764123788,
+  "top5 mean": 0.8439096390167355,
+  "best 3 adjacent layers (mean)": 0.8535270005439751
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t02",
+  "top3 mean (article)": 0.504848067228966,
+  "max": 0.5145634278340876,
+  "top2 mean": 0.5087333882225786,
+  "top5 mean": 0.49681511770882614,
+  "best 3 adjacent layers (mean)": 0.5133690487125608
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t03",
+  "top3 mean (article)": 0.8455264120837392,
+  "max": 0.8534192035293378,
+  "top2 mean": 0.8509045594250393,
+  "top5 mean": 0.8333814753060887,
+  "best 3 adjacent layers (mean)": 0.8446806219769175
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t04",
+  "top3 mean (article)": 0.485080106757018,
+  "max": 0.48757251451537265,
+  "top2 mean": 0.4844856662328097,
+  "top5 mean": 0.4798936921060388,
+  "best 3 adjacent layers (mean)": 0.4768463328846666
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t05",
+  "top3 mean (article)": 0.7818779506882242,
+  "max": 0.7733472619548649,
+  "top2 mean": 0.7793082786117647,
+  "top5 mean": 0.7724068020477396,
+  "best 3 adjacent layers (mean)": 0.7850423648155184
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t06",
+  "top3 mean (article)": 0.5587494243618596,
+  "max": 0.5779097308669355,
+  "top2 mean": 0.5742461409588381,
+  "top5 mean": 0.5242837934464356,
+  "best 3 adjacent layers (mean)": 0.5434727509436524
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t07",
+  "top3 mean (article)": 0.8458328661045722,
+  "max": 0.8403669947812181,
+  "top2 mean": 0.8449919300322057,
+  "top5 mean": 0.8420053849323477,
+  "best 3 adjacent layers (mean)": 0.8445980343254468
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t08",
+  "top3 mean (article)": 0.7964354440187086,
+  "max": 0.7858507859790298,
+  "top2 mean": 0.7920705319990892,
+  "top5 mean": 0.7996994515378812,
+  "best 3 adjacent layers (mean)": 0.7887838721239403
+ },
+ {
+  "case": "PHercParis4_20230702185753",
+  "tile": "t09",
+  "top3 mean (article)": 0.8091018174899026,
+  "max": 0.7901765777971778,
+  "top2 mean": 0.7997463168065945,
+  "top5 mean": 0.8234843162805325,
+  "best 3 adjacent layers (mean)": 0.8069126229837181
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t00",
+  "top3 mean (article)": 0.8591462084723437,
+  "max": 0.8427932659318454,
+  "top2 mean": 0.8527636467596335,
+  "top5 mean": 0.8684650314556658,
+  "best 3 adjacent layers (mean)": 0.8543017251825126
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t01",
+  "top3 mean (article)": 0.5002991623027717,
+  "max": 0.4849249521598084,
+  "top2 mean": 0.49460664170745927,
+  "top5 mean": 0.5120840506759334,
+  "best 3 adjacent layers (mean)": 0.4932678216010621
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t02",
+  "top3 mean (article)": 0.8078895066289009,
+  "max": 0.7953629215528072,
+  "top2 mean": 0.8021052862215763,
+  "top5 mean": 0.8216433828814187,
+  "best 3 adjacent layers (mean)": 0.8031629304400916
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t03",
+  "top3 mean (article)": 0.7448043561526456,
+  "max": 0.7317210448678045,
+  "top2 mean": 0.737416003035301,
+  "top5 mean": 0.7571005607318078,
+  "best 3 adjacent layers (mean)": 0.7290687019713021
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t04",
+  "top3 mean (article)": 0.6023386189458599,
+  "max": 0.6047518174471816,
+  "top2 mean": 0.6067988790477036,
+  "top5 mean": 0.591729272921742,
+  "best 3 adjacent layers (mean)": 0.6033184611963217
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t05",
+  "top3 mean (article)": 0.6359231654272268,
+  "max": 0.6272492762179307,
+  "top2 mean": 0.6319600192677245,
+  "top5 mean": 0.6479337905090831,
+  "best 3 adjacent layers (mean)": 0.627396677257693
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t06",
+  "top3 mean (article)": 0.5971536019528388,
+  "max": 0.5754959581296276,
+  "top2 mean": 0.5878940499870614,
+  "top5 mean": 0.6081192650630061,
+  "best 3 adjacent layers (mean)": 0.5962887312065138
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t07",
+  "top3 mean (article)": 0.7362353585747534,
+  "max": 0.7293106364026981,
+  "top2 mean": 0.7330132842839688,
+  "top5 mean": 0.7384444523901632,
+  "best 3 adjacent layers (mean)": 0.734144777639426
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t08",
+  "top3 mean (article)": 0.7012259914754574,
+  "max": 0.6663784236634621,
+  "top2 mean": 0.6846155711308145,
+  "top5 mean": 0.7204587357792097,
+  "best 3 adjacent layers (mean)": 0.7085821282894875
+ },
+ {
+  "case": "PHercParis4_20230929220926",
+  "tile": "t09",
+  "top3 mean (article)": 0.5172658571575378,
+  "max": 0.5062269810429354,
+  "top2 mean": 0.5101609084259763,
+  "top5 mean": 0.5286488781728205,
+  "best 3 adjacent layers (mean)": 0.5037999307360321
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t00",
+  "top3 mean (article)": 0.5188576067716312,
+  "max": 0.5238224191770121,
+  "top2 mean": 0.5185464870819214,
+  "top5 mean": 0.5171355597409022,
+  "best 3 adjacent layers (mean)": 0.5155254724242454
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t01",
+  "top3 mean (article)": 0.702398553711993,
+  "max": 0.6970765714552114,
+  "top2 mean": 0.7001910941771056,
+  "top5 mean": 0.7059920924897166,
+  "best 3 adjacent layers (mean)": 0.7016644175252023
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t02",
+  "top3 mean (article)": 0.6171122682102416,
+  "max": 0.6039027649371749,
+  "top2 mean": 0.6126354738655887,
+  "top5 mean": 0.6212001726935348,
+  "best 3 adjacent layers (mean)": 0.6140837116235822
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t03",
+  "top3 mean (article)": 0.7885406533238465,
+  "max": 0.763831424584367,
+  "top2 mean": 0.7724601802944386,
+  "top5 mean": 0.8062616980067304,
+  "best 3 adjacent layers (mean)": 0.7707229808611165
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t04",
+  "top3 mean (article)": 0.4542623229201849,
+  "max": 0.44572109437425195,
+  "top2 mean": 0.44841120513041155,
+  "top5 mean": 0.4622200316441786,
+  "best 3 adjacent layers (mean)": 0.43513692021584327
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t05",
+  "top3 mean (article)": 0.697264964925549,
+  "max": 0.6817314883833623,
+  "top2 mean": 0.6885774409182281,
+  "top5 mean": 0.7008073891074723,
+  "best 3 adjacent layers (mean)": 0.6990321521134419
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t06",
+  "top3 mean (article)": 0.5814062770976642,
+  "max": 0.5784730764826381,
+  "top2 mean": 0.5778084314710873,
+  "top5 mean": 0.5956320064894725,
+  "best 3 adjacent layers (mean)": 0.5836260514158882
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t07",
+  "top3 mean (article)": 0.7488296229912544,
+  "max": 0.732193703013345,
+  "top2 mean": 0.7431019626025589,
+  "top5 mean": 0.7508609726847261,
+  "best 3 adjacent layers (mean)": 0.7465848768031299
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t08",
+  "top3 mean (article)": 0.78653398204435,
+  "max": 0.7684263676222847,
+  "top2 mean": 0.7751759707558642,
+  "top5 mean": 0.8008667260919757,
+  "best 3 adjacent layers (mean)": 0.7799657173684833
+ },
+ {
+  "case": "PHercParis4_20231007101619",
+  "tile": "t09",
+  "top3 mean (article)": 0.7489869111806349,
+  "max": 0.7471585423803261,
+  "top2 mean": 0.7514766776975551,
+  "top5 mean": 0.7389610207261946,
+  "best 3 adjacent layers (mean)": 0.7435125204942892
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t00",
+  "top3 mean (article)": 0.7427344197308408,
+  "max": 0.7380447142294048,
+  "top2 mean": 0.7415101345796498,
+  "top5 mean": 0.7378233684329073,
+  "best 3 adjacent layers (mean)": 0.7385170291119996
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t01",
+  "top3 mean (article)": 0.6878816905264171,
+  "max": 0.6715227210280441,
+  "top2 mean": 0.6792854435306324,
+  "top5 mean": 0.7011124832253547,
+  "best 3 adjacent layers (mean)": 0.687243972552034
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t02",
+  "top3 mean (article)": 0.7177790762032377,
+  "max": 0.7152352025832152,
+  "top2 mean": 0.7192359540731954,
+  "top5 mean": 0.7104211307500609,
+  "best 3 adjacent layers (mean)": 0.7272611584642475
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t03",
+  "top3 mean (article)": 0.691207351667124,
+  "max": 0.6807927018614061,
+  "top2 mean": 0.6867199071794872,
+  "top5 mean": 0.6900883188344367,
+  "best 3 adjacent layers (mean)": 0.6771457441222369
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t04",
+  "top3 mean (article)": 0.6011447830592324,
+  "max": 0.612081307923171,
+  "top2 mean": 0.607035835771022,
+  "top5 mean": 0.5879368825862005,
+  "best 3 adjacent layers (mean)": 0.5905405673448177
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t05",
+  "top3 mean (article)": 0.7800827811900507,
+  "max": 0.7517489411736326,
+  "top2 mean": 0.7642505182434767,
+  "top5 mean": 0.8015544343471418,
+  "best 3 adjacent layers (mean)": 0.7718191559106526
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t06",
+  "top3 mean (article)": 0.798742181303862,
+  "max": 0.7872405675392552,
+  "top2 mean": 0.7927579388214165,
+  "top5 mean": 0.8052410775163942,
+  "best 3 adjacent layers (mean)": 0.7895494269338647
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t07",
+  "top3 mean (article)": 0.7951779143412149,
+  "max": 0.7842632072793685,
+  "top2 mean": 0.7895322162188657,
+  "top5 mean": 0.8051339798300524,
+  "best 3 adjacent layers (mean)": 0.7923784633658301
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t08",
+  "top3 mean (article)": 0.7091409183511377,
+  "max": 0.6967430182358987,
+  "top2 mean": 0.7016436443206076,
+  "top5 mean": 0.7250110028349557,
+  "best 3 adjacent layers (mean)": 0.7000470387375103
+ },
+ {
+  "case": "PHercParis4_20231012184424",
+  "tile": "t09",
+  "top3 mean (article)": 0.6385234555021078,
+  "max": 0.6279907214079472,
+  "top2 mean": 0.6337421109671939,
+  "top5 mean": 0.6441532582766457,
+  "best 3 adjacent layers (mean)": 0.6376869886196911
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t00",
+  "top3 mean (article)": 0.5806119102377241,
+  "max": 0.570033309648416,
+  "top2 mean": 0.5767189060307875,
+  "top5 mean": 0.5887044629097097,
+  "best 3 adjacent layers (mean)": 0.5853162319532976
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t01",
+  "top3 mean (article)": 0.5444851134649065,
+  "max": 0.5307480844520713,
+  "top2 mean": 0.539717394913912,
+  "top5 mean": 0.5469834251139175,
+  "best 3 adjacent layers (mean)": 0.5509542305466423
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t02",
+  "top3 mean (article)": 0.6985586128507703,
+  "max": 0.6843145456357973,
+  "top2 mean": 0.6928135699361014,
+  "top5 mean": 0.7034449873469133,
+  "best 3 adjacent layers (mean)": 0.6861932563519686
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t03",
+  "top3 mean (article)": 0.655679044372691,
+  "max": 0.6457301858474789,
+  "top2 mean": 0.6496631966719427,
+  "top5 mean": 0.6578895046637981,
+  "best 3 adjacent layers (mean)": 0.6452169301282868
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t04",
+  "top3 mean (article)": 0.8156397743968922,
+  "max": 0.7923307895175415,
+  "top2 mean": 0.8059889102893022,
+  "top5 mean": 0.8223914352385694,
+  "best 3 adjacent layers (mean)": 0.8130365429254882
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t05",
+  "top3 mean (article)": 0.7212795393321846,
+  "max": 0.7138913712407701,
+  "top2 mean": 0.7195917139199869,
+  "top5 mean": 0.7276646557103914,
+  "best 3 adjacent layers (mean)": 0.7121023508032456
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t06",
+  "top3 mean (article)": 0.8564553703937753,
+  "max": 0.8427867900446431,
+  "top2 mean": 0.8526198271306493,
+  "top5 mean": 0.8619148244100318,
+  "best 3 adjacent layers (mean)": 0.8610637037004298
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t07",
+  "top3 mean (article)": 0.613597290347709,
+  "max": 0.612141974685779,
+  "top2 mean": 0.6129070167722799,
+  "top5 mean": 0.6178550900228421,
+  "best 3 adjacent layers (mean)": 0.6081563791212662
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t08",
+  "top3 mean (article)": 0.5514943667325104,
+  "max": 0.5556789363512805,
+  "top2 mean": 0.5597475155724322,
+  "top5 mean": 0.5280910066076048,
+  "best 3 adjacent layers (mean)": 0.554115237660171
+ },
+ {
+  "case": "PHercParis4_20231016151002",
+  "tile": "t09",
+  "top3 mean (article)": 0.6289927537805411,
+  "max": 0.6316860946392987,
+  "top2 mean": 0.6299049927564444,
+  "top5 mean": 0.6224256020353028,
+  "best 3 adjacent layers (mean)": 0.6279301891498669
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t00",
+  "top3 mean (article)": 0.5950627468008501,
+  "max": 0.619095726947045,
+  "top2 mean": 0.602479313666211,
+  "top5 mean": 0.5798445752172687,
+  "best 3 adjacent layers (mean)": 0.5985624757874703
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t01",
+  "top3 mean (article)": 0.6686495665391673,
+  "max": 0.6766140531792453,
+  "top2 mean": 0.6727694355690588,
+  "top5 mean": 0.6614111398412642,
+  "best 3 adjacent layers (mean)": 0.673641968193194
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t02",
+  "top3 mean (article)": 0.6597623747284712,
+  "max": 0.6503153943958419,
+  "top2 mean": 0.6542449728836185,
+  "top5 mean": 0.6613860662715749,
+  "best 3 adjacent layers (mean)": 0.6537940835402372
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t03",
+  "top3 mean (article)": 0.7288942721015963,
+  "max": 0.7196701546857595,
+  "top2 mean": 0.7233421007486835,
+  "top5 mean": 0.7282738392142277,
+  "best 3 adjacent layers (mean)": 0.720271480691646
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t04",
+  "top3 mean (article)": 0.8050464254696211,
+  "max": 0.79890549714058,
+  "top2 mean": 0.8005852986673142,
+  "top5 mean": 0.8102295340747528,
+  "best 3 adjacent layers (mean)": 0.7950939231822698
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t05",
+  "top3 mean (article)": 0.6860977973050332,
+  "max": 0.7005285871445027,
+  "top2 mean": 0.6919417552391613,
+  "top5 mean": 0.6813287183190722,
+  "best 3 adjacent layers (mean)": 0.6927494238494698
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t06",
+  "top3 mean (article)": 0.6298120115771434,
+  "max": 0.6278863685614454,
+  "top2 mean": 0.6305976739275482,
+  "top5 mean": 0.6218550871890608,
+  "best 3 adjacent layers (mean)": 0.6245250330921307
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t07",
+  "top3 mean (article)": 0.6682044283132474,
+  "max": 0.6703237097993713,
+  "top2 mean": 0.6704205260284577,
+  "top5 mean": 0.6605938628374574,
+  "best 3 adjacent layers (mean)": 0.6645089381241168
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t08",
+  "top3 mean (article)": 0.5676133685741245,
+  "max": 0.5623459709184323,
+  "top2 mean": 0.5651993431342424,
+  "top5 mean": 0.564908645365454,
+  "best 3 adjacent layers (mean)": 0.5667866734780482
+ },
+ {
+  "case": "PHercParis4_20231031143852",
+  "tile": "t09",
+  "top3 mean (article)": 0.6094710512028749,
+  "max": 0.6082680552226025,
+  "top2 mean": 0.6130364506549448,
+  "top5 mean": 0.6001088458389362,
+  "best 3 adjacent layers (mean)": 0.594185210738694
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t00",
+  "top3 mean (article)": 0.6573125142877533,
+  "max": 0.6488096833039702,
+  "top2 mean": 0.652439600304576,
+  "top5 mean": 0.6640308710626516,
+  "best 3 adjacent layers (mean)": 0.6462965583194651
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t01",
+  "top3 mean (article)": 0.6411912112844506,
+  "max": 0.6373989761017845,
+  "top2 mean": 0.6394338455943795,
+  "top5 mean": 0.6464419253561813,
+  "best 3 adjacent layers (mean)": 0.6382605525480343
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t02",
+  "top3 mean (article)": 0.5940616007083996,
+  "max": 0.585999051862773,
+  "top2 mean": 0.5898549592012158,
+  "top5 mean": 0.5923135868674155,
+  "best 3 adjacent layers (mean)": 0.5895125219697996
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t03",
+  "top3 mean (article)": 0.6559053808855491,
+  "max": 0.6548471914011355,
+  "top2 mean": 0.6572291687238118,
+  "top5 mean": 0.6542015877145606,
+  "best 3 adjacent layers (mean)": 0.6521296503018323
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t04",
+  "top3 mean (article)": 0.7151104843635856,
+  "max": 0.7214645917031679,
+  "top2 mean": 0.7172270367173503,
+  "top5 mean": 0.7132814199872245,
+  "best 3 adjacent layers (mean)": 0.7068881501987079
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t05",
+  "top3 mean (article)": 0.5151773389060368,
+  "max": 0.5096977663045494,
+  "top2 mean": 0.516112558687828,
+  "top5 mean": 0.5052707715774711,
+  "best 3 adjacent layers (mean)": 0.509645441956758
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t06",
+  "top3 mean (article)": 0.6935332618422545,
+  "max": 0.6886055273281523,
+  "top2 mean": 0.6931844139731712,
+  "top5 mean": 0.6916391335067862,
+  "best 3 adjacent layers (mean)": 0.6945520935933255
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t07",
+  "top3 mean (article)": 0.8232947129456044,
+  "max": 0.8145925213764705,
+  "top2 mean": 0.8189994822133188,
+  "top5 mean": 0.8269327595195578,
+  "best 3 adjacent layers (mean)": 0.8121130148139009
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t08",
+  "top3 mean (article)": 0.6142518385594042,
+  "max": 0.6204023434947953,
+  "top2 mean": 0.6167479403239804,
+  "top5 mean": 0.6069406625946444,
+  "best 3 adjacent layers (mean)": 0.6173521201714105
+ },
+ {
+  "case": "PHercParis4_20231106155351",
+  "tile": "t09",
+  "top3 mean (article)": 0.7378288815919333,
+  "max": 0.7403803967448194,
+  "top2 mean": 0.7394845095449146,
+  "top5 mean": 0.7403082480053621,
+  "best 3 adjacent layers (mean)": 0.7424585064103941
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t00",
+  "top3 mean (article)": 0.8384259304811481,
+  "max": 0.8335061010019785,
+  "top2 mean": 0.8369426309845245,
+  "top5 mean": 0.842260401345597,
+  "best 3 adjacent layers (mean)": 0.8378615823110849
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t01",
+  "top3 mean (article)": 0.8553309481874886,
+  "max": 0.8476091154172571,
+  "top2 mean": 0.8523208678650823,
+  "top5 mean": 0.8575101550831462,
+  "best 3 adjacent layers (mean)": 0.8484274409014017
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t02",
+  "top3 mean (article)": 0.5840908868645784,
+  "max": 0.5733787455959214,
+  "top2 mean": 0.5788529454259702,
+  "top5 mean": 0.5969821793566773,
+  "best 3 adjacent layers (mean)": 0.5810259943702191
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t03",
+  "top3 mean (article)": 0.5050872571785158,
+  "max": 0.4787784277992456,
+  "top2 mean": 0.49066990017781176,
+  "top5 mean": 0.5353497874945891,
+  "best 3 adjacent layers (mean)": 0.49143628516247406
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t04",
+  "top3 mean (article)": 0.4637655985991818,
+  "max": 0.45517653587047774,
+  "top2 mean": 0.46509959664114886,
+  "top5 mean": 0.45972495832324567,
+  "best 3 adjacent layers (mean)": 0.4567203525078411
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t05",
+  "top3 mean (article)": 0.6429746611328907,
+  "max": 0.6416066048309531,
+  "top2 mean": 0.6416164224581932,
+  "top5 mean": 0.6529443614152738,
+  "best 3 adjacent layers (mean)": 0.6360850911272631
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t06",
+  "top3 mean (article)": 0.7086666159201379,
+  "max": 0.6820278245593852,
+  "top2 mean": 0.6945337668594205,
+  "top5 mean": 0.7281649085185344,
+  "best 3 adjacent layers (mean)": 0.6945675117873304
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t07",
+  "top3 mean (article)": 0.6388711692321981,
+  "max": 0.6241151419369269,
+  "top2 mean": 0.6356663777192278,
+  "top5 mean": 0.6401080734756058,
+  "best 3 adjacent layers (mean)": 0.6094563787713233
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t08",
+  "top3 mean (article)": 0.6505607441146932,
+  "max": 0.6546732323159795,
+  "top2 mean": 0.6536826496380354,
+  "top5 mean": 0.647961059315324,
+  "best 3 adjacent layers (mean)": 0.6405951588413278
+ },
+ {
+  "case": "PHercParis4_20231210121321",
+  "tile": "t09",
+  "top3 mean (article)": 0.46702225065605807,
+  "max": 0.4745554589002759,
+  "top2 mean": 0.46851435818282294,
+  "top5 mean": 0.4593694832274611,
+  "best 3 adjacent layers (mean)": 0.46485437769832894
+ }
+]

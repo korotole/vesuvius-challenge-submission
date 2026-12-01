@@ -1,0 +1,37 @@
+[
+ {
+  "name": "PHerc0009B_20250510172639",
+  "sample": "PHerc0009B",
+  "segment": "20250510172639",
+  "surface_volume": "PHerc0009B/segments/20250510172639/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr",
+  "prediction": "PHerc0009B/segments/20250510172639/ink-detection/PHerc0009B-20250510172639-2.401um-0.35m-77keV-volume-20250820154339-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "PHerc0009B_20250919123506",
+  "sample": "PHerc0009B",
+  "segment": "20250919123506-auto_grown_20250919053506178_inp_hr",
+  "surface_volume": "PHerc0009B/segments/20250919123506-auto_grown_20250919053506178_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr",
+  "prediction": "PHerc0009B/segments/20250919123506-auto_grown_20250919053506178_inp_hr/ink-detection/PHerc0009B-20250919123506-2.401um-0.35m-77keV-volume-20250820154339-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "PHerc0009B_20250919124722",
+  "sample": "PHerc0009B",
+  "segment": "20250919124722-auto_grown_20250919054722721_inp_hr",
+  "surface_volume": "PHerc0009B/segments/20250919124722-auto_grown_20250919054722721_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr",
+  "prediction": "PHerc0009B/segments/20250919124722-auto_grown_20250919054722721_inp_hr/ink-detection/PHerc0009B-20250919124722-2.401um-0.35m-77keV-volume-20250820154339-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "PHerc0009B_20250919133208",
+  "sample": "PHerc0009B",
+  "segment": "20250919133208-auto_grown_20250919063208154_inp_hr",
+  "surface_volume": "PHerc0009B/segments/20250919133208-auto_grown_20250919063208154_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr",
+  "prediction": "PHerc0009B/segments/20250919133208-auto_grown_20250919063208154_inp_hr/ink-detection/PHerc0009B-20250919133208-2.401um-0.35m-77keV-volume-20250820154339-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "PHerc0009B_20250919131642",
+  "sample": "PHerc0009B",
+  "segment": "20250919131642-auto_grown_20250919061642215_inp_hr",
+  "surface_volume": "PHerc0009B/segments/20250919131642-auto_grown_20250919061642215_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr",
+  "prediction": "PHerc0009B/segments/20250919131642-auto_grown_20250919061642215_inp_hr/ink-detection/PHerc0009B-20250919131642-2.401um-0.35m-77keV-volume-20250820154339-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ }
+]

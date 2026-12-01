@@ -1,0 +1,4295 @@
+{
+ "summary": {
+  "intensity": {
+   "mean.strongest": 0.571532863850986,
+   "mean.weight": 0.5512571317840453,
+   "events.all": 0.5754361798871036,
+   "events.band": 0.6094335303924912,
+   "events.weight": 0.6218008087420961
+  },
+  "spex+": {
+   "events.all": 0.6942267168501564,
+   "events.band": 0.772533567977693,
+   "events.weight": 0.7855182299738429
+  },
+  "spex-": {
+   "events.all": 0.6396140923682816,
+   "events.band": 0.730532303286946,
+   "events.weight": 0.731211998455623
+  },
+  "spex": {
+   "mean.strongest": 0.7033224982366351,
+   "mean.weight": 0.7268210003413949,
+   "events.all": 0.700720826607131,
+   "events.band": 0.7799234804270416,
+   "events.weight": 0.7926441828485565
+  },
+  "grex": {
+   "mean.strongest": 0.6778710067100113,
+   "mean.weight": 0.7153243221553299,
+   "events.all": 0.6783227811178125,
+   "events.band": 0.7497919223325502,
+   "events.weight": 0.7608421848382891
+  },
+  "igrex": {
+   "mean.weight": 0.7423086104825366,
+   "events.all": 0.6720006986289956,
+   "events.band": 0.7316408206508129,
+   "events.weight": 0.7445886652573623
+  },
+  "lex": {
+   "mean.strongest": 0.7328822142434973,
+   "mean.weight": 0.7084331741289686,
+   "events.all": 0.6750543825755579,
+   "events.band": 0.7718571504545345,
+   "events.weight": 0.7761970081781528
+  },
+  "grms": {
+   "events.all": 0.6661224079920084,
+   "events.band": 0.7262127934984511,
+   "events.weight": 0.7292508550734522
+  }
+ },
+ "tiles": [
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.5357123724197151,
+    "mean.weight": 0.5255718896806862,
+    "events.all": 0.5901993376895966,
+    "events.band": 0.7058108934877151,
+    "events.weight": 0.7268607395134526
+   },
+   "spex+": {
+    "events.all": 0.8226328961758732,
+    "events.band": 0.95741660651784,
+    "events.weight": 0.9701634913654643
+   },
+   "spex-": {
+    "events.all": 0.6156054501577962,
+    "events.band": 0.8688212402339778,
+    "events.weight": 0.8559555614240774
+   },
+   "spex": {
+    "mean.strongest": 0.8317234098498574,
+    "mean.weight": 0.9071330500388767,
+    "events.all": 0.8158354995986706,
+    "events.band": 0.9514520797594156,
+    "events.weight": 0.9649611838110406
+   },
+   "grex": {
+    "mean.strongest": 0.7783339514158211,
+    "mean.weight": 0.9151906517248123,
+    "events.all": 0.7913988649593943,
+    "events.band": 0.9433877158003513,
+    "events.weight": 0.9494580166220427
+   },
+   "igrex": {
+    "mean.weight": 0.9718025856283046,
+    "events.all": 0.7820557248728554,
+    "events.band": 0.9437775053350242,
+    "events.weight": 0.9561291504576928
+   },
+   "grms": {
+    "events.all": 0.741263977559813,
+    "events.band": 0.9109689747035017,
+    "events.weight": 0.926051064228425
+   },
+   "lex": {
+    "mean.strongest": 0.8542988045075427,
+    "mean.weight": 0.8575387407717937,
+    "events.all": 0.769812377049696,
+    "events.band": 0.9597867327847291,
+    "events.weight": 0.9566423767093272
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.5841124812297996,
+    "mean.weight": 0.5442370398258513,
+    "events.all": 0.6207597928074018,
+    "events.band": 0.7946488695229095,
+    "events.weight": 0.801148104880845
+   },
+   "spex+": {
+    "events.all": 0.772356858334532,
+    "events.band": 0.9008281309351426,
+    "events.weight": 0.9225109659230681
+   },
+   "spex-": {
+    "events.all": 0.6042861261737256,
+    "events.band": 0.8105962164084235,
+    "events.weight": 0.8124958133220697
+   },
+   "spex": {
+    "mean.strongest": 0.7666746035131006,
+    "mean.weight": 0.8004314894172853,
+    "events.all": 0.7707213055687374,
+    "events.band": 0.8964445205729704,
+    "events.weight": 0.9223024541679998
+   },
+   "grex": {
+    "mean.strongest": 0.7720421452996346,
+    "mean.weight": 0.835997776310532,
+    "events.all": 0.7785888661590423,
+    "events.band": 0.8974798283033945,
+    "events.weight": 0.9300959126163424
+   },
+   "igrex": {
+    "mean.weight": 0.8219828328955473,
+    "events.all": 0.7436994908370628,
+    "events.band": 0.8302190472207461,
+    "events.weight": 0.8706666137541652
+   },
+   "grms": {
+    "events.all": 0.7844715858442312,
+    "events.band": 0.9386204886180797,
+    "events.weight": 0.9406962328667963
+   },
+   "lex": {
+    "mean.strongest": 0.8919094341139229,
+    "mean.weight": 0.8426598948969812,
+    "events.all": 0.7321752813512594,
+    "events.band": 0.9087171793780691,
+    "events.weight": 0.9192387992629544
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.49293957279039075,
+    "mean.weight": 0.5430864649424967,
+    "events.all": 0.49842456840116917,
+    "events.band": 0.4923535228100267,
+    "events.weight": 0.5318790180001866
+   },
+   "spex+": {
+    "events.all": 0.5826052712391142,
+    "events.band": 0.6590652929792925,
+    "events.weight": 0.6764689192750141
+   },
+   "spex-": {
+    "events.all": 0.6111537261429841,
+    "events.band": 0.6673592637066655,
+    "events.weight": 0.6811168770385088
+   },
+   "spex": {
+    "mean.strongest": 0.5870144869561743,
+    "mean.weight": 0.6582728649066334,
+    "events.all": 0.5802206292382405,
+    "events.band": 0.6576024319615813,
+    "events.weight": 0.6776771907138981
+   },
+   "grex": {
+    "mean.strongest": 0.5327646275051932,
+    "mean.weight": 0.5854914258965821,
+    "events.all": 0.5193986231637407,
+    "events.band": 0.5800364274006897,
+    "events.weight": 0.5940583549335101
+   },
+   "igrex": {
+    "mean.weight": 0.7219815916219008,
+    "events.all": 0.49554885870823273,
+    "events.band": 0.5976555904275567,
+    "events.weight": 0.6276299116225459
+   },
+   "grms": {
+    "events.all": 0.49796344637096523,
+    "events.band": 0.5803192132384493,
+    "events.weight": 0.5566186625619628
+   },
+   "lex": {
+    "mean.strongest": 0.5367504362610228,
+    "mean.weight": 0.6327056498545872,
+    "events.all": 0.5870708280210117,
+    "events.band": 0.7019356980178707,
+    "events.weight": 0.7146629130260291
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.604042324914382,
+    "mean.weight": 0.4510940700945279,
+    "events.all": 0.5920516101139656,
+    "events.band": 0.7155603947987711,
+    "events.weight": 0.7194160613750699
+   },
+   "spex+": {
+    "events.all": 0.7575404604491144,
+    "events.band": 0.8412060881031872,
+    "events.weight": 0.9081374890592705
+   },
+   "spex-": {
+    "events.all": 0.7711608440959365,
+    "events.band": 0.8286662540332796,
+    "events.weight": 0.8596795732105927
+   },
+   "spex": {
+    "mean.strongest": 0.8567088818921865,
+    "mean.weight": 0.8535980846225673,
+    "events.all": 0.829740712047098,
+    "events.band": 0.858478246680751,
+    "events.weight": 0.9196417574028202
+   },
+   "grex": {
+    "mean.strongest": 0.772949420737343,
+    "mean.weight": 0.8282718253227992,
+    "events.all": 0.7415276153962505,
+    "events.band": 0.838247931347306,
+    "events.weight": 0.8857395144271233
+   },
+   "igrex": {
+    "mean.weight": 0.8933663857144828,
+    "events.all": 0.8108596779394663,
+    "events.band": 0.8904772276252108,
+    "events.weight": 0.9159977140713931
+   },
+   "grms": {
+    "events.all": 0.784006427775097,
+    "events.band": 0.8756313854870502,
+    "events.weight": 0.8892645379872857
+   },
+   "lex": {
+    "mean.strongest": 0.9019040628301719,
+    "mean.weight": 0.868980452894972,
+    "events.all": 0.6993768102610468,
+    "events.band": 0.8668511001565097,
+    "events.weight": 0.8891199805091946
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.507159088865993,
+    "mean.weight": 0.6461920425839385,
+    "events.all": 0.454089999838296,
+    "events.band": 0.5750855910143563,
+    "events.weight": 0.5707066252036298
+   },
+   "spex+": {
+    "events.all": 0.47190272334485195,
+    "events.band": 0.7236232793005939,
+    "events.weight": 0.7350792054898546
+   },
+   "spex-": {
+    "events.all": 0.4087103116360443,
+    "events.band": 0.6405109346727126,
+    "events.weight": 0.6147723744329646
+   },
+   "spex": {
+    "mean.strongest": 0.4584981532159896,
+    "mean.weight": 0.6916240690229718,
+    "events.all": 0.48744069969681164,
+    "events.band": 0.7303775702955414,
+    "events.weight": 0.7369066684113842
+   },
+   "grex": {
+    "mean.strongest": 0.44446929038342126,
+    "mean.weight": 0.7153158442061054,
+    "events.all": 0.4901489957588432,
+    "events.band": 0.6976207571174585,
+    "events.weight": 0.6968578927011309
+   },
+   "igrex": {
+    "mean.weight": 0.7814505509720793,
+    "events.all": 0.5250124645056682,
+    "events.band": 0.8301903539757092,
+    "events.weight": 0.8124595993479222
+   },
+   "grms": {
+    "events.all": 0.5394340579594199,
+    "events.band": 0.7343011657540792,
+    "events.weight": 0.6995717825852946
+   },
+   "lex": {
+    "mean.strongest": 0.5836974740322187,
+    "mean.weight": 0.7592054157304643,
+    "events.all": 0.4749947777589043,
+    "events.band": 0.7866083872842444,
+    "events.weight": 0.7659105807825279
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.5366045041777392,
+    "mean.weight": 0.4032611717306316,
+    "events.all": 0.6073937461008078,
+    "events.band": 0.8781893102050007,
+    "events.weight": 0.8505267831460462
+   },
+   "spex+": {
+    "events.all": 0.7282869422008584,
+    "events.band": 0.8824904339099768,
+    "events.weight": 0.8876046430777426
+   },
+   "spex-": {
+    "events.all": 0.6947820069914574,
+    "events.band": 0.9104837409514831,
+    "events.weight": 0.8996248906751662
+   },
+   "spex": {
+    "mean.strongest": 0.78511857480609,
+    "mean.weight": 0.7352372575616583,
+    "events.all": 0.7503715598677236,
+    "events.band": 0.9115780520132837,
+    "events.weight": 0.9204298603078546
+   },
+   "grex": {
+    "mean.strongest": 0.7414421104090492,
+    "mean.weight": 0.7805891789227818,
+    "events.all": 0.7387074061346967,
+    "events.band": 0.8938640594160357,
+    "events.weight": 0.9054534343320229
+   },
+   "igrex": {
+    "mean.weight": 0.8316259004491554,
+    "events.all": 0.6580577363704769,
+    "events.band": 0.8370756303617972,
+    "events.weight": 0.8433252968304045
+   },
+   "grms": {
+    "events.all": 0.7051296599718622,
+    "events.band": 0.8785843140997948,
+    "events.weight": 0.8869179481274857
+   },
+   "lex": {
+    "mean.strongest": 0.9060592679777295,
+    "mean.weight": 0.845871443991934,
+    "events.all": 0.7323752682913158,
+    "events.band": 0.938396902275205,
+    "events.weight": 0.9264636879181878
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.47808620409698827,
+    "mean.weight": 0.5833180060355853,
+    "events.all": 0.5094107697979394,
+    "events.band": 0.7737124797004777,
+    "events.weight": 0.7289444146980333
+   },
+   "spex+": {
+    "events.all": 0.5817510103132483,
+    "events.band": 0.725245055538878,
+    "events.weight": 0.7199788786138585
+   },
+   "spex-": {
+    "events.all": 0.5410935618788877,
+    "events.band": 0.7371444710139232,
+    "events.weight": 0.6989203104120965
+   },
+   "spex": {
+    "mean.strongest": 0.5802592901789583,
+    "mean.weight": 0.6977484670378883,
+    "events.all": 0.6068176031764533,
+    "events.band": 0.7682761763873425,
+    "events.weight": 0.762244697650511
+   },
+   "grex": {
+    "mean.strongest": 0.5686882933746953,
+    "mean.weight": 0.6670614748903075,
+    "events.all": 0.6284233875324582,
+    "events.band": 0.7750929770391899,
+    "events.weight": 0.776539496229357
+   },
+   "igrex": {
+    "mean.weight": 0.7278829043370384,
+    "events.all": 0.6525587341728492,
+    "events.band": 0.7688463489265926,
+    "events.weight": 0.756341525530658
+   },
+   "grms": {
+    "events.all": 0.6977227523275507,
+    "events.band": 0.7790262599820046,
+    "events.weight": 0.7405263558253812
+   },
+   "lex": {
+    "mean.strongest": 0.6645485515361401,
+    "mean.weight": 0.6660845828321883,
+    "events.all": 0.6019467565560357,
+    "events.band": 0.7743022274517497,
+    "events.weight": 0.7601492601818245
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.8410444470835173,
+    "mean.weight": 0.8044399975665215,
+    "events.all": 0.8311397889131634,
+    "events.band": 0.7933723381652986,
+    "events.weight": 0.8360270371059538
+   },
+   "spex+": {
+    "events.all": 0.8724999749070025,
+    "events.band": 0.8845018577296132,
+    "events.weight": 0.9040292516019913
+   },
+   "spex-": {
+    "events.all": 0.8459375923440676,
+    "events.band": 0.8914130790462208,
+    "events.weight": 0.9067212985588993
+   },
+   "spex": {
+    "mean.strongest": 0.8878226173685395,
+    "mean.weight": 0.9039949349305691,
+    "events.all": 0.8812063204889371,
+    "events.band": 0.8846175255165186,
+    "events.weight": 0.9071081604137519
+   },
+   "grex": {
+    "mean.strongest": 0.870463141912528,
+    "mean.weight": 0.8896441008162632,
+    "events.all": 0.8727470833608459,
+    "events.band": 0.861074157450626,
+    "events.weight": 0.885573063640653
+   },
+   "igrex": {
+    "mean.weight": 0.9363954856248338,
+    "events.all": 0.904754377789434,
+    "events.band": 0.8536334789177904,
+    "events.weight": 0.8717421661753483
+   },
+   "grms": {
+    "events.all": 0.8806751580964893,
+    "events.band": 0.8612514957774785,
+    "events.weight": 0.9147825191377004
+   },
+   "lex": {
+    "mean.strongest": 0.8759239687562321,
+    "mean.weight": 0.9122814519174028,
+    "events.all": 0.9057072871002296,
+    "events.band": 0.8993763940904055,
+    "events.weight": 0.9253973832035742
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.5560292401631547,
+    "mean.weight": 0.524239711694086,
+    "events.all": 0.5807227703898993,
+    "events.band": 0.40727269579452824,
+    "events.weight": 0.5038842553695543
+   },
+   "spex+": {
+    "events.all": 0.7670031394102318,
+    "events.band": 0.899957892692331,
+    "events.weight": 0.923615914785447
+   },
+   "spex-": {
+    "events.all": 0.7508639267081622,
+    "events.band": 0.838909793336273,
+    "events.weight": 0.8695125353291935
+   },
+   "spex": {
+    "mean.strongest": 0.8489002702298437,
+    "mean.weight": 0.9071329772035636,
+    "events.all": 0.8062928629430448,
+    "events.band": 0.8997473242702558,
+    "events.weight": 0.9315921047902058
+   },
+   "grex": {
+    "mean.strongest": 0.7789154224871288,
+    "mean.weight": 0.8656011628716207,
+    "events.all": 0.7479507352411091,
+    "events.band": 0.8524821986407181,
+    "events.weight": 0.8763998364310231
+   },
+   "igrex": {
+    "mean.weight": 0.8855678358256466,
+    "events.all": 0.8006715330747761,
+    "events.band": 0.8539320479117039,
+    "events.weight": 0.8885658258948543
+   },
+   "grms": {
+    "events.all": 0.7278115104276466,
+    "events.band": 0.8806409484008071,
+    "events.weight": 0.8585720383236787
+   },
+   "lex": {
+    "mean.strongest": 0.8394210471618071,
+    "mean.weight": 0.8375181507712958,
+    "events.all": 0.7388947172758118,
+    "events.band": 0.893568450979458,
+    "events.weight": 0.8942588553942131
+   }
+  },
+  {
+   "case": "PHercParis4_20230702185753",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.5063095997956006,
+    "mean.weight": 0.5582827243081945,
+    "events.all": 0.5230417155710562,
+    "events.band": 0.7982683457067816,
+    "events.weight": 0.7649897361186434
+   },
+   "spex+": {
+    "events.all": 0.8588831848369087,
+    "events.band": 0.9125463832259212,
+    "events.weight": 0.936128573008144
+   },
+   "spex-": {
+    "events.all": 0.7894521139838896,
+    "events.band": 0.8852909628771137,
+    "events.weight": 0.8934443200343748
+   },
+   "spex": {
+    "mean.strongest": 0.8802456844660489,
+    "mean.weight": 0.8635981364508994,
+    "events.all": 0.8673257808188124,
+    "events.band": 0.9206916252950721,
+    "events.weight": 0.9387001162972877
+   },
+   "grex": {
+    "mean.strongest": 0.8520412259182516,
+    "mean.weight": 0.8982982532099997,
+    "events.all": 0.8313701317960982,
+    "events.band": 0.9157392005763837,
+    "events.weight": 0.9221575518956898
+   },
+   "igrex": {
+    "mean.weight": 0.9065681259481269,
+    "events.all": 0.750669082841611,
+    "events.band": 0.8657845974537204,
+    "events.weight": 0.8600931017631455
+   },
+   "grms": {
+    "events.all": 0.7227792334465482,
+    "events.band": 0.8716233606379999,
+    "events.weight": 0.861549290258031
+   },
+   "lex": {
+    "mean.strongest": 0.9338044117733904,
+    "mean.weight": 0.9114363245944296,
+    "events.all": 0.8490547026497477,
+    "events.band": 0.9410737368585232,
+    "events.weight": 0.9438766028697969
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.7451451497048854,
+    "mean.weight": 0.49927890825639887,
+    "events.all": 0.7109589994000206,
+    "events.band": 0.8121759986006711,
+    "events.weight": 0.8368698090348087
+   },
+   "spex+": {
+    "events.all": 0.7818818050286744,
+    "events.band": 0.9296656356442635,
+    "events.weight": 0.9203359920087201
+   },
+   "spex-": {
+    "events.all": 0.5226458748570909,
+    "events.band": 0.7776256560581878,
+    "events.weight": 0.7279552297150728
+   },
+   "spex": {
+    "mean.strongest": 0.8106269449448247,
+    "mean.weight": 0.855953884195953,
+    "events.all": 0.7504602540759684,
+    "events.band": 0.9292986609532168,
+    "events.weight": 0.9110153140564458
+   },
+   "grex": {
+    "mean.strongest": 0.838658694718102,
+    "mean.weight": 0.8651416999970248,
+    "events.all": 0.819895992927929,
+    "events.band": 0.9361470517440522,
+    "events.weight": 0.9290646257037455
+   },
+   "igrex": {
+    "mean.weight": 0.867281638554525,
+    "events.all": 0.7750533551540753,
+    "events.band": 0.8684130923250037,
+    "events.weight": 0.8540431115944244
+   },
+   "grms": {
+    "events.all": 0.786472544023917,
+    "events.band": 0.8981180240931799,
+    "events.weight": 0.8855874769498417
+   },
+   "lex": {
+    "mean.strongest": 0.9377969693366753,
+    "mean.weight": 0.8534270300311697,
+    "events.all": 0.7591031727473269,
+    "events.band": 0.9222379535077255,
+    "events.weight": 0.9086605855523535
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.3558198565977347,
+    "mean.weight": 0.562557383511435,
+    "events.all": 0.33895044108467826,
+    "events.band": 0.5802453636723004,
+    "events.weight": 0.5622014053273129
+   },
+   "spex+": {
+    "events.all": 0.5195673522849301,
+    "events.band": 0.7713717878515972,
+    "events.weight": 0.7639122945432479
+   },
+   "spex-": {
+    "events.all": 0.4893016673393493,
+    "events.band": 0.7470310630587591,
+    "events.weight": 0.7339935494454324
+   },
+   "spex": {
+    "mean.strongest": 0.5639133103227416,
+    "mean.weight": 0.7086201616567425,
+    "events.all": 0.5457595692581029,
+    "events.band": 0.7816028318919607,
+    "events.weight": 0.7768650682420487
+   },
+   "grex": {
+    "mean.strongest": 0.4874818313809864,
+    "mean.weight": 0.6414981250730737,
+    "events.all": 0.48721689790211725,
+    "events.band": 0.6764830120119507,
+    "events.weight": 0.6743601933831287
+   },
+   "igrex": {
+    "mean.weight": 0.6340280502977701,
+    "events.all": 0.4663058029069615,
+    "events.band": 0.49099245349031506,
+    "events.weight": 0.5187583550468255
+   },
+   "grms": {
+    "events.all": 0.47548610727875945,
+    "events.band": 0.6526830883593704,
+    "events.weight": 0.6397844564998193
+   },
+   "lex": {
+    "mean.strongest": 0.5850221905710522,
+    "mean.weight": 0.639144277749082,
+    "events.all": 0.46099439147978766,
+    "events.band": 0.6977154308869531,
+    "events.weight": 0.6842511314398015
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.6931946588471692,
+    "mean.weight": 0.6138474287082337,
+    "events.all": 0.6860731440121066,
+    "events.band": 0.892105670105405,
+    "events.weight": 0.897241312093218
+   },
+   "spex+": {
+    "events.all": 0.8049116351521554,
+    "events.band": 0.9261097100997998,
+    "events.weight": 0.9323052470120374
+   },
+   "spex-": {
+    "events.all": 0.7054438444199497,
+    "events.band": 0.8685091755735578,
+    "events.weight": 0.8601222951204399
+   },
+   "spex": {
+    "mean.strongest": 0.8355016356204773,
+    "mean.weight": 0.8619601840541572,
+    "events.all": 0.8184935199614424,
+    "events.band": 0.9309729228931823,
+    "events.weight": 0.9346873378787255
+   },
+   "grex": {
+    "mean.strongest": 0.8339835344846974,
+    "mean.weight": 0.8852944713475783,
+    "events.all": 0.8124757888160344,
+    "events.band": 0.926571386149432,
+    "events.weight": 0.9284274682892489
+   },
+   "igrex": {
+    "mean.weight": 0.8660075159554416,
+    "events.all": 0.725501572806587,
+    "events.band": 0.7936981494152753,
+    "events.weight": 0.8011847475046986
+   },
+   "grms": {
+    "events.all": 0.7615074281484219,
+    "events.band": 0.8642881641996107,
+    "events.weight": 0.8514936513409049
+   },
+   "lex": {
+    "mean.strongest": 0.939613289099328,
+    "mean.weight": 0.8955926700147023,
+    "events.all": 0.8183572584745207,
+    "events.band": 0.9403563971670276,
+    "events.weight": 0.9483105794090947
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.7426301338259018,
+    "mean.weight": 0.5378373711063711,
+    "events.all": 0.8068360912641634,
+    "events.band": 0.8182298627487151,
+    "events.weight": 0.8490413663656246
+   },
+   "spex+": {
+    "events.all": 0.8818392562988564,
+    "events.band": 0.889044284751008,
+    "events.weight": 0.9096995198917629
+   },
+   "spex-": {
+    "events.all": 0.8093780292392565,
+    "events.band": 0.8266061184466349,
+    "events.weight": 0.8396821295546517
+   },
+   "spex": {
+    "mean.strongest": 0.8734356864561897,
+    "mean.weight": 0.8013423390938565,
+    "events.all": 0.8741757111225754,
+    "events.band": 0.8937379703511613,
+    "events.weight": 0.9101080837205444
+   },
+   "grex": {
+    "mean.strongest": 0.8921057656475029,
+    "mean.weight": 0.7959873723076689,
+    "events.all": 0.8867414480730236,
+    "events.band": 0.8837116286175867,
+    "events.weight": 0.9059012132827717
+   },
+   "igrex": {
+    "mean.weight": 0.7853547057753886,
+    "events.all": 0.7939379912070655,
+    "events.band": 0.8036503433127391,
+    "events.weight": 0.8201514497426651
+   },
+   "grms": {
+    "events.all": 0.7418679625556673,
+    "events.band": 0.8182162466885711,
+    "events.weight": 0.8319194988322619
+   },
+   "lex": {
+    "mean.strongest": 0.8807868004692849,
+    "mean.weight": 0.7826551167906753,
+    "events.all": 0.8796081910222339,
+    "events.band": 0.8703235964686774,
+    "events.weight": 0.8911898805416658
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.6116407684438928,
+    "mean.weight": 0.6042229071315272,
+    "events.all": 0.5965237039523692,
+    "events.band": 0.547139117459454,
+    "events.weight": 0.563931942519518
+   },
+   "spex+": {
+    "events.all": 0.653993099299798,
+    "events.band": 0.6201990764864787,
+    "events.weight": 0.7051428374720129
+   },
+   "spex-": {
+    "events.all": 0.6730555083730138,
+    "events.band": 0.7272836367840964,
+    "events.weight": 0.7562771348919939
+   },
+   "spex": {
+    "mean.strongest": 0.6672249977033535,
+    "mean.weight": 0.7338034556839224,
+    "events.all": 0.6603643977868312,
+    "events.band": 0.6874758282854697,
+    "events.weight": 0.7444827756855555
+   },
+   "grex": {
+    "mean.strongest": 0.5717752765999639,
+    "mean.weight": 0.6594092400834192,
+    "events.all": 0.5840378675806688,
+    "events.band": 0.6155619965329653,
+    "events.weight": 0.6707580896927913
+   },
+   "igrex": {
+    "mean.weight": 0.6400779863408714,
+    "events.all": 0.536239495621599,
+    "events.band": 0.5820588692291249,
+    "events.weight": 0.6255395627482844
+   },
+   "grms": {
+    "events.all": 0.615331882847498,
+    "events.band": 0.7952574430100261,
+    "events.weight": 0.7729865075921576
+   },
+   "lex": {
+    "mean.strongest": 0.6035299323682223,
+    "mean.weight": 0.6452528072743604,
+    "events.all": 0.5777780110445419,
+    "events.band": 0.6218928082315321,
+    "events.weight": 0.6647966166563569
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.5802329342667193,
+    "mean.weight": 0.5934070566576457,
+    "events.all": 0.606048593495323,
+    "events.band": 0.6244346224712354,
+    "events.weight": 0.653868844829861
+   },
+   "spex+": {
+    "events.all": 0.7122749622140135,
+    "events.band": 0.7328916014155987,
+    "events.weight": 0.7752393905547446
+   },
+   "spex-": {
+    "events.all": 0.608040008021741,
+    "events.band": 0.68671244441178,
+    "events.weight": 0.7055372342072483
+   },
+   "spex": {
+    "mean.strongest": 0.6938869914279966,
+    "mean.weight": 0.7382354628236053,
+    "events.all": 0.6851026838350223,
+    "events.band": 0.7345884786547789,
+    "events.weight": 0.7676472661019318
+   },
+   "grex": {
+    "mean.strongest": 0.6760963920414477,
+    "mean.weight": 0.7508382517232852,
+    "events.all": 0.69397755039015,
+    "events.band": 0.7031413053303928,
+    "events.weight": 0.7384989311491685
+   },
+   "igrex": {
+    "mean.weight": 0.7742104959915652,
+    "events.all": 0.65125022563964,
+    "events.band": 0.7211610383092909,
+    "events.weight": 0.7590027688364925
+   },
+   "grms": {
+    "events.all": 0.6280082591765632,
+    "events.band": 0.711366636405514,
+    "events.weight": 0.7321001372697611
+   },
+   "lex": {
+    "mean.strongest": 0.6489181999680468,
+    "mean.weight": 0.732496619587493,
+    "events.all": 0.5831833381925491,
+    "events.band": 0.703018088652843,
+    "events.weight": 0.7162293702280448
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.5005906005275059,
+    "mean.weight": 0.6675734361071332,
+    "events.all": 0.5103926301018669,
+    "events.band": 0.5281719967222022,
+    "events.weight": 0.4646356830161175
+   },
+   "spex+": {
+    "events.all": 0.8554209025044927,
+    "events.band": 0.6838510940955299,
+    "events.weight": 0.690826128437911
+   },
+   "spex-": {
+    "events.all": 0.7741836319700272,
+    "events.band": 0.6931452322983064,
+    "events.weight": 0.6870215886626745
+   },
+   "spex": {
+    "mean.strongest": 0.7642898736801469,
+    "mean.weight": 0.7058326885112542,
+    "events.all": 0.7902546855271575,
+    "events.band": 0.6750029250108285,
+    "events.weight": 0.676335032188663
+   },
+   "grex": {
+    "mean.strongest": 0.632950894300264,
+    "mean.weight": 0.7045691093433746,
+    "events.all": 0.6157487526415222,
+    "events.band": 0.5618720419561936,
+    "events.weight": 0.5530637759368499
+   },
+   "igrex": {
+    "mean.weight": 0.6706881308291814,
+    "events.all": 0.513185737266228,
+    "events.band": 0.4281755593999924,
+    "events.weight": 0.4605484920524862
+   },
+   "grms": {
+    "events.all": 0.5231549515545302,
+    "events.band": 0.45546893387259846,
+    "events.weight": 0.4693394112479934
+   },
+   "lex": {
+    "mean.strongest": 0.5258078877894384,
+    "mean.weight": 0.685443027693553,
+    "events.all": 0.7125791529395545,
+    "events.band": 0.5906741604598793,
+    "events.weight": 0.5922933763690758
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.6918946355315593,
+    "mean.weight": 0.5587197984702849,
+    "events.all": 0.697992427861128,
+    "events.band": 0.7963437011217986,
+    "events.weight": 0.813397112430338
+   },
+   "spex+": {
+    "events.all": 0.7120793270489663,
+    "events.band": 0.8665451188696044,
+    "events.weight": 0.8736609548605906
+   },
+   "spex-": {
+    "events.all": 0.6349349081693243,
+    "events.band": 0.7449828277221526,
+    "events.weight": 0.743792464101861
+   },
+   "spex": {
+    "mean.strongest": 0.7076571918493677,
+    "mean.weight": 0.7342080245566025,
+    "events.all": 0.7162074541912424,
+    "events.band": 0.8518819604567456,
+    "events.weight": 0.8611693883597411
+   },
+   "grex": {
+    "mean.strongest": 0.718772172463612,
+    "mean.weight": 0.7853144514034286,
+    "events.all": 0.7161489271932583,
+    "events.band": 0.8636511218710392,
+    "events.weight": 0.864598881644848
+   },
+   "igrex": {
+    "mean.weight": 0.78053403142878,
+    "events.all": 0.6854289469551308,
+    "events.band": 0.7704791446651207,
+    "events.weight": 0.7631154700081838
+   },
+   "grms": {
+    "events.all": 0.7658970471132602,
+    "events.band": 0.818749844061228,
+    "events.weight": 0.8092174952605098
+   },
+   "lex": {
+    "mean.strongest": 0.8613652220978643,
+    "mean.weight": 0.8222677285602993,
+    "events.all": 0.7473070017491413,
+    "events.band": 0.8823035559852087,
+    "events.weight": 0.8879022383143725
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.6896576195129762,
+    "mean.weight": 0.5703875915582373,
+    "events.all": 0.7269427602020425,
+    "events.band": 0.8206615792278196,
+    "events.weight": 0.8396715815395686
+   },
+   "spex+": {
+    "events.all": 0.7620621392667764,
+    "events.band": 0.7295781767575169,
+    "events.weight": 0.7863851619444279
+   },
+   "spex-": {
+    "events.all": 0.6245318559716135,
+    "events.band": 0.7559921542161679,
+    "events.weight": 0.7649510710108384
+   },
+   "spex": {
+    "mean.strongest": 0.7172141777851668,
+    "mean.weight": 0.6066324303489566,
+    "events.all": 0.754518789514981,
+    "events.band": 0.7789603729263815,
+    "events.weight": 0.8182683197538299
+   },
+   "grex": {
+    "mean.strongest": 0.787088469364544,
+    "mean.weight": 0.8071486769488134,
+    "events.all": 0.7975797794465768,
+    "events.band": 0.8483499586839237,
+    "events.weight": 0.8577724876729524
+   },
+   "igrex": {
+    "mean.weight": 0.7296981922241955,
+    "events.all": 0.6006582898178915,
+    "events.band": 0.6771455734894227,
+    "events.weight": 0.6868055596535487
+   },
+   "grms": {
+    "events.all": 0.6306783823548169,
+    "events.band": 0.8435534804105043,
+    "events.weight": 0.7937194777645165
+   },
+   "lex": {
+    "mean.strongest": 0.8996275040060451,
+    "mean.weight": 0.8751857527408449,
+    "events.all": 0.8824631101716194,
+    "events.band": 0.9491213229516108,
+    "events.weight": 0.9557077941434358
+   }
+  },
+  {
+   "case": "PHercParis4_20230929220926",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.39974253677176275,
+    "mean.weight": 0.5582224715538371,
+    "events.all": 0.43947624279854286,
+    "events.band": 0.5552992907207287,
+    "events.weight": 0.5237625262654645
+   },
+   "spex+": {
+    "events.all": 0.5633289076368608,
+    "events.band": 0.7114210603629584,
+    "events.weight": 0.7050216508179832
+   },
+   "spex-": {
+    "events.all": 0.44030443803707775,
+    "events.band": 0.6539717300268443,
+    "events.weight": 0.6130440518956635
+   },
+   "spex": {
+    "mean.strongest": 0.5426206554581342,
+    "mean.weight": 0.6631400873025006,
+    "events.all": 0.5669878000339703,
+    "events.band": 0.6906207178181559,
+    "events.weight": 0.6914624541050278
+   },
+   "grex": {
+    "mean.strongest": 0.504575759762741,
+    "mean.weight": 0.5887461857953439,
+    "events.all": 0.5373713360310404,
+    "events.band": 0.5964254772493142,
+    "events.weight": 0.583011579918099
+   },
+   "igrex": {
+    "mean.weight": 0.5889072737023235,
+    "events.all": 0.37554221116900743,
+    "events.band": 0.47738994202975826,
+    "events.weight": 0.45276838306857037
+   },
+   "grms": {
+    "events.all": 0.4741222229875118,
+    "events.band": 0.5820729211898111,
+    "events.weight": 0.5395706045538853
+   },
+   "lex": {
+    "mean.strongest": 0.4891804306074463,
+    "mean.weight": 0.5457748207298869,
+    "events.all": 0.48366978580352576,
+    "events.band": 0.6809941561890225,
+    "events.weight": 0.6464225112986005
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.5744376980489921,
+    "mean.weight": 0.5351392962318705,
+    "events.all": 0.5952742231408065,
+    "events.band": 0.6586642951506476,
+    "events.weight": 0.656879084407137
+   },
+   "spex+": {
+    "events.all": 0.539442742093834,
+    "events.band": 0.6731013150361742,
+    "events.weight": 0.6609034894320909
+   },
+   "spex-": {
+    "events.all": 0.5676103242017586,
+    "events.band": 0.6812561208444409,
+    "events.weight": 0.6677541769243854
+   },
+   "spex": {
+    "mean.strongest": 0.5661496972297954,
+    "mean.weight": 0.6611865966025413,
+    "events.all": 0.5661389440369183,
+    "events.band": 0.717811012670485,
+    "events.weight": 0.6990672034932769
+   },
+   "grex": {
+    "mean.strongest": 0.5286738260608751,
+    "mean.weight": 0.5924272475544,
+    "events.all": 0.5370670093717426,
+    "events.band": 0.6471415712607154,
+    "events.weight": 0.6190198935391901
+   },
+   "igrex": {
+    "mean.weight": 0.6471057875264357,
+    "events.all": 0.5944988185351138,
+    "events.band": 0.6822830055827105,
+    "events.weight": 0.6802733332332634
+   },
+   "grms": {
+    "events.all": 0.4962490639292477,
+    "events.band": 0.7344550576217892,
+    "events.weight": 0.6184806073619643
+   },
+   "lex": {
+    "mean.strongest": 0.6583997123880946,
+    "mean.weight": 0.6299121550198555,
+    "events.all": 0.5411472587092845,
+    "events.band": 0.6769191503223315,
+    "events.weight": 0.6585893842523701
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.6358003526999543,
+    "mean.weight": 0.603847061394501,
+    "events.all": 0.6312988323762211,
+    "events.band": 0.7351095830306075,
+    "events.weight": 0.7449792790689601
+   },
+   "spex+": {
+    "events.all": 0.7210669555197022,
+    "events.band": 0.8211223525400821,
+    "events.weight": 0.7646946101397936
+   },
+   "spex-": {
+    "events.all": 0.7052190178812097,
+    "events.band": 0.7519471443304532,
+    "events.weight": 0.7193920523705041
+   },
+   "spex": {
+    "mean.strongest": 0.7267473732952534,
+    "mean.weight": 0.6953343525911124,
+    "events.all": 0.7322302520493151,
+    "events.band": 0.8042521894956391,
+    "events.weight": 0.7514833730340692
+   },
+   "grex": {
+    "mean.strongest": 0.7161160821359281,
+    "mean.weight": 0.6932821875635884,
+    "events.all": 0.7150115717633321,
+    "events.band": 0.7838736195530265,
+    "events.weight": 0.7530571648570656
+   },
+   "igrex": {
+    "mean.weight": 0.7247875951834052,
+    "events.all": 0.7328234201291852,
+    "events.band": 0.7428109416275894,
+    "events.weight": 0.7275131928676387
+   },
+   "grms": {
+    "events.all": 0.6869888569896082,
+    "events.band": 0.5885708022352144,
+    "events.weight": 0.633402241836098
+   },
+   "lex": {
+    "mean.strongest": 0.728939496234795,
+    "mean.weight": 0.6863294752256405,
+    "events.all": 0.709025248603968,
+    "events.band": 0.8218713661427173,
+    "events.weight": 0.7821053192932496
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.4468674472454609,
+    "mean.weight": 0.4075078932075913,
+    "events.all": 0.4153534994974964,
+    "events.band": 0.42587167642988416,
+    "events.weight": 0.45942934371852506
+   },
+   "spex+": {
+    "events.all": 0.6749912358792585,
+    "events.band": 0.6957519787149564,
+    "events.weight": 0.7449972749884668
+   },
+   "spex-": {
+    "events.all": 0.446006407115612,
+    "events.band": 0.43932183904630795,
+    "events.weight": 0.44335296449287787
+   },
+   "spex": {
+    "mean.strongest": 0.640082553297964,
+    "mean.weight": 0.5114746842259811,
+    "events.all": 0.6407837278613013,
+    "events.band": 0.6399313907477371,
+    "events.weight": 0.6875344697345145
+   },
+   "grex": {
+    "mean.strongest": 0.6184051548005449,
+    "mean.weight": 0.5742412099922073,
+    "events.all": 0.6218878506006017,
+    "events.band": 0.6273217905757866,
+    "events.weight": 0.6721740648539078
+   },
+   "igrex": {
+    "mean.weight": 0.5398247365030312,
+    "events.all": 0.46314232039866904,
+    "events.band": 0.5644011236869152,
+    "events.weight": 0.5748809514994179
+   },
+   "grms": {
+    "events.all": 0.5638559518539845,
+    "events.band": 0.6356926029553812,
+    "events.weight": 0.6421897071231107
+   },
+   "lex": {
+    "mean.strongest": 0.7274709825578409,
+    "mean.weight": 0.6318628103882084,
+    "events.all": 0.5930651361129281,
+    "events.band": 0.7202546462314884,
+    "events.weight": 0.7339266659528788
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.5711638589363244,
+    "mean.weight": 0.5041761254069573,
+    "events.all": 0.5119091485998676,
+    "events.band": 0.5661029789668788,
+    "events.weight": 0.5618109200283835
+   },
+   "spex+": {
+    "events.all": 0.8333099491996613,
+    "events.band": 0.8162399166784587,
+    "events.weight": 0.8796927714536145
+   },
+   "spex-": {
+    "events.all": 0.7202066952638503,
+    "events.band": 0.6857600295757919,
+    "events.weight": 0.7134933402187738
+   },
+   "spex": {
+    "mean.strongest": 0.8072176478359698,
+    "mean.weight": 0.6896754677383105,
+    "events.all": 0.8066293912160909,
+    "events.band": 0.7814332599953754,
+    "events.weight": 0.8344808608289934
+   },
+   "grex": {
+    "mean.strongest": 0.8277550772107845,
+    "mean.weight": 0.7890451483628262,
+    "events.all": 0.8141775612649474,
+    "events.band": 0.7361880022836877,
+    "events.weight": 0.7918438529718503
+   },
+   "igrex": {
+    "mean.weight": 0.7391780368988204,
+    "events.all": 0.7013231413672731,
+    "events.band": 0.6061590448203032,
+    "events.weight": 0.6395991711349637
+   },
+   "grms": {
+    "events.all": 0.7523656282439193,
+    "events.band": 0.6194072035781318,
+    "events.weight": 0.6552210998359165
+   },
+   "lex": {
+    "mean.strongest": 0.8720589142702747,
+    "mean.weight": 0.8084753844269029,
+    "events.all": 0.7957887871142676,
+    "events.band": 0.8004626308133509,
+    "events.weight": 0.8241959539864488
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.49204618722417925,
+    "mean.weight": 0.3151167082633208,
+    "events.all": 0.5170275198451585,
+    "events.band": 0.5388862435681182,
+    "events.weight": 0.5873280130428167
+   },
+   "spex+": {
+    "events.all": 0.44545412021261,
+    "events.band": 0.4502680269045179,
+    "events.weight": 0.4840835674940024
+   },
+   "spex-": {
+    "events.all": 0.4000456386509867,
+    "events.band": 0.40383528743583463,
+    "events.weight": 0.44237620476683565
+   },
+   "spex": {
+    "mean.strongest": 0.43220900469718404,
+    "mean.weight": 0.3554545594608104,
+    "events.all": 0.4542973591589288,
+    "events.band": 0.44671799566968684,
+    "events.weight": 0.4955730147787886
+   },
+   "grex": {
+    "mean.strongest": 0.4081660697744897,
+    "mean.weight": 0.38727794544807725,
+    "events.all": 0.4112355475183653,
+    "events.band": 0.5080710311186667,
+    "events.weight": 0.526665287080433
+   },
+   "igrex": {
+    "mean.weight": 0.4215681726889158,
+    "events.all": 0.49318336531368184,
+    "events.band": 0.48510031057280867,
+    "events.weight": 0.5393606665412879
+   },
+   "grms": {
+    "events.all": 0.5739280195538653,
+    "events.band": 0.565403699371503,
+    "events.weight": 0.6170659682701565
+   },
+   "lex": {
+    "mean.strongest": 0.6229028803977487,
+    "mean.weight": 0.4959252229135177,
+    "events.all": 0.46907658731060475,
+    "events.band": 0.5830554376633541,
+    "events.weight": 0.6388973353814911
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.654341207830105,
+    "mean.weight": 0.5071988523899598,
+    "events.all": 0.6530139578320713,
+    "events.band": 0.7874538720315822,
+    "events.weight": 0.8067913405070225
+   },
+   "spex+": {
+    "events.all": 0.6276151891276159,
+    "events.band": 0.7988173452019574,
+    "events.weight": 0.7855471888360652
+   },
+   "spex-": {
+    "events.all": 0.5989386208809743,
+    "events.band": 0.7304368913667517,
+    "events.weight": 0.7236671063013519
+   },
+   "spex": {
+    "mean.strongest": 0.6637191810322113,
+    "mean.weight": 0.582720095646854,
+    "events.all": 0.649584842313755,
+    "events.band": 0.8072630183881709,
+    "events.weight": 0.8002485803539577
+   },
+   "grex": {
+    "mean.strongest": 0.6898007567104353,
+    "mean.weight": 0.6459804142453165,
+    "events.all": 0.6844897187926959,
+    "events.band": 0.8274257448371304,
+    "events.weight": 0.8182089206021955
+   },
+   "igrex": {
+    "mean.weight": 0.6483142466475248,
+    "events.all": 0.6916356539765358,
+    "events.band": 0.7344814604176098,
+    "events.weight": 0.7241083171947139
+   },
+   "grms": {
+    "events.all": 0.5792029926905659,
+    "events.band": 0.6988814984631334,
+    "events.weight": 0.6597060469838016
+   },
+   "lex": {
+    "mean.strongest": 0.791269887725902,
+    "mean.weight": 0.708728398346822,
+    "events.all": 0.6788176623541295,
+    "events.band": 0.8648429760012288,
+    "events.weight": 0.860209548346967
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.6974658753625306,
+    "mean.weight": 0.5803219662374168,
+    "events.all": 0.7157868614029819,
+    "events.band": 0.7471881199889667,
+    "events.weight": 0.7257079811302761
+   },
+   "spex+": {
+    "events.all": 0.6411823220304929,
+    "events.band": 0.603828052849206,
+    "events.weight": 0.6029072496302643
+   },
+   "spex-": {
+    "events.all": 0.6584670445182764,
+    "events.band": 0.6212954793173989,
+    "events.weight": 0.6192009328819155
+   },
+   "spex": {
+    "mean.strongest": 0.6422424116275773,
+    "mean.weight": 0.5755638712914914,
+    "events.all": 0.65463968971977,
+    "events.band": 0.6139156161284925,
+    "events.weight": 0.6100813167720163
+   },
+   "grex": {
+    "mean.strongest": 0.6637128393970744,
+    "mean.weight": 0.6025546580487884,
+    "events.all": 0.6744846392457614,
+    "events.band": 0.6633981323554176,
+    "events.weight": 0.6603203381390848
+   },
+   "igrex": {
+    "mean.weight": 0.616719523753674,
+    "events.all": 0.605539293560648,
+    "events.band": 0.6268724675055544,
+    "events.weight": 0.5958000873762704
+   },
+   "grms": {
+    "events.all": 0.5921404182458159,
+    "events.band": 0.5808684973036597,
+    "events.weight": 0.6247824378557423
+   },
+   "lex": {
+    "mean.strongest": 0.6671783996632993,
+    "mean.weight": 0.6052350880456772,
+    "events.all": 0.6543357665039037,
+    "events.band": 0.6337716882391998,
+    "events.weight": 0.6315013823812768
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.6709110813069625,
+    "mean.weight": 0.6438127887317614,
+    "events.all": 0.7152082066730641,
+    "events.band": 0.5077561914135297,
+    "events.weight": 0.5114606080532605
+   },
+   "spex+": {
+    "events.all": 0.7335850433549584,
+    "events.band": 0.4975604143244705,
+    "events.weight": 0.5252782412361453
+   },
+   "spex-": {
+    "events.all": 0.6195360253293879,
+    "events.band": 0.560966913579772,
+    "events.weight": 0.5632780684688211
+   },
+   "spex": {
+    "mean.strongest": 0.6683862897471271,
+    "mean.weight": 0.6443988184976058,
+    "events.all": 0.6610938218043668,
+    "events.band": 0.5021301255293228,
+    "events.weight": 0.522965345070128
+   },
+   "grex": {
+    "mean.strongest": 0.6603187734214242,
+    "mean.weight": 0.525324114877652,
+    "events.all": 0.6547340778762201,
+    "events.band": 0.4539701273193855,
+    "events.weight": 0.4698917634761386
+   },
+   "igrex": {
+    "mean.weight": 0.5303011648049928,
+    "events.all": 0.6829418040562888,
+    "events.band": 0.5012600274415305,
+    "events.weight": 0.5266545705694123
+   },
+   "grms": {
+    "events.all": 0.6767277269531357,
+    "events.band": 0.698423977932692,
+    "events.weight": 0.6712645004874708
+   },
+   "lex": {
+    "mean.strongest": 0.7624473695869981,
+    "mean.weight": 0.41962025678815973,
+    "events.all": 0.7207896598404654,
+    "events.band": 0.5424358838201431,
+    "events.weight": 0.5614446239093887
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.6776827623004533,
+    "mean.weight": 0.6359872180629162,
+    "events.all": 0.6804992108622275,
+    "events.band": 0.6308205383668121,
+    "events.weight": 0.6257745880482148
+   },
+   "spex+": {
+    "events.all": 0.8617439851850666,
+    "events.band": 0.7841381311722306,
+    "events.weight": 0.8370311215139982
+   },
+   "spex-": {
+    "events.all": 0.8175444061257953,
+    "events.band": 0.7846273213962047,
+    "events.weight": 0.8099872521695255
+   },
+   "spex": {
+    "mean.strongest": 0.8750684515637287,
+    "mean.weight": 0.7887279655767511,
+    "events.all": 0.865605044278401,
+    "events.band": 0.7876209537610004,
+    "events.weight": 0.8375506162780751
+   },
+   "grex": {
+    "mean.strongest": 0.861414382579538,
+    "mean.weight": 0.8243249655100177,
+    "events.all": 0.8454517104717502,
+    "events.band": 0.8041720390224542,
+    "events.weight": 0.8298025111336297
+   },
+   "igrex": {
+    "mean.weight": 0.808141689384491,
+    "events.all": 0.8432486029917912,
+    "events.band": 0.7264940895311475,
+    "events.weight": 0.8015353811058606
+   },
+   "grms": {
+    "events.all": 0.835645992225367,
+    "events.band": 0.8281763304090719,
+    "events.weight": 0.8527055746355378
+   },
+   "lex": {
+    "mean.strongest": 0.7859459762097714,
+    "mean.weight": 0.755724936519718,
+    "events.all": 0.851687113989389,
+    "events.band": 0.8209131793700915,
+    "events.weight": 0.8485792693524848
+   }
+  },
+  {
+   "case": "PHercParis4_20231007101619",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.654802328509721,
+    "mean.weight": 0.6083364599891196,
+    "events.all": 0.6242088145528416,
+    "events.band": 0.5715613925982619,
+    "events.weight": 0.5852274261786566
+   },
+   "spex+": {
+    "events.all": 0.7561937501388563,
+    "events.band": 0.7758836524365889,
+    "events.weight": 0.8334461643081564
+   },
+   "spex-": {
+    "events.all": 0.7208133627665329,
+    "events.band": 0.784266020167235,
+    "events.weight": 0.807808296271365
+   },
+   "spex": {
+    "mean.strongest": 0.763521512959532,
+    "mean.weight": 0.8131357923703353,
+    "events.all": 0.7535330530914391,
+    "events.band": 0.7916428966797383,
+    "events.weight": 0.8482653278409151
+   },
+   "grex": {
+    "mean.strongest": 0.6906626161829476,
+    "mean.weight": 0.7328573794669793,
+    "events.all": 0.6733812939812506,
+    "events.band": 0.7080377008872246,
+    "events.weight": 0.7453260063576805
+   },
+   "igrex": {
+    "mean.weight": 0.7186022048287073,
+    "events.all": 0.7086126287403457,
+    "events.band": 0.703203499732383,
+    "events.weight": 0.7134885765332406
+   },
+   "grms": {
+    "events.all": 0.6997682202330973,
+    "events.band": 0.7567721010674684,
+    "events.weight": 0.773240740498788
+   },
+   "lex": {
+    "mean.strongest": 0.7962811639700615,
+    "mean.weight": 0.7279306064445111,
+    "events.all": 0.7165706839394753,
+    "events.band": 0.7605726078387084,
+    "events.weight": 0.7916251115701219
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.8421356202488879,
+    "mean.weight": 0.5834714342023762,
+    "events.all": 0.7463665521707303,
+    "events.band": 0.5926198772453404,
+    "events.weight": 0.6111306132102032
+   },
+   "spex+": {
+    "events.all": 0.7465691581733206,
+    "events.band": 0.5392131223604932,
+    "events.weight": 0.5763477898530323
+   },
+   "spex-": {
+    "events.all": 0.7366298597894025,
+    "events.band": 0.5822618165437243,
+    "events.weight": 0.6079472267582634
+   },
+   "spex": {
+    "mean.strongest": 0.7182978005518329,
+    "mean.weight": 0.555119819809674,
+    "events.all": 0.7148370651500647,
+    "events.band": 0.6014176338757813,
+    "events.weight": 0.6149695320682471
+   },
+   "grex": {
+    "mean.strongest": 0.6895170088405879,
+    "mean.weight": 0.5038108407004899,
+    "events.all": 0.6571020665578017,
+    "events.band": 0.5215403074497438,
+    "events.weight": 0.517045495804944
+   },
+   "igrex": {
+    "mean.weight": 0.6071725525085871,
+    "events.all": 0.7496949557970607,
+    "events.band": 0.6081094701278225,
+    "events.weight": 0.5781412602060927
+   },
+   "grms": {
+    "events.all": 0.7450606047637818,
+    "events.band": 0.15367108958837772,
+    "events.weight": 0.3797689374401712
+   },
+   "lex": {
+    "mean.strongest": 0.8021246466580325,
+    "mean.weight": 0.5426242693845374,
+    "events.all": 0.7849561844698463,
+    "events.band": 0.5270745289712259,
+    "events.weight": 0.5619810710062504
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.525037951314808,
+    "mean.weight": 0.23087785108416456,
+    "events.all": 0.550673158442801,
+    "events.band": 0.522487354272018,
+    "events.weight": 0.5074236652348458
+   },
+   "spex+": {
+    "events.all": 0.5671400359132207,
+    "events.band": 0.6899641000002199,
+    "events.weight": 0.6269884468100654
+   },
+   "spex-": {
+    "events.all": 0.4787100300158751,
+    "events.band": 0.5322160577793336,
+    "events.weight": 0.44039791746675566
+   },
+   "spex": {
+    "mean.strongest": 0.6183089737981426,
+    "mean.weight": 0.41679537110410786,
+    "events.all": 0.5941254944509865,
+    "events.band": 0.7130257871998682,
+    "events.weight": 0.6557059299954362
+   },
+   "grex": {
+    "mean.strongest": 0.5954722826909993,
+    "mean.weight": 0.4168866228787373,
+    "events.all": 0.620221138244218,
+    "events.band": 0.691168678396277,
+    "events.weight": 0.662748643013629
+   },
+   "igrex": {
+    "mean.weight": 0.4928739545668215,
+    "events.all": 0.6641794818340084,
+    "events.band": 0.7050294931367977,
+    "events.weight": 0.7007965102129631
+   },
+   "grms": {
+    "events.all": 0.729983885066727,
+    "events.band": 0.47025714725396595,
+    "events.weight": 0.5574467336967854
+   },
+   "lex": {
+    "mean.strongest": 0.6578159898563706,
+    "mean.weight": 0.42374952592415127,
+    "events.all": 0.5002020217790514,
+    "events.band": 0.7017800504248125,
+    "events.weight": 0.6238322348268581
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.7960364070211721,
+    "mean.weight": 0.5281872856753365,
+    "events.all": 0.7809259401602168,
+    "events.band": 0.6060130289755358,
+    "events.weight": 0.6464279045812431
+   },
+   "spex+": {
+    "events.all": 0.64168622129428,
+    "events.band": 0.6511202001987886,
+    "events.weight": 0.6546998138079435
+   },
+   "spex-": {
+    "events.all": 0.6727743581239893,
+    "events.band": 0.5775258593127642,
+    "events.weight": 0.5872993054721937
+   },
+   "spex": {
+    "mean.strongest": 0.7171680351443801,
+    "mean.weight": 0.6785570937853296,
+    "events.all": 0.679864349200539,
+    "events.band": 0.653304933225127,
+    "events.weight": 0.6637368232655972
+   },
+   "grex": {
+    "mean.strongest": 0.6757717109591838,
+    "mean.weight": 0.6346122257513243,
+    "events.all": 0.6400163226137966,
+    "events.band": 0.6207389608737803,
+    "events.weight": 0.6232065930088626
+   },
+   "igrex": {
+    "mean.weight": 0.6964713324982778,
+    "events.all": 0.631586734787691,
+    "events.band": 0.6361105519017625,
+    "events.weight": 0.6695393490214204
+   },
+   "grms": {
+    "events.all": 0.7176791916850658,
+    "events.band": 0.5943327867804263,
+    "events.weight": 0.6601549912977687
+   },
+   "lex": {
+    "mean.strongest": 0.8655704510001879,
+    "mean.weight": 0.6828048420002574,
+    "events.all": 0.7560896050955946,
+    "events.band": 0.688512562111714,
+    "events.weight": 0.695280365779853
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.6579515189140791,
+    "mean.weight": 0.419984637537873,
+    "events.all": 0.6082373055212953,
+    "events.band": 0.5074278655128343,
+    "events.weight": 0.5267770001620854
+   },
+   "spex+": {
+    "events.all": 0.60917451976115,
+    "events.band": 0.7673765743583767,
+    "events.weight": 0.7157289424535421
+   },
+   "spex-": {
+    "events.all": 0.5393219174096943,
+    "events.band": 0.6903928043712337,
+    "events.weight": 0.6289801402908064
+   },
+   "spex": {
+    "mean.strongest": 0.6765039648936694,
+    "mean.weight": 0.6477261220614341,
+    "events.all": 0.6378422209302604,
+    "events.band": 0.7910761026804006,
+    "events.weight": 0.7455439593475583
+   },
+   "grex": {
+    "mean.strongest": 0.6199184632405538,
+    "mean.weight": 0.6123069712867345,
+    "events.all": 0.6285250281508804,
+    "events.band": 0.7459480814732278,
+    "events.weight": 0.7135446950916458
+   },
+   "igrex": {
+    "mean.weight": 0.6102873303575493,
+    "events.all": 0.6597574219863566,
+    "events.band": 0.6909728460865017,
+    "events.weight": 0.6788311620736639
+   },
+   "grms": {
+    "events.all": 0.6139435810470188,
+    "events.band": 0.5143265881786178,
+    "events.weight": 0.6304524668514335
+   },
+   "lex": {
+    "mean.strongest": 0.7198076587444912,
+    "mean.weight": 0.6355595491034441,
+    "events.all": 0.5540895063484848,
+    "events.band": 0.6821064826090831,
+    "events.weight": 0.6531749424597065
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.7398435020416073,
+    "mean.weight": 0.6214606195259071,
+    "events.all": 0.6935929293223033,
+    "events.band": 0.6000426593425693,
+    "events.weight": 0.5967864492283328
+   },
+   "spex+": {
+    "events.all": 0.6219143516992454,
+    "events.band": 0.5676654074783277,
+    "events.weight": 0.56675529008794
+   },
+   "spex-": {
+    "events.all": 0.6892514392340365,
+    "events.band": 0.5447337316109161,
+    "events.weight": 0.572193597805447
+   },
+   "spex": {
+    "mean.strongest": 0.6461819893220678,
+    "mean.weight": 0.6056221336649985,
+    "events.all": 0.6540787430796664,
+    "events.band": 0.5747216399689442,
+    "events.weight": 0.595989919128007
+   },
+   "grex": {
+    "mean.strongest": 0.5480858214909082,
+    "mean.weight": 0.49650904757557623,
+    "events.all": 0.535326100309028,
+    "events.band": 0.442418144551559,
+    "events.weight": 0.42499437252506006
+   },
+   "igrex": {
+    "mean.weight": 0.47758538037177906,
+    "events.all": 0.5223864657443011,
+    "events.band": 0.5801176840831419,
+    "events.weight": 0.521024713936068
+   },
+   "grms": {
+    "events.all": 0.5527661607899411,
+    "events.band": 0.49572263606056827,
+    "events.weight": 0.5052890797929938
+   },
+   "lex": {
+    "mean.strongest": 0.5666165297319653,
+    "mean.weight": 0.5288271920938757,
+    "events.all": 0.5459917062209503,
+    "events.band": 0.47147211982448783,
+    "events.weight": 0.4598701128798278
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.6540096352862577,
+    "mean.weight": 0.7202640611272749,
+    "events.all": 0.7026875516403223,
+    "events.band": 0.6135233854653221,
+    "events.weight": 0.6575144445943667
+   },
+   "spex+": {
+    "events.all": 0.8115412205808025,
+    "events.band": 0.8368289464600968,
+    "events.weight": 0.8804023938418982
+   },
+   "spex-": {
+    "events.all": 0.7667726723002086,
+    "events.band": 0.8184531928517925,
+    "events.weight": 0.8394591223091931
+   },
+   "spex": {
+    "mean.strongest": 0.8431103592986636,
+    "mean.weight": 0.856769802799754,
+    "events.all": 0.8336792451975298,
+    "events.band": 0.8551249597367796,
+    "events.weight": 0.8858944359684852
+   },
+   "grex": {
+    "mean.strongest": 0.8609447488507341,
+    "mean.weight": 0.8775956680455603,
+    "events.all": 0.8429362358672845,
+    "events.band": 0.8057653597712565,
+    "events.weight": 0.8578913551660226
+   },
+   "igrex": {
+    "mean.weight": 0.891287409309511,
+    "events.all": 0.8477620738801569,
+    "events.band": 0.8063243788222144,
+    "events.weight": 0.8335247849119335
+   },
+   "grms": {
+    "events.all": 0.8073443522140985,
+    "events.band": 0.7735185537440542,
+    "events.weight": 0.8130033218974376
+   },
+   "lex": {
+    "mean.strongest": 0.9116544120384106,
+    "mean.weight": 0.891342466117703,
+    "events.all": 0.8762657700069544,
+    "events.band": 0.9006726706281385,
+    "events.weight": 0.9220565508493734
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.733435267048411,
+    "mean.weight": 0.44513054410421804,
+    "events.all": 0.754047101722447,
+    "events.band": 0.6177873801446777,
+    "events.weight": 0.6786143517195699
+   },
+   "spex+": {
+    "events.all": 0.7889569613370638,
+    "events.band": 0.6496194215896216,
+    "events.weight": 0.7008815771988207
+   },
+   "spex-": {
+    "events.all": 0.7203517304789578,
+    "events.band": 0.6068960796016399,
+    "events.weight": 0.6594735768266883
+   },
+   "spex": {
+    "mean.strongest": 0.757133229897303,
+    "mean.weight": 0.6059684752730817,
+    "events.all": 0.7858508136042669,
+    "events.band": 0.6530133032518818,
+    "events.weight": 0.710417308146373
+   },
+   "grex": {
+    "mean.strongest": 0.7932405801451731,
+    "mean.weight": 0.6405274732484074,
+    "events.all": 0.8022424876915915,
+    "events.band": 0.688460857974593,
+    "events.weight": 0.7294517527456624
+   },
+   "igrex": {
+    "mean.weight": 0.6661884387421028,
+    "events.all": 0.7689996340030703,
+    "events.band": 0.748405174794417,
+    "events.weight": 0.7723327015364908
+   },
+   "grms": {
+    "events.all": 0.7994117977442372,
+    "events.band": 0.7818926070445757,
+    "events.weight": 0.801028188184218
+   },
+   "lex": {
+    "mean.strongest": 0.8455603727776697,
+    "mean.weight": 0.6790112488989377,
+    "events.all": 0.7819825061915561,
+    "events.band": 0.7426931794135936,
+    "events.weight": 0.7521681906641835
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.5289960108283095,
+    "mean.weight": 0.4579474633488334,
+    "events.all": 0.47865500925317855,
+    "events.band": 0.3589742803990565,
+    "events.weight": 0.3552659037833754
+   },
+   "spex+": {
+    "events.all": 0.9170584232301292,
+    "events.band": 0.8244003236399291,
+    "events.weight": 0.8615756823035066
+   },
+   "spex-": {
+    "events.all": 0.7935423681461434,
+    "events.band": 0.7423127992651898,
+    "events.weight": 0.7629603100810384
+   },
+   "spex": {
+    "mean.strongest": 0.9299809660298357,
+    "mean.weight": 0.8077071293192856,
+    "events.all": 0.9181769717210655,
+    "events.band": 0.841275023111537,
+    "events.weight": 0.8737489264037495
+   },
+   "grex": {
+    "mean.strongest": 0.8676720635552224,
+    "mean.weight": 0.7370177924525928,
+    "events.all": 0.861297465064611,
+    "events.band": 0.7988027377924259,
+    "events.weight": 0.8360884874248579
+   },
+   "igrex": {
+    "mean.weight": 0.7837116524023746,
+    "events.all": 0.849156938287746,
+    "events.band": 0.8051554980696335,
+    "events.weight": 0.8414297304548446
+   },
+   "grms": {
+    "events.all": 0.8132381968196285,
+    "events.band": 0.8281024207693384,
+    "events.weight": 0.8302795226594422
+   },
+   "lex": {
+    "mean.strongest": 0.8884981197641747,
+    "mean.weight": 0.7118319329215346,
+    "events.all": 0.8926761779549492,
+    "events.band": 0.824525913365365,
+    "events.weight": 0.8435070805057009
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.7019249954057262,
+    "mean.weight": 0.6594556293104517,
+    "events.all": 0.7165220565889261,
+    "events.band": 0.5577558675332088,
+    "events.weight": 0.6265078763750448
+   },
+   "spex+": {
+    "events.all": 0.7952312115922384,
+    "events.band": 0.7882139845281024,
+    "events.weight": 0.8126143904175261
+   },
+   "spex-": {
+    "events.all": 0.762580408652687,
+    "events.band": 0.7935550896105071,
+    "events.weight": 0.7948469457423806
+   },
+   "spex": {
+    "mean.strongest": 0.7581459426992041,
+    "mean.weight": 0.8216226662527198,
+    "events.all": 0.7911349756788779,
+    "events.band": 0.8239838086925392,
+    "events.weight": 0.8306881063888455
+   },
+   "grex": {
+    "mean.strongest": 0.8100371459948165,
+    "mean.weight": 0.8167280324325014,
+    "events.all": 0.8232691122579274,
+    "events.band": 0.752664637650787,
+    "events.weight": 0.7872537003646953
+   },
+   "igrex": {
+    "mean.weight": 0.8424449293189256,
+    "events.all": 0.8230161055350013,
+    "events.band": 0.7733525979001612,
+    "events.weight": 0.8090699184138254
+   },
+   "grms": {
+    "events.all": 0.7733978727874217,
+    "events.band": 0.728507917183971,
+    "events.weight": 0.7453474169008956
+   },
+   "lex": {
+    "mean.strongest": 0.8552571517217835,
+    "mean.weight": 0.8034758066084944,
+    "events.all": 0.869861536783805,
+    "events.band": 0.8162623478778223,
+    "events.weight": 0.8448990945313095
+   }
+  },
+  {
+   "case": "PHercParis4_20231012184424",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.6578038846791439,
+    "mean.weight": 0.6683476340898089,
+    "events.all": 0.622518061186582,
+    "events.band": 0.6236980246792393,
+    "events.weight": 0.671935978016962
+   },
+   "spex+": {
+    "events.all": 0.7466081114295082,
+    "events.band": 0.8067760011276451,
+    "events.weight": 0.8393312113193558
+   },
+   "spex-": {
+    "events.all": 0.6840416017039047,
+    "events.band": 0.8007932899218025,
+    "events.weight": 0.8201273316203072
+   },
+   "spex": {
+    "mean.strongest": 0.775335499135881,
+    "mean.weight": 0.8595155239045043,
+    "events.all": 0.7676343288381325,
+    "events.band": 0.807955616034337,
+    "events.weight": 0.8373843587029627
+   },
+   "grex": {
+    "mean.strongest": 0.7173793873877914,
+    "mean.weight": 0.7789677648946662,
+    "events.all": 0.7478000662793729,
+    "events.band": 0.7463166935624885,
+    "events.weight": 0.773627427905742
+   },
+   "igrex": {
+    "mean.weight": 0.8517579523975646,
+    "events.all": 0.7157384538145758,
+    "events.band": 0.8290568491427013,
+    "events.weight": 0.8458651763707783
+   },
+   "grms": {
+    "events.all": 0.6953258871393264,
+    "events.band": 0.7711347593848282,
+    "events.weight": 0.7609801016286696
+   },
+   "lex": {
+    "mean.strongest": 0.71658077694121,
+    "mean.weight": 0.7564529459796776,
+    "events.all": 0.737587891838934,
+    "events.band": 0.7451763991526864,
+    "events.weight": 0.7787712321274107
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.45122853218901043,
+    "mean.weight": 0.3798991542372345,
+    "events.all": 0.4608560904805358,
+    "events.band": 0.5322943547802563,
+    "events.weight": 0.54733596311006
+   },
+   "spex+": {
+    "events.all": 0.6378976778086907,
+    "events.band": 0.8316462127450925,
+    "events.weight": 0.8665587546782285
+   },
+   "spex-": {
+    "events.all": 0.5606599464092604,
+    "events.band": 0.6655620438950742,
+    "events.weight": 0.6854088016833908
+   },
+   "spex": {
+    "mean.strongest": 0.6211482797536052,
+    "mean.weight": 0.6495758655329251,
+    "events.all": 0.6486440496707061,
+    "events.band": 0.8210795414293356,
+    "events.weight": 0.8576652274315891
+   },
+   "grex": {
+    "mean.strongest": 0.6124649742265118,
+    "mean.weight": 0.6621200677540997,
+    "events.all": 0.6235668130589154,
+    "events.band": 0.7970294914145896,
+    "events.weight": 0.8255489579816857
+   },
+   "igrex": {
+    "mean.weight": 0.7247472310111321,
+    "events.all": 0.5726302109747475,
+    "events.band": 0.6519333564916603,
+    "events.weight": 0.6468139214379433
+   },
+   "grms": {
+    "events.all": 0.6278263886132159,
+    "events.band": 0.6542912916254744,
+    "events.weight": 0.6779000854259969
+   },
+   "lex": {
+    "mean.strongest": 0.6926245527493742,
+    "mean.weight": 0.627950059645934,
+    "events.all": 0.6060587005152666,
+    "events.band": 0.8193921837576891,
+    "events.weight": 0.8412226274489468
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.5518108102216813,
+    "mean.weight": 0.4783278389090083,
+    "events.all": 0.4586910340785377,
+    "events.band": 0.5783269495123595,
+    "events.weight": 0.5992069513522049
+   },
+   "spex+": {
+    "events.all": 0.5872719150781728,
+    "events.band": 0.7160102342459982,
+    "events.weight": 0.7640759188213727
+   },
+   "spex-": {
+    "events.all": 0.5264917263258462,
+    "events.band": 0.6184137022222554,
+    "events.weight": 0.6405220824391112
+   },
+   "spex": {
+    "mean.strongest": 0.5814733607122972,
+    "mean.weight": 0.6481444262622943,
+    "events.all": 0.5877437591499701,
+    "events.band": 0.7060564255974637,
+    "events.weight": 0.7446327754826501
+   },
+   "grex": {
+    "mean.strongest": 0.5668003272911676,
+    "mean.weight": 0.6321475950166008,
+    "events.all": 0.5839472098570875,
+    "events.band": 0.7580380709847219,
+    "events.weight": 0.7618405790927352
+   },
+   "igrex": {
+    "mean.weight": 0.724558781794695,
+    "events.all": 0.5846425879017485,
+    "events.band": 0.7530336071404751,
+    "events.weight": 0.723542960625834
+   },
+   "grms": {
+    "events.all": 0.5909164361797602,
+    "events.band": 0.6815562083493273,
+    "events.weight": 0.6509177842728648
+   },
+   "lex": {
+    "mean.strongest": 0.64193157743391,
+    "mean.weight": 0.6637101842765585,
+    "events.all": 0.578247132751793,
+    "events.band": 0.7682726495935597,
+    "events.weight": 0.771614525610877
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.7331792313914471,
+    "mean.weight": 0.5514369913898398,
+    "events.all": 0.7723907043615664,
+    "events.band": 0.7913708403608548,
+    "events.weight": 0.8447456382655507
+   },
+   "spex+": {
+    "events.all": 0.8089971181369663,
+    "events.band": 0.8627414821475473,
+    "events.weight": 0.8976990710414341
+   },
+   "spex-": {
+    "events.all": 0.7595729918655341,
+    "events.band": 0.8242907796562549,
+    "events.weight": 0.8502704246511056
+   },
+   "spex": {
+    "mean.strongest": 0.7749259787615087,
+    "mean.weight": 0.8081038063548159,
+    "events.all": 0.8096954088114287,
+    "events.band": 0.8766695531863292,
+    "events.weight": 0.9039698519024805
+   },
+   "grex": {
+    "mean.strongest": 0.7786858351906556,
+    "mean.weight": 0.8221516349636989,
+    "events.all": 0.824915909744916,
+    "events.band": 0.8624347832318816,
+    "events.weight": 0.9045208252702842
+   },
+   "igrex": {
+    "mean.weight": 0.8457727641902633,
+    "events.all": 0.7788016082205316,
+    "events.band": 0.7869989696212879,
+    "events.weight": 0.8095251803984752
+   },
+   "grms": {
+    "events.all": 0.8133281473392251,
+    "events.band": 0.8100642001456034,
+    "events.weight": 0.8551211596485678
+   },
+   "lex": {
+    "mean.strongest": 0.8605725640849756,
+    "mean.weight": 0.8587678994079888,
+    "events.all": 0.832616144411745,
+    "events.band": 0.9101344890391951,
+    "events.weight": 0.9419593438627087
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.6248377210475285,
+    "mean.weight": 0.7055676952470902,
+    "events.all": 0.6138673877813983,
+    "events.band": 0.6861639807336091,
+    "events.weight": 0.7078179616955895
+   },
+   "spex+": {
+    "events.all": 0.7262309090752836,
+    "events.band": 0.8322452670280528,
+    "events.weight": 0.826478167192478
+   },
+   "spex-": {
+    "events.all": 0.6317197182383092,
+    "events.band": 0.7979825638565005,
+    "events.weight": 0.7887758058369577
+   },
+   "spex": {
+    "mean.strongest": 0.7108750745833127,
+    "mean.weight": 0.8256415067537382,
+    "events.all": 0.6966938466826359,
+    "events.band": 0.8129287198755552,
+    "events.weight": 0.8145496428519778
+   },
+   "grex": {
+    "mean.strongest": 0.6998160304521369,
+    "mean.weight": 0.8236599724861643,
+    "events.all": 0.696775408686762,
+    "events.band": 0.8103479810836444,
+    "events.weight": 0.8176329140717015
+   },
+   "igrex": {
+    "mean.weight": 0.8317741733408742,
+    "events.all": 0.6496447558602528,
+    "events.band": 0.7612307572920953,
+    "events.weight": 0.77183739225895
+   },
+   "grms": {
+    "events.all": 0.6587385943720911,
+    "events.band": 0.8615696508083478,
+    "events.weight": 0.8135506707755448
+   },
+   "lex": {
+    "mean.strongest": 0.674296952844427,
+    "mean.weight": 0.7908293973731172,
+    "events.all": 0.6673898534033724,
+    "events.band": 0.7993468589733271,
+    "events.weight": 0.7931261314175928
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.6185460034025102,
+    "mean.weight": 0.5185252257647781,
+    "events.all": 0.633583689587623,
+    "events.band": 0.6961070329312951,
+    "events.weight": 0.740288080791429
+   },
+   "spex+": {
+    "events.all": 0.700942198115307,
+    "events.band": 0.8278198135503226,
+    "events.weight": 0.8304429344617351
+   },
+   "spex-": {
+    "events.all": 0.6538709183962429,
+    "events.band": 0.771254753981778,
+    "events.weight": 0.7659672944683824
+   },
+   "spex": {
+    "mean.strongest": 0.7416747556216352,
+    "mean.weight": 0.7000126418616355,
+    "events.all": 0.7437815128160623,
+    "events.band": 0.8177762387974595,
+    "events.weight": 0.8322729322143424
+   },
+   "grex": {
+    "mean.strongest": 0.7798338734986147,
+    "mean.weight": 0.712650561314835,
+    "events.all": 0.7757522218652209,
+    "events.band": 0.8145604972097101,
+    "events.weight": 0.844951646178538
+   },
+   "igrex": {
+    "mean.weight": 0.7436190118593975,
+    "events.all": 0.7650924130157554,
+    "events.band": 0.7217951333793162,
+    "events.weight": 0.7481423783328088
+   },
+   "grms": {
+    "events.all": 0.7857560177380671,
+    "events.band": 0.7824193314278834,
+    "events.weight": 0.8241807231160956
+   },
+   "lex": {
+    "mean.strongest": 0.8860976501292973,
+    "mean.weight": 0.6925111068136821,
+    "events.all": 0.7416757712526144,
+    "events.band": 0.8012806143417698,
+    "events.weight": 0.8244839735992883
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.5785240378651156,
+    "mean.weight": 0.6600518927967003,
+    "events.all": 0.6118530023006346,
+    "events.band": 0.7514449693051891,
+    "events.weight": 0.7413246390013494
+   },
+   "spex+": {
+    "events.all": 0.7802369199671643,
+    "events.band": 0.8624188693288132,
+    "events.weight": 0.875660310822791
+   },
+   "spex-": {
+    "events.all": 0.7422481212110027,
+    "events.band": 0.7867219897139452,
+    "events.weight": 0.8103446129011788
+   },
+   "spex": {
+    "mean.strongest": 0.8103716189355451,
+    "mean.weight": 0.7917573217308157,
+    "events.all": 0.8011010992073784,
+    "events.band": 0.8736625885794547,
+    "events.weight": 0.8966072671798369
+   },
+   "grex": {
+    "mean.strongest": 0.8096453532067432,
+    "mean.weight": 0.823670590525721,
+    "events.all": 0.8080564464491594,
+    "events.band": 0.8987774762403711,
+    "events.weight": 0.9125536579090815
+   },
+   "igrex": {
+    "mean.weight": 0.8624502211618131,
+    "events.all": 0.7875378616717175,
+    "events.band": 0.8302933807006306,
+    "events.weight": 0.8763984757621374
+   },
+   "grms": {
+    "events.all": 0.7362453316411621,
+    "events.band": 0.814281906463277,
+    "events.weight": 0.8315063758764027
+   },
+   "lex": {
+    "mean.strongest": 0.9135171835490021,
+    "mean.weight": 0.8166579201305341,
+    "events.all": 0.7966208912302604,
+    "events.band": 0.8948610839002727,
+    "events.weight": 0.9022883641793903
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.7962429016729439,
+    "mean.weight": 0.8576655066562131,
+    "events.all": 0.8181503449967019,
+    "events.band": 0.8551148039018728,
+    "events.weight": 0.8714480774653872
+   },
+   "spex+": {
+    "events.all": 0.8806861399550775,
+    "events.band": 0.9646633833024696,
+    "events.weight": 0.9610307986633205
+   },
+   "spex-": {
+    "events.all": 0.8824017991272662,
+    "events.band": 0.9554789918247184,
+    "events.weight": 0.9551337566668398
+   },
+   "spex": {
+    "mean.strongest": 0.885329286891098,
+    "mean.weight": 0.935537551514874,
+    "events.all": 0.8748327358759617,
+    "events.band": 0.9475315721153745,
+    "events.weight": 0.9509645827889572
+   },
+   "grex": {
+    "mean.strongest": 0.8832964368735755,
+    "mean.weight": 0.9389756391760725,
+    "events.all": 0.880809559106406,
+    "events.band": 0.9382204977085419,
+    "events.weight": 0.9453751820658661
+   },
+   "igrex": {
+    "mean.weight": 0.9490413715278058,
+    "events.all": 0.842360987928527,
+    "events.band": 0.8562966540904509,
+    "events.weight": 0.89702243553503
+   },
+   "grms": {
+    "events.all": 0.8198962243332707,
+    "events.band": 0.8606062912923722,
+    "events.weight": 0.8974086492358081
+   },
+   "lex": {
+    "mean.strongest": 0.8968041250675479,
+    "mean.weight": 0.9520907069944183,
+    "events.all": 0.8955348781635826,
+    "events.band": 0.9623555297890879,
+    "events.weight": 0.9675450572971012
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.568105574733557,
+    "mean.weight": 0.6235933229065933,
+    "events.all": 0.5973833715550292,
+    "events.band": 0.7053057091030114,
+    "events.weight": 0.6904044116040334
+   },
+   "spex+": {
+    "events.all": 0.6992820874828037,
+    "events.band": 0.7981581862141085,
+    "events.weight": 0.7872301341237967
+   },
+   "spex-": {
+    "events.all": 0.6329002501480339,
+    "events.band": 0.730564865348381,
+    "events.weight": 0.7255538730606
+   },
+   "spex": {
+    "mean.strongest": 0.6926703314138986,
+    "mean.weight": 0.7069873330261315,
+    "events.all": 0.6882456377408378,
+    "events.band": 0.7844728783840321,
+    "events.weight": 0.778900955369216
+   },
+   "grex": {
+    "mean.strongest": 0.6840991563623225,
+    "mean.weight": 0.7469949953153764,
+    "events.all": 0.7043338853530781,
+    "events.band": 0.7770226468695379,
+    "events.weight": 0.776888630989202
+   },
+   "igrex": {
+    "mean.weight": 0.7861687717439751,
+    "events.all": 0.719528916288409,
+    "events.band": 0.7445391501358694,
+    "events.weight": 0.7676162508053325
+   },
+   "grms": {
+    "events.all": 0.5553208269162988,
+    "events.band": 0.6428751706161803,
+    "events.weight": 0.6365191795990994
+   },
+   "lex": {
+    "mean.strongest": 0.6501981454572545,
+    "mean.weight": 0.7715491078665002,
+    "events.all": 0.6639946881369497,
+    "events.band": 0.8324757645380043,
+    "events.weight": 0.8116632485264229
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.46501458714372634,
+    "mean.weight": 0.6014270670597215,
+    "events.all": 0.45241268992356504,
+    "events.band": 0.541782125441034,
+    "events.weight": 0.5837904916463649
+   },
+   "spex+": {
+    "events.all": 0.5812369655573687,
+    "events.band": 0.8414229496463483,
+    "events.weight": 0.8454657430636937
+   },
+   "spex-": {
+    "events.all": 0.5250862746715073,
+    "events.band": 0.7824153380011731,
+    "events.weight": 0.7593960217627455
+   },
+   "spex": {
+    "mean.strongest": 0.523403888131672,
+    "mean.weight": 0.7166179218820881,
+    "events.all": 0.5495926179822797,
+    "events.band": 0.8351192350058949,
+    "events.weight": 0.8341900316786593
+   },
+   "grex": {
+    "mean.strongest": 0.557624210075312,
+    "mean.weight": 0.7224086636170317,
+    "events.all": 0.5889448177980021,
+    "events.band": 0.8251746928826096,
+    "events.weight": 0.8270047534406978
+   },
+   "igrex": {
+    "mean.weight": 0.7622620864241182,
+    "events.all": 0.5542825710678507,
+    "events.band": 0.7445360836486247,
+    "events.weight": 0.7431414557065861
+   },
+   "grms": {
+    "events.all": 0.5474261075479308,
+    "events.band": 0.6711127446513547,
+    "events.weight": 0.6703241745377867
+   },
+   "lex": {
+    "mean.strongest": 0.5861638828647987,
+    "mean.weight": 0.708134118112728,
+    "events.all": 0.5919637685018013,
+    "events.band": 0.7968386547919768,
+    "events.weight": 0.8112878488256074
+   }
+  },
+  {
+   "case": "PHercParis4_20231016151002",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.5333967422160786,
+    "mean.weight": 0.550633885218277,
+    "events.all": 0.6006745157476012,
+    "events.band": 0.6202082054657706,
+    "events.weight": 0.6553468459008213
+   },
+   "spex+": {
+    "events.all": 0.7070445615110469,
+    "events.band": 0.8512140937812507,
+    "events.weight": 0.8372909718821988
+   },
+   "spex-": {
+    "events.all": 0.7058491110883762,
+    "events.band": 0.8428030864589007,
+    "events.weight": 0.8337888387549361
+   },
+   "spex": {
+    "mean.strongest": 0.6434521141952485,
+    "mean.weight": 0.7874549988878281,
+    "events.all": 0.7008666764464575,
+    "events.band": 0.8469863431156388,
+    "events.weight": 0.8349033503272938
+   },
+   "grex": {
+    "mean.strongest": 0.639323338477349,
+    "mean.weight": 0.7772019246922407,
+    "events.all": 0.6769742135038823,
+    "events.band": 0.8260352546357269,
+    "events.weight": 0.8161462562078918
+   },
+   "igrex": {
+    "mean.weight": 0.7992649162180269,
+    "events.all": 0.6381407816284391,
+    "events.band": 0.7219683141691247,
+    "events.weight": 0.7193329571276263
+   },
+   "grms": {
+    "events.all": 0.6336157334730497,
+    "events.band": 0.75972405196029,
+    "events.weight": 0.7478577159287221
+   },
+   "lex": {
+    "mean.strongest": 0.6955007138821533,
+    "mean.weight": 0.7880600279733169,
+    "events.all": 0.729307217106804,
+    "events.band": 0.8695364583298648,
+    "events.weight": 0.8580891261808563
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.42559599213013316,
+    "mean.weight": 0.5324352370119415,
+    "events.all": 0.43037378910764285,
+    "events.band": 0.5866808045773927,
+    "events.weight": 0.5836521305662739
+   },
+   "spex+": {
+    "events.all": 0.5811935980652512,
+    "events.band": 0.6736731278088943,
+    "events.weight": 0.6436131095532891
+   },
+   "spex-": {
+    "events.all": 0.5162101645627813,
+    "events.band": 0.6257415692706323,
+    "events.weight": 0.5924598019322889
+   },
+   "spex": {
+    "mean.strongest": 0.5760405421211304,
+    "mean.weight": 0.6080897063378256,
+    "events.all": 0.5759242150856613,
+    "events.band": 0.6443424939693103,
+    "events.weight": 0.621460548983638
+   },
+   "grex": {
+    "mean.strongest": 0.5223804564039188,
+    "mean.weight": 0.6023224807227737,
+    "events.all": 0.5321684727027142,
+    "events.band": 0.6366573089774239,
+    "events.weight": 0.6117128995565134
+   },
+   "igrex": {
+    "mean.weight": 0.6954740192370554,
+    "events.all": 0.6182667925421044,
+    "events.band": 0.710859034377485,
+    "events.weight": 0.7302892642445634
+   },
+   "grms": {
+    "events.all": 0.6429161669399883,
+    "events.band": 0.5705791963603003,
+    "events.weight": 0.6115011009301812
+   },
+   "lex": {
+    "mean.strongest": 0.5460188051927354,
+    "mean.weight": 0.5895670127291363,
+    "events.all": 0.524828097728314,
+    "events.band": 0.6537765702004252,
+    "events.weight": 0.6306324027579066
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.7392045008606006,
+    "mean.weight": 0.6824685369716047,
+    "events.all": 0.7411874943649961,
+    "events.band": 0.7655808635028981,
+    "events.weight": 0.7652168106006607
+   },
+   "spex+": {
+    "events.all": 0.6658815701409286,
+    "events.band": 0.7830171396559262,
+    "events.weight": 0.7865959610478479
+   },
+   "spex-": {
+    "events.all": 0.6739721814271189,
+    "events.band": 0.7929792725979532,
+    "events.weight": 0.7934295834782419
+   },
+   "spex": {
+    "mean.strongest": 0.7091309885744392,
+    "mean.weight": 0.7671610433085087,
+    "events.all": 0.7044793612272913,
+    "events.band": 0.8241670610210964,
+    "events.weight": 0.8373559058651532
+   },
+   "grex": {
+    "mean.strongest": 0.6957337975372428,
+    "mean.weight": 0.768178555688061,
+    "events.all": 0.6999003343450032,
+    "events.band": 0.8094429347548762,
+    "events.weight": 0.8356119464883963
+   },
+   "igrex": {
+    "mean.weight": 0.8091228955388753,
+    "events.all": 0.7308386381547054,
+    "events.band": 0.8334736333299327,
+    "events.weight": 0.8441941729559037
+   },
+   "grms": {
+    "events.all": 0.6984249911588705,
+    "events.band": 0.8318567385900747,
+    "events.weight": 0.8127451776812767
+   },
+   "lex": {
+    "mean.strongest": 0.7352704182449737,
+    "mean.weight": 0.7586446714896289,
+    "events.all": 0.6601043314737858,
+    "events.band": 0.7821611951044932,
+    "events.weight": 0.7825589770878918
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.4733344159316244,
+    "mean.weight": 0.6071578306502298,
+    "events.all": 0.5067710013967085,
+    "events.band": 0.43064908747424907,
+    "events.weight": 0.431254822401213
+   },
+   "spex+": {
+    "events.all": 0.683251662407531,
+    "events.band": 0.8665812223152558,
+    "events.weight": 0.8353378452006894
+   },
+   "spex-": {
+    "events.all": 0.6318853580976673,
+    "events.band": 0.8111842962130743,
+    "events.weight": 0.7605468159466157
+   },
+   "spex": {
+    "mean.strongest": 0.6765241029594589,
+    "mean.weight": 0.8387675436519739,
+    "events.all": 0.697260463619209,
+    "events.band": 0.8795641059231634,
+    "events.weight": 0.8461450171341903
+   },
+   "grex": {
+    "mean.strongest": 0.6459700074002866,
+    "mean.weight": 0.793476347738002,
+    "events.all": 0.6818827224686039,
+    "events.band": 0.8451009904706451,
+    "events.weight": 0.8196756955798996
+   },
+   "igrex": {
+    "mean.weight": 0.8149199240461601,
+    "events.all": 0.6619905764312111,
+    "events.band": 0.8755968220983675,
+    "events.weight": 0.8439323874731893
+   },
+   "grms": {
+    "events.all": 0.7101150965912227,
+    "events.band": 0.8906739703533851,
+    "events.weight": 0.8302106192331128
+   },
+   "lex": {
+    "mean.strongest": 0.6125098014224527,
+    "mean.weight": 0.7020700374319899,
+    "events.all": 0.6317689177181485,
+    "events.band": 0.8245224498294165,
+    "events.weight": 0.7951848981602443
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.38986136151428236,
+    "mean.weight": 0.5333805837865844,
+    "events.all": 0.4319668447416614,
+    "events.band": 0.4662205713283287,
+    "events.weight": 0.4341724277776409
+   },
+   "spex+": {
+    "events.all": 0.6787037390131462,
+    "events.band": 0.8612108683932796,
+    "events.weight": 0.8516239906096831
+   },
+   "spex-": {
+    "events.all": 0.6039867296117585,
+    "events.band": 0.7937683534821687,
+    "events.weight": 0.7749787183342034
+   },
+   "spex": {
+    "mean.strongest": 0.727487302635485,
+    "mean.weight": 0.7957716018533977,
+    "events.all": 0.7109148768806274,
+    "events.band": 0.8861684211879551,
+    "events.weight": 0.8790737296625682
+   },
+   "grex": {
+    "mean.strongest": 0.6877649071755892,
+    "mean.weight": 0.7807408851298193,
+    "events.all": 0.6617290773523726,
+    "events.band": 0.8570014060984751,
+    "events.weight": 0.8530265438626217
+   },
+   "igrex": {
+    "mean.weight": 0.8079216858131653,
+    "events.all": 0.7032685192158472,
+    "events.band": 0.9084129770657847,
+    "events.weight": 0.9088116980265224
+   },
+   "grms": {
+    "events.all": 0.7129424594877062,
+    "events.band": 0.8941126479248959,
+    "events.weight": 0.8609342692457879
+   },
+   "lex": {
+    "mean.strongest": 0.7479091341213706,
+    "mean.weight": 0.7381648048191465,
+    "events.all": 0.6112318427654165,
+    "events.band": 0.8292092753345044,
+    "events.weight": 0.8175678670307955
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.5931537311994703,
+    "mean.weight": 0.5356079470400573,
+    "events.all": 0.6065514908849822,
+    "events.band": 0.6356059771704252,
+    "events.weight": 0.6415116001442551
+   },
+   "spex+": {
+    "events.all": 0.6942356216438647,
+    "events.band": 0.8778092143392193,
+    "events.weight": 0.8564227002647692
+   },
+   "spex-": {
+    "events.all": 0.6033211238168731,
+    "events.band": 0.7799693186511774,
+    "events.weight": 0.7398447405923534
+   },
+   "spex": {
+    "mean.strongest": 0.7470590554399043,
+    "mean.weight": 0.8230084522149864,
+    "events.all": 0.7066687270100873,
+    "events.band": 0.8792598350182903,
+    "events.weight": 0.8539783116653117
+   },
+   "grex": {
+    "mean.strongest": 0.8254571013414338,
+    "mean.weight": 0.8457798150831014,
+    "events.all": 0.7731785711952024,
+    "events.band": 0.878810704464775,
+    "events.weight": 0.8726274371487721
+   },
+   "igrex": {
+    "mean.weight": 0.8780118556541749,
+    "events.all": 0.8221639802612032,
+    "events.band": 0.8878632591864959,
+    "events.weight": 0.896277799991484
+   },
+   "grms": {
+    "events.all": 0.8462890368193695,
+    "events.band": 0.8962973274068543,
+    "events.weight": 0.8984181822380187
+   },
+   "lex": {
+    "mean.strongest": 0.8455745109387772,
+    "mean.weight": 0.8110121396262041,
+    "events.all": 0.7687666179752367,
+    "events.band": 0.8725125804420035,
+    "events.weight": 0.8552672986017046
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.36302780120778805,
+    "mean.weight": 0.38327951897323115,
+    "events.all": 0.3720053652109416,
+    "events.band": 0.3587701440110223,
+    "events.weight": 0.3825571547579927
+   },
+   "spex+": {
+    "events.all": 0.6868741575529045,
+    "events.band": 0.6385846497245391,
+    "events.weight": 0.6845126480680784
+   },
+   "spex-": {
+    "events.all": 0.6291050004219826,
+    "events.band": 0.5670897322200049,
+    "events.weight": 0.6180558249420574
+   },
+   "spex": {
+    "mean.strongest": 0.669290808570131,
+    "mean.weight": 0.5909720996493883,
+    "events.all": 0.6989076480300104,
+    "events.band": 0.6384658273311143,
+    "events.weight": 0.6895410324972073
+   },
+   "grex": {
+    "mean.strongest": 0.6648598350011856,
+    "mean.weight": 0.5866378521146923,
+    "events.all": 0.6921947741125356,
+    "events.band": 0.6194869843407027,
+    "events.weight": 0.6691250547546832
+   },
+   "igrex": {
+    "mean.weight": 0.6607800379349652,
+    "events.all": 0.7712043210346511,
+    "events.band": 0.7581411402199733,
+    "events.weight": 0.784960829581313
+   },
+   "grms": {
+    "events.all": 0.7569958018955061,
+    "events.band": 0.7506294362358602,
+    "events.weight": 0.7880217666381207
+   },
+   "lex": {
+    "mean.strongest": 0.7088541218221872,
+    "mean.weight": 0.5188490853548865,
+    "events.all": 0.6932909402574294,
+    "events.band": 0.6270582551296913,
+    "events.weight": 0.680813281839266
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.505236555409816,
+    "mean.weight": 0.5636052232002923,
+    "events.all": 0.43071856619179855,
+    "events.band": 0.5942274682247958,
+    "events.weight": 0.577964826891961
+   },
+   "spex+": {
+    "events.all": 0.5682254268602172,
+    "events.band": 0.813323781606531,
+    "events.weight": 0.79163191537635
+   },
+   "spex-": {
+    "events.all": 0.5410318310869686,
+    "events.band": 0.7669275062335238,
+    "events.weight": 0.7341580855229077
+   },
+   "spex": {
+    "mean.strongest": 0.6250695714475263,
+    "mean.weight": 0.7393372279990414,
+    "events.all": 0.5729437545903334,
+    "events.band": 0.8173629434173714,
+    "events.weight": 0.7898850222666746
+   },
+   "grex": {
+    "mean.strongest": 0.6032687808015443,
+    "mean.weight": 0.7439092068599645,
+    "events.all": 0.5586789260244807,
+    "events.band": 0.8249794476097224,
+    "events.weight": 0.7927721472124714
+   },
+   "igrex": {
+    "mean.weight": 0.7957550519673968,
+    "events.all": 0.5798527942834388,
+    "events.band": 0.8393799084227678,
+    "events.weight": 0.8143917599677589
+   },
+   "grms": {
+    "events.all": 0.5497029178630469,
+    "events.band": 0.7931593689058454,
+    "events.weight": 0.7437430992189582
+   },
+   "lex": {
+    "mean.strongest": 0.6600246807045689,
+    "mean.weight": 0.7410008161173857,
+    "events.all": 0.5398224435495009,
+    "events.band": 0.7916507531884601,
+    "events.weight": 0.7641959397539516
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.4221515039282549,
+    "mean.weight": 0.4758846031018577,
+    "events.all": 0.3743885241434977,
+    "events.band": 0.47825706086765524,
+    "events.weight": 0.4514752254813045
+   },
+   "spex+": {
+    "events.all": 0.5183969129948065,
+    "events.band": 0.6280983974448312,
+    "events.weight": 0.6390386313315974
+   },
+   "spex-": {
+    "events.all": 0.5735606744205605,
+    "events.band": 0.6331978149863511,
+    "events.weight": 0.6488623495422453
+   },
+   "spex": {
+    "mean.strongest": 0.5973170946785965,
+    "mean.weight": 0.6323150571257076,
+    "events.all": 0.554471449822006,
+    "events.band": 0.631210321370999,
+    "events.weight": 0.6535912517431739
+   },
+   "grex": {
+    "mean.strongest": 0.5554473426862955,
+    "mean.weight": 0.5860951550149923,
+    "events.all": 0.5123744281740691,
+    "events.band": 0.6141412152482635,
+    "events.weight": 0.6083206456429401
+   },
+   "igrex": {
+    "mean.weight": 0.6213509873042138,
+    "events.all": 0.5511502022142251,
+    "events.band": 0.6539259671663558,
+    "events.weight": 0.6498395308354389
+   },
+   "grms": {
+    "events.all": 0.5491183498323143,
+    "events.band": 0.6769264477801752,
+    "events.weight": 0.6477444534065867
+   },
+   "lex": {
+    "mean.strongest": 0.6164964632851264,
+    "mean.weight": 0.5762329679984907,
+    "events.all": 0.49212662989873796,
+    "events.band": 0.6143788383504508,
+    "events.weight": 0.6257297129351103
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.4218156100931808,
+    "mean.weight": 0.6803654196860526,
+    "events.all": 0.511143791712509,
+    "events.band": 0.608471815227261,
+    "events.weight": 0.6064167857486366
+   },
+   "spex+": {
+    "events.all": 0.7041723903843111,
+    "events.band": 0.8364696049844007,
+    "events.weight": 0.849620278460806
+   },
+   "spex-": {
+    "events.all": 0.7177043284763257,
+    "events.band": 0.877920122354777,
+    "events.weight": 0.8653361516955513
+   },
+   "spex": {
+    "mean.strongest": 0.7241051317663773,
+    "mean.weight": 0.8807684439479505,
+    "events.all": 0.72281573076468,
+    "events.band": 0.8425139950179518,
+    "events.weight": 0.8588203319536435
+   },
+   "grex": {
+    "mean.strongest": 0.6238261671894303,
+    "mean.weight": 0.7899992278609548,
+    "events.all": 0.6151191233380324,
+    "events.band": 0.7048522730632975,
+    "events.weight": 0.7257631708270929
+   },
+   "igrex": {
+    "mean.weight": 0.8375504956220293,
+    "events.all": 0.6632079954426883,
+    "events.band": 0.8115956902542025,
+    "events.weight": 0.8246719818335991
+   },
+   "grms": {
+    "events.all": 0.524444376851713,
+    "events.band": 0.6725810327608225,
+    "events.weight": 0.6240619968304868
+   },
+   "lex": {
+    "mean.strongest": 0.5452055351330269,
+    "mean.weight": 0.6990811905865024,
+    "events.all": 0.6265975815742769,
+    "events.band": 0.7513333827598456,
+    "events.weight": 0.7573613008763894
+   }
+  },
+  {
+   "case": "PHercParis4_20231031143852",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.5434086155124689,
+    "mean.weight": 0.659407019558466,
+    "events.all": 0.555599441729839,
+    "events.band": 0.5834424137988966,
+    "events.weight": 0.627789330673049
+   },
+   "spex+": {
+    "events.all": 0.589570445916093,
+    "events.band": 0.7690946439985881,
+    "events.weight": 0.748543221475438
+   },
+   "spex-": {
+    "events.all": 0.4580350321460554,
+    "events.band": 0.6861427977041924,
+    "events.weight": 0.6620795206852688
+   },
+   "spex": {
+    "mean.strongest": 0.5788895295798424,
+    "mean.weight": 0.7884397710144291,
+    "events.all": 0.5820552810554038,
+    "events.band": 0.7815659300140728,
+    "events.weight": 0.7646641895985251
+   },
+   "grex": {
+    "mean.strongest": 0.6097487324519061,
+    "mean.weight": 0.7756156671517804,
+    "events.all": 0.621559823627866,
+    "events.band": 0.7825131837057857,
+    "events.weight": 0.7650306686453495
+   },
+   "igrex": {
+    "mean.weight": 0.773599598245952,
+    "events.all": 0.724192075194177,
+    "events.band": 0.774592813770421,
+    "events.weight": 0.7795018732501149
+   },
+   "grms": {
+    "events.all": 0.6313565246047353,
+    "events.band": 0.6692902607619982,
+    "events.weight": 0.6401104592651468
+   },
+   "lex": {
+    "mean.strongest": 0.7321652954485673,
+    "mean.weight": 0.775792336564339,
+    "events.all": 0.5847226302891143,
+    "events.band": 0.7615661652568738,
+    "events.weight": 0.7399295456573034
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.3981923791192501,
+    "mean.weight": 0.5942213102401882,
+    "events.all": 0.41186473624170833,
+    "events.band": 0.5070026278532405,
+    "events.weight": 0.4918090283782923
+   },
+   "spex+": {
+    "events.all": 0.7866330515521875,
+    "events.band": 0.8123096653707076,
+    "events.weight": 0.8277675636522502
+   },
+   "spex-": {
+    "events.all": 0.7356033384578217,
+    "events.band": 0.7705150159399866,
+    "events.weight": 0.7728317458770309
+   },
+   "spex": {
+    "mean.strongest": 0.7380929905379348,
+    "mean.weight": 0.758716147157354,
+    "events.all": 0.7822878968641854,
+    "events.band": 0.8167943619026758,
+    "events.weight": 0.8279035235919748
+   },
+   "grex": {
+    "mean.strongest": 0.7143748400215681,
+    "mean.weight": 0.7409809198854249,
+    "events.all": 0.7472187680168461,
+    "events.band": 0.8079853924223268,
+    "events.weight": 0.8174339985473553
+   },
+   "igrex": {
+    "mean.weight": 0.7637770730078522,
+    "events.all": 0.72606007860794,
+    "events.band": 0.7729244943336704,
+    "events.weight": 0.8156669765953073
+   },
+   "grms": {
+    "events.all": 0.7011806290100023,
+    "events.band": 0.8697890924218501,
+    "events.weight": 0.8454799277056158
+   },
+   "lex": {
+    "mean.strongest": 0.6732696690519954,
+    "mean.weight": 0.6835122385470073,
+    "events.all": 0.7283872494147949,
+    "events.band": 0.7811829937217377,
+    "events.weight": 0.7830309514675007
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.43119203023906183,
+    "mean.weight": 0.5764486396393599,
+    "events.all": 0.4835716649283828,
+    "events.band": 0.5445261987942133,
+    "events.weight": 0.5836730836672848
+   },
+   "spex+": {
+    "events.all": 0.6436492265581203,
+    "events.band": 0.8193964078681669,
+    "events.weight": 0.8234584648131615
+   },
+   "spex-": {
+    "events.all": 0.6460696235937197,
+    "events.band": 0.769174080136824,
+    "events.weight": 0.786124937407668
+   },
+   "spex": {
+    "mean.strongest": 0.7187434661610066,
+    "mean.weight": 0.7998089476881818,
+    "events.all": 0.6843128787901931,
+    "events.band": 0.8274457604597593,
+    "events.weight": 0.8361271786472261
+   },
+   "grex": {
+    "mean.strongest": 0.5808027725043626,
+    "mean.weight": 0.7610327806517584,
+    "events.all": 0.5666796187920577,
+    "events.band": 0.744459610491142,
+    "events.weight": 0.7506428608855669
+   },
+   "igrex": {
+    "mean.weight": 0.7807229584207486,
+    "events.all": 0.6311335199576392,
+    "events.band": 0.7670221585266118,
+    "events.weight": 0.7847005129235933
+   },
+   "grms": {
+    "events.all": 0.6936241450773957,
+    "events.band": 0.8550885129531373,
+    "events.weight": 0.8246663666385317
+   },
+   "lex": {
+    "mean.strongest": 0.7163349485690085,
+    "mean.weight": 0.7498033010081246,
+    "events.all": 0.5827298558453494,
+    "events.band": 0.7737821955060205,
+    "events.weight": 0.774262600205253
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.5607086669286897,
+    "mean.weight": 0.5663542613614994,
+    "events.all": 0.5600027672724088,
+    "events.band": 0.5131537335329452,
+    "events.weight": 0.5494722567060918
+   },
+   "spex+": {
+    "events.all": 0.5802689795226538,
+    "events.band": 0.6258411334644665,
+    "events.weight": 0.6611988147253438
+   },
+   "spex-": {
+    "events.all": 0.644828108832593,
+    "events.band": 0.6355530757369634,
+    "events.weight": 0.6889489587261711
+   },
+   "spex": {
+    "mean.strongest": 0.6427485946321213,
+    "mean.weight": 0.6650526478294553,
+    "events.all": 0.6297469167102382,
+    "events.band": 0.6394818641271365,
+    "events.weight": 0.6899749504531177
+   },
+   "grex": {
+    "mean.strongest": 0.5556645061685683,
+    "mean.weight": 0.6548106444019415,
+    "events.all": 0.5543853635698287,
+    "events.band": 0.6394793184759118,
+    "events.weight": 0.6636319858792963
+   },
+   "igrex": {
+    "mean.weight": 0.6609973311450751,
+    "events.all": 0.546959133247007,
+    "events.band": 0.5721882339849392,
+    "events.weight": 0.630220030704524
+   },
+   "grms": {
+    "events.all": 0.5179601116120007,
+    "events.band": 0.49628144006554314,
+    "events.weight": 0.5464629198249412
+   },
+   "lex": {
+    "mean.strongest": 0.6068669806358421,
+    "mean.weight": 0.6386576388305948,
+    "events.all": 0.569412814166328,
+    "events.band": 0.6400901804864693,
+    "events.weight": 0.6508628107692722
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.5017131498938402,
+    "mean.weight": 0.4830309556784851,
+    "events.all": 0.48239225844995276,
+    "events.band": 0.4683282325590984,
+    "events.weight": 0.4405603675783415
+   },
+   "spex+": {
+    "events.all": 0.6110290182105612,
+    "events.band": 0.655780764360001,
+    "events.weight": 0.7203907544171074
+   },
+   "spex-": {
+    "events.all": 0.6086869782322171,
+    "events.band": 0.6601856582573437,
+    "events.weight": 0.6769941003777096
+   },
+   "spex": {
+    "mean.strongest": 0.6431058373780278,
+    "mean.weight": 0.610381838049868,
+    "events.all": 0.635995864033937,
+    "events.band": 0.7033189660487759,
+    "events.weight": 0.7600792410492905
+   },
+   "grex": {
+    "mean.strongest": 0.5918849170785208,
+    "mean.weight": 0.5824961128612132,
+    "events.all": 0.5860437051189414,
+    "events.band": 0.6173685461319408,
+    "events.weight": 0.6774900140932344
+   },
+   "igrex": {
+    "mean.weight": 0.5863608016273242,
+    "events.all": 0.7118400338692092,
+    "events.band": 0.6550407974369117,
+    "events.weight": 0.7420678741064043
+   },
+   "grms": {
+    "events.all": 0.5670345051293166,
+    "events.band": 0.5789347076874001,
+    "events.weight": 0.5776969502938832
+   },
+   "lex": {
+    "mean.strongest": 0.7361137565718706,
+    "mean.weight": 0.5841948012588659,
+    "events.all": 0.6073574099888537,
+    "events.band": 0.6273536329169767,
+    "events.weight": 0.678644218358477
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.5325749526990129,
+    "mean.weight": 0.4265496437597139,
+    "events.all": 0.5527581020283567,
+    "events.band": 0.6172941093067638,
+    "events.weight": 0.5797096796058943
+   },
+   "spex+": {
+    "events.all": 0.6938297480658154,
+    "events.band": 0.7911619822924412,
+    "events.weight": 0.8018532319564189
+   },
+   "spex-": {
+    "events.all": 0.6004512894128435,
+    "events.band": 0.7358583740076745,
+    "events.weight": 0.7113383295916179
+   },
+   "spex": {
+    "mean.strongest": 0.7183211129106828,
+    "mean.weight": 0.6265931635796507,
+    "events.all": 0.6939725525513232,
+    "events.band": 0.7899156076865868,
+    "events.weight": 0.7964005532078358
+   },
+   "grex": {
+    "mean.strongest": 0.6807234807175588,
+    "mean.weight": 0.6485120697839176,
+    "events.all": 0.6730908578733755,
+    "events.band": 0.7690792069521034,
+    "events.weight": 0.7863249253736958
+   },
+   "igrex": {
+    "mean.weight": 0.694859938041947,
+    "events.all": 0.6946015252160248,
+    "events.band": 0.7678291732285455,
+    "events.weight": 0.7871208329217333
+   },
+   "grms": {
+    "events.all": 0.7043652379897137,
+    "events.band": 0.8422510781434148,
+    "events.weight": 0.8247767143128932
+   },
+   "lex": {
+    "mean.strongest": 0.6873643837690335,
+    "mean.weight": 0.5932713587656211,
+    "events.all": 0.5906622100529131,
+    "events.band": 0.7991567588941934,
+    "events.weight": 0.7786202080212471
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.34971312339271626,
+    "mean.weight": 0.4451463550859066,
+    "events.all": 0.32419107146760917,
+    "events.band": 0.4862143975837698,
+    "events.weight": 0.44559070438222953
+   },
+   "spex+": {
+    "events.all": 0.4333698757536353,
+    "events.band": 0.7773443829363208,
+    "events.weight": 0.7531528849807643
+   },
+   "spex-": {
+    "events.all": 0.42677628853207367,
+    "events.band": 0.7185703758496742,
+    "events.weight": 0.6830840127694744
+   },
+   "spex": {
+    "mean.strongest": 0.4508762308689923,
+    "mean.weight": 0.6399785340269929,
+    "events.all": 0.4607422720070137,
+    "events.band": 0.7859867729198486,
+    "events.weight": 0.768212033707112
+   },
+   "grex": {
+    "mean.strongest": 0.40316419520132846,
+    "mean.weight": 0.598810063312562,
+    "events.all": 0.4074169512890608,
+    "events.band": 0.7897030006127657,
+    "events.weight": 0.7458799445177118
+   },
+   "igrex": {
+    "mean.weight": 0.6089434334282092,
+    "events.all": 0.3957316438955169,
+    "events.band": 0.6751131585492616,
+    "events.weight": 0.6273962309627391
+   },
+   "grms": {
+    "events.all": 0.531506755896001,
+    "events.band": 0.758418508072171,
+    "events.weight": 0.7021025463320048
+   },
+   "lex": {
+    "mean.strongest": 0.49177507052633446,
+    "mean.weight": 0.4957380523616779,
+    "events.all": 0.37920985939043644,
+    "events.band": 0.7378779163047725,
+    "events.weight": 0.6889856812324768
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.4078432392100182,
+    "mean.weight": 0.46160638365596635,
+    "events.all": 0.4396097533294036,
+    "events.band": 0.4581350526330448,
+    "events.weight": 0.45776186119969364
+   },
+   "spex+": {
+    "events.all": 0.6542461939579762,
+    "events.band": 0.7447684266567041,
+    "events.weight": 0.7658158110809992
+   },
+   "spex-": {
+    "events.all": 0.5792972589110152,
+    "events.band": 0.7092493291398059,
+    "events.weight": 0.7219550620937467
+   },
+   "spex": {
+    "mean.strongest": 0.6645130539118893,
+    "mean.weight": 0.7316620966215885,
+    "events.all": 0.6672410641516642,
+    "events.band": 0.7488844793722786,
+    "events.weight": 0.7720921637451215
+   },
+   "grex": {
+    "mean.strongest": 0.6265256108407399,
+    "mean.weight": 0.697960039486644,
+    "events.all": 0.62878251952547,
+    "events.band": 0.7392969426551981,
+    "events.weight": 0.7478331129834284
+   },
+   "igrex": {
+    "mean.weight": 0.7462569820252196,
+    "events.all": 0.7122344778461709,
+    "events.band": 0.7374166702478192,
+    "events.weight": 0.7534982737698325
+   },
+   "grms": {
+    "events.all": 0.6358836443953206,
+    "events.band": 0.7275864634089493,
+    "events.weight": 0.7160972962516888
+   },
+   "lex": {
+    "mean.strongest": 0.6991443003018117,
+    "mean.weight": 0.6713832976816401,
+    "events.all": 0.6161266219813982,
+    "events.band": 0.7190800718432981,
+    "events.weight": 0.7264463731490726
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.6463706422237581,
+    "mean.weight": 0.4189744762361575,
+    "events.all": 0.7069954409476021,
+    "events.band": 0.4842345347112905,
+    "events.weight": 0.5778723352013811
+   },
+   "spex+": {
+    "events.all": 0.7996994262970506,
+    "events.band": 0.902960476910176,
+    "events.weight": 0.9083798268637587
+   },
+   "spex-": {
+    "events.all": 0.7431576150950535,
+    "events.band": 0.7840743670680559,
+    "events.weight": 0.7999970066739661
+   },
+   "spex": {
+    "mean.strongest": 0.8450152212254755,
+    "mean.weight": 0.7577487309745436,
+    "events.all": 0.8059886435017057,
+    "events.band": 0.9086799365639074,
+    "events.weight": 0.91405452849332
+   },
+   "grex": {
+    "mean.strongest": 0.7613311324373666,
+    "mean.weight": 0.7355577685732962,
+    "events.all": 0.7263094631269406,
+    "events.band": 0.8282627436579229,
+    "events.weight": 0.8444786747883096
+   },
+   "igrex": {
+    "mean.weight": 0.803105984809878,
+    "events.all": 0.7816191640026401,
+    "events.band": 0.8597011317409232,
+    "events.weight": 0.8760019601554854
+   },
+   "grms": {
+    "events.all": 0.7899710992892626,
+    "events.band": 0.7711957129880218,
+    "events.weight": 0.7792600752200862
+   },
+   "lex": {
+    "mean.strongest": 0.795296644342066,
+    "mean.weight": 0.726012762514628,
+    "events.all": 0.778473125782833,
+    "events.band": 0.8559317802999937,
+    "events.weight": 0.8733436414373856
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.6025958845350451,
+    "mean.weight": 0.6804928018908112,
+    "events.all": 0.5675150210589553,
+    "events.band": 0.6627406961616057,
+    "events.weight": 0.6131031637471311
+   },
+   "spex+": {
+    "events.all": 0.5725401771597591,
+    "events.band": 0.6986611467329478,
+    "events.weight": 0.6975823017522871
+   },
+   "spex-": {
+    "events.all": 0.5637474683836823,
+    "events.band": 0.7463215988990416,
+    "events.weight": 0.7186048576545229
+   },
+   "spex": {
+    "mean.strongest": 0.6330891576314324,
+    "mean.weight": 0.7395874261664396,
+    "events.all": 0.6201620488992675,
+    "events.band": 0.727607944534111,
+    "events.weight": 0.7250114299894007
+   },
+   "grex": {
+    "mean.strongest": 0.5640547788833558,
+    "mean.weight": 0.6702513647736233,
+    "events.all": 0.5489278453285891,
+    "events.band": 0.6651466041457956,
+    "events.weight": 0.6496489726726279
+   },
+   "igrex": {
+    "mean.weight": 0.6839769624498793,
+    "events.all": 0.5920849027868186,
+    "events.band": 0.6140575294627433,
+    "events.weight": 0.6489634110808263
+   },
+   "grms": {
+    "events.all": 0.5490083384642866,
+    "events.band": 0.6435590412284978,
+    "events.weight": 0.6364783111131316
+   },
+   "lex": {
+    "mean.strongest": 0.6167185421870236,
+    "mean.weight": 0.6698805187537765,
+    "events.all": 0.5596466874557514,
+    "events.band": 0.6964374035268774,
+    "events.weight": 0.6880401256106212
+   }
+  },
+  {
+   "case": "PHercParis4_20231106155351",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.5086856956250605,
+    "mean.weight": 0.4610496114533501,
+    "events.all": 0.5406238604379504,
+    "events.band": 0.4616737706826144,
+    "events.weight": 0.4932984839249765
+   },
+   "spex+": {
+    "events.all": 0.6901186310985661,
+    "events.band": 0.7949391282564654,
+    "events.weight": 0.8040649753583504
+   },
+   "spex-": {
+    "events.all": 0.6402698241769244,
+    "events.band": 0.7183667994749869,
+    "events.weight": 0.7360208858312393
+   },
+   "spex": {
+    "mean.strongest": 0.7286370192004779,
+    "mean.weight": 0.7322108836055387,
+    "events.all": 0.7002485078062537,
+    "events.band": 0.7900586776189519,
+    "events.weight": 0.8056817043265236
+   },
+   "grex": {
+    "mean.strongest": 0.6776152706912841,
+    "mean.weight": 0.7466272347511813,
+    "events.all": 0.6547258813402549,
+    "events.band": 0.7243671696398474,
+    "events.weight": 0.738739456790251
+   },
+   "igrex": {
+    "mean.weight": 0.7715017635800284,
+    "events.all": 0.6757494106731058,
+    "events.band": 0.7457599165152228,
+    "events.weight": 0.7590891136684398
+   },
+   "grms": {
+    "events.all": 0.6893508200166912,
+    "events.band": 0.7785609608832321,
+    "events.weight": 0.7506030015303999
+   },
+   "lex": {
+    "mean.strongest": 0.6784495812824575,
+    "mean.weight": 0.685245605163547,
+    "events.all": 0.6588877499015635,
+    "events.band": 0.750143073492182,
+    "events.weight": 0.762118795802628
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t00",
+   "intensity": {
+    "mean.strongest": 0.7869361634350774,
+    "mean.weight": 0.6972119076317838,
+    "events.all": 0.7510186866599088,
+    "events.band": 0.7841063616082125,
+    "events.weight": 0.828477009375331
+   },
+   "spex+": {
+    "events.all": 0.8337379538423171,
+    "events.band": 0.8622824304830716,
+    "events.weight": 0.8898027640438869
+   },
+   "spex-": {
+    "events.all": 0.8061095553087588,
+    "events.band": 0.8719625459550643,
+    "events.weight": 0.892807672628653
+   },
+   "spex": {
+    "mean.strongest": 0.8650668194816569,
+    "mean.weight": 0.8886935417461159,
+    "events.all": 0.8500903231705232,
+    "events.band": 0.88972526693271,
+    "events.weight": 0.9216363585514886
+   },
+   "grex": {
+    "mean.strongest": 0.8544692691044349,
+    "mean.weight": 0.8720140244686678,
+    "events.all": 0.8347619372989584,
+    "events.band": 0.8756541539678071,
+    "events.weight": 0.9088214809418106
+   },
+   "igrex": {
+    "mean.weight": 0.9122101239349579,
+    "events.all": 0.8375652416583561,
+    "events.band": 0.9078259902438615,
+    "events.weight": 0.9292503898658759
+   },
+   "grms": {
+    "events.all": 0.8753221375079764,
+    "events.band": 0.8746604191261359,
+    "events.weight": 0.902255057332168
+   },
+   "lex": {
+    "mean.strongest": 0.9178464225871805,
+    "mean.weight": 0.8859274296151511,
+    "events.all": 0.8221457108836359,
+    "events.band": 0.9068333727652762,
+    "events.weight": 0.9307446235584123
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t01",
+   "intensity": {
+    "mean.strongest": 0.7236487033830147,
+    "mean.weight": 0.46647769287609786,
+    "events.all": 0.7074642101630132,
+    "events.band": 0.6040598947388475,
+    "events.weight": 0.6833444978533828
+   },
+   "spex+": {
+    "events.all": 0.7881532560125337,
+    "events.band": 0.8712149324411484,
+    "events.weight": 0.9008228011472305
+   },
+   "spex-": {
+    "events.all": 0.6521215806029269,
+    "events.band": 0.7194296002726558,
+    "events.weight": 0.7715615963140561
+   },
+   "spex": {
+    "mean.strongest": 0.8219028726146257,
+    "mean.weight": 0.7846924478881794,
+    "events.all": 0.7875667822860507,
+    "events.band": 0.8450459129598638,
+    "events.weight": 0.8910684868556548
+   },
+   "grex": {
+    "mean.strongest": 0.8144229442151646,
+    "mean.weight": 0.7692100690929778,
+    "events.all": 0.7905530500355605,
+    "events.band": 0.8268935316048776,
+    "events.weight": 0.8727114171869397
+   },
+   "igrex": {
+    "mean.weight": 0.7893297682219214,
+    "events.all": 0.7559723461213348,
+    "events.band": 0.8430698971802378,
+    "events.weight": 0.8466342258310757
+   },
+   "grms": {
+    "events.all": 0.7087688397181935,
+    "events.band": 0.8036198785843517,
+    "events.weight": 0.8076241694727445
+   },
+   "lex": {
+    "mean.strongest": 0.8872510604988826,
+    "mean.weight": 0.7268359520995749,
+    "events.all": 0.7558686830045944,
+    "events.band": 0.8527723086183149,
+    "events.weight": 0.8754959197229866
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t02",
+   "intensity": {
+    "mean.strongest": 0.5140220580436515,
+    "mean.weight": 0.5837838602502583,
+    "events.all": 0.5077883521510649,
+    "events.band": 0.5640535522011494,
+    "events.weight": 0.61397766446061
+   },
+   "spex+": {
+    "events.all": 0.7071259507408441,
+    "events.band": 0.8053952332882871,
+    "events.weight": 0.8280479865980571
+   },
+   "spex-": {
+    "events.all": 0.6619563336818395,
+    "events.band": 0.8530322659535051,
+    "events.weight": 0.8510900106730613
+   },
+   "spex": {
+    "mean.strongest": 0.7040705304410529,
+    "mean.weight": 0.7819657600239273,
+    "events.all": 0.7223089678456757,
+    "events.band": 0.8394714532472659,
+    "events.weight": 0.8483739499594335
+   },
+   "grex": {
+    "mean.strongest": 0.6885895946012937,
+    "mean.weight": 0.7851185435544239,
+    "events.all": 0.7008554490155118,
+    "events.band": 0.7301064966299491,
+    "events.weight": 0.7649358471358911
+   },
+   "igrex": {
+    "mean.weight": 0.7722504761547759,
+    "events.all": 0.602543632671306,
+    "events.band": 0.739874424041989,
+    "events.weight": 0.7389151821843742
+   },
+   "grms": {
+    "events.all": 0.6066108472928063,
+    "events.band": 0.6550764237463572,
+    "events.weight": 0.6654769844609979
+   },
+   "lex": {
+    "mean.strongest": 0.7118908289238075,
+    "mean.weight": 0.7554521766396901,
+    "events.all": 0.6824119021669707,
+    "events.band": 0.8123497367559936,
+    "events.weight": 0.8268860033451662
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t03",
+   "intensity": {
+    "mean.strongest": 0.6659721286751223,
+    "mean.weight": 0.5459618673793346,
+    "events.all": 0.6700816225191611,
+    "events.band": 0.656824784972213,
+    "events.weight": 0.6595782180498785
+   },
+   "spex+": {
+    "events.all": 0.677376720305371,
+    "events.band": 0.7064132281775464,
+    "events.weight": 0.7128437609290968
+   },
+   "spex-": {
+    "events.all": 0.6111565468564509,
+    "events.band": 0.6299358075188889,
+    "events.weight": 0.6177905854887383
+   },
+   "spex": {
+    "mean.strongest": 0.635386698391735,
+    "mean.weight": 0.6225923268422331,
+    "events.all": 0.6631188779727062,
+    "events.band": 0.6963652183601834,
+    "events.weight": 0.7016249595981603
+   },
+   "grex": {
+    "mean.strongest": 0.6721977412768306,
+    "mean.weight": 0.6286873800749537,
+    "events.all": 0.6900360663729209,
+    "events.band": 0.705312331331863,
+    "events.weight": 0.7172768990926104
+   },
+   "igrex": {
+    "mean.weight": 0.6328844841683076,
+    "events.all": 0.6281509254727333,
+    "events.band": 0.6550879136404228,
+    "events.weight": 0.6669155206036004
+   },
+   "grms": {
+    "events.all": 0.48039419303448894,
+    "events.band": 0.567887876801155,
+    "events.weight": 0.520736144829107
+   },
+   "lex": {
+    "mean.strongest": 0.6970408668164557,
+    "mean.weight": 0.6087408263540974,
+    "events.all": 0.6924079445330088,
+    "events.band": 0.6724093605961192,
+    "events.weight": 0.6889062142281861
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t04",
+   "intensity": {
+    "mean.strongest": 0.4035670730286641,
+    "mean.weight": 0.4591254577149948,
+    "events.all": 0.35650929726873104,
+    "events.band": 0.3605588049832027,
+    "events.weight": 0.3288985641994347
+   },
+   "spex+": {
+    "events.all": 0.6391032695419107,
+    "events.band": 0.7577975077844792,
+    "events.weight": 0.7532192625036018
+   },
+   "spex-": {
+    "events.all": 0.584179943451192,
+    "events.band": 0.748739838428294,
+    "events.weight": 0.7190294194403066
+   },
+   "spex": {
+    "mean.strongest": 0.6522820478699957,
+    "mean.weight": 0.7921103479554206,
+    "events.all": 0.609803929122448,
+    "events.band": 0.7951858932791088,
+    "events.weight": 0.7836083714141244
+   },
+   "grex": {
+    "mean.strongest": 0.5073204273213391,
+    "mean.weight": 0.6317738242513388,
+    "events.all": 0.48674011716254817,
+    "events.band": 0.6710612533240659,
+    "events.weight": 0.6537943652480838
+   },
+   "igrex": {
+    "mean.weight": 0.7042705606217431,
+    "events.all": 0.4918757758060901,
+    "events.band": 0.6853095065027813,
+    "events.weight": 0.6997564608912666
+   },
+   "grms": {
+    "events.all": 0.41169092610882857,
+    "events.band": 0.6377218020279827,
+    "events.weight": 0.5937693061866279
+   },
+   "lex": {
+    "mean.strongest": 0.4765463568751924,
+    "mean.weight": 0.5667542355805447,
+    "events.all": 0.49521831485125417,
+    "events.band": 0.6281169102459572,
+    "events.weight": 0.6170328767762846
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t05",
+   "intensity": {
+    "mean.strongest": 0.5523696827521581,
+    "mean.weight": 0.5309524287481577,
+    "events.all": 0.5827667597450849,
+    "events.band": 0.6106150604906555,
+    "events.weight": 0.6383691921586175
+   },
+   "spex+": {
+    "events.all": 0.7153998983618283,
+    "events.band": 0.7199730092381572,
+    "events.weight": 0.7374673197208064
+   },
+   "spex-": {
+    "events.all": 0.6409360007825371,
+    "events.band": 0.6947039394203609,
+    "events.weight": 0.7097435425533924
+   },
+   "spex": {
+    "mean.strongest": 0.7075086298381079,
+    "mean.weight": 0.67976231219999,
+    "events.all": 0.7229596716963927,
+    "events.band": 0.7505253650292681,
+    "events.weight": 0.7714036513337648
+   },
+   "grex": {
+    "mean.strongest": 0.7104083361693604,
+    "mean.weight": 0.6941976303584106,
+    "events.all": 0.7124303666613279,
+    "events.band": 0.707973764973572,
+    "events.weight": 0.7437665297537247
+   },
+   "igrex": {
+    "mean.weight": 0.7391655688735923,
+    "events.all": 0.6646767265067218,
+    "events.band": 0.7089000280497081,
+    "events.weight": 0.7336303305277402
+   },
+   "grms": {
+    "events.all": 0.6025649066934383,
+    "events.band": 0.6651377542675242,
+    "events.weight": 0.6710266275537571
+   },
+   "lex": {
+    "mean.strongest": 0.8095513443132178,
+    "mean.weight": 0.6926687853654501,
+    "events.all": 0.733804042421967,
+    "events.band": 0.7610655896701409,
+    "events.weight": 0.7763763797107109
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t06",
+   "intensity": {
+    "mean.strongest": 0.49145277834321516,
+    "mean.weight": 0.5009056277144238,
+    "events.all": 0.4579520896371188,
+    "events.band": 0.3516595790750655,
+    "events.weight": 0.37911766230597294
+   },
+   "spex+": {
+    "events.all": 0.7117786595919291,
+    "events.band": 0.7247747778341196,
+    "events.weight": 0.7623062364505306
+   },
+   "spex-": {
+    "events.all": 0.5990744069652332,
+    "events.band": 0.6117694443186175,
+    "events.weight": 0.64384898801958
+   },
+   "spex": {
+    "mean.strongest": 0.6838210896994281,
+    "mean.weight": 0.7085395065956479,
+    "events.all": 0.6981282189670949,
+    "events.band": 0.7078114186236399,
+    "events.weight": 0.7432246114071195
+   },
+   "grex": {
+    "mean.strongest": 0.6922269718179678,
+    "mean.weight": 0.7352424956241317,
+    "events.all": 0.7136719763856074,
+    "events.band": 0.6639692984049994,
+    "events.weight": 0.7232148979653074
+   },
+   "igrex": {
+    "mean.weight": 0.7802960896190021,
+    "events.all": 0.7663183849219682,
+    "events.band": 0.6633484123076322,
+    "events.weight": 0.7415842786918879
+   },
+   "grms": {
+    "events.all": 0.7849994947082045,
+    "events.band": 0.6630298931100433,
+    "events.weight": 0.7677954456841722
+   },
+   "lex": {
+    "mean.strongest": 0.7352092651006106,
+    "mean.weight": 0.7169842262455473,
+    "events.all": 0.6783000902745543,
+    "events.band": 0.7226826951845815,
+    "events.weight": 0.7740375371813653
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t07",
+   "intensity": {
+    "mean.strongest": 0.41330388234225096,
+    "mean.weight": 0.5711507111532825,
+    "events.all": 0.4317703761294425,
+    "events.band": 0.5332680809397198,
+    "events.weight": 0.5959874883332629
+   },
+   "spex+": {
+    "events.all": 0.7068432828567346,
+    "events.band": 0.7957060571134023,
+    "events.weight": 0.8255747632619459
+   },
+   "spex-": {
+    "events.all": 0.630059088331978,
+    "events.band": 0.7311970389816368,
+    "events.weight": 0.763109030568108
+   },
+   "spex": {
+    "mean.strongest": 0.6707119487014545,
+    "mean.weight": 0.775314472273702,
+    "events.all": 0.6881360665045734,
+    "events.band": 0.7796131035760626,
+    "events.weight": 0.8115742443278038
+   },
+   "grex": {
+    "mean.strongest": 0.6310322713529201,
+    "mean.weight": 0.7058919165494344,
+    "events.all": 0.6486594372606563,
+    "events.band": 0.7468850782535958,
+    "events.weight": 0.7661180626302283
+   },
+   "igrex": {
+    "mean.weight": 0.7517261232897077,
+    "events.all": 0.6980101239577814,
+    "events.band": 0.7909983747421713,
+    "events.weight": 0.8090565069277409
+   },
+   "grms": {
+    "events.all": 0.650940982880524,
+    "events.band": 0.81460957464068,
+    "events.weight": 0.8053493400290801
+   },
+   "lex": {
+    "mean.strongest": 0.6529284707190017,
+    "mean.weight": 0.6876808211300686,
+    "events.all": 0.6738411450554173,
+    "events.band": 0.7713385116435345,
+    "events.weight": 0.7875822615176044
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t08",
+   "intensity": {
+    "mean.strongest": 0.39326731319240293,
+    "mean.weight": 0.466353854398214,
+    "events.all": 0.4400122531824087,
+    "events.band": 0.5769400875802271,
+    "events.weight": 0.5880014038369284
+   },
+   "spex+": {
+    "events.all": 0.7117233723322406,
+    "events.band": 0.8593121981715719,
+    "events.weight": 0.8639285418272016
+   },
+   "spex-": {
+    "events.all": 0.6283107917527708,
+    "events.band": 0.8609587920869557,
+    "events.weight": 0.8469348628528179
+   },
+   "spex": {
+    "mean.strongest": 0.6863925270439207,
+    "mean.weight": 0.7945927976834966,
+    "events.all": 0.7101778349782378,
+    "events.band": 0.8847049905610773,
+    "events.weight": 0.8752614356980098
+   },
+   "grex": {
+    "mean.strongest": 0.6584644710340055,
+    "mean.weight": 0.7526753543714411,
+    "events.all": 0.696481721049145,
+    "events.band": 0.834746984797444,
+    "events.weight": 0.8297768480201433
+   },
+   "igrex": {
+    "mean.weight": 0.7831695999739401,
+    "events.all": 0.6279971548165073,
+    "events.band": 0.7903491833601923,
+    "events.weight": 0.7831830170880217
+   },
+   "grms": {
+    "events.all": 0.6800290086957136,
+    "events.band": 0.7316185735944122,
+    "events.weight": 0.7528840333159879
+   },
+   "lex": {
+    "mean.strongest": 0.6749452546544873,
+    "mean.weight": 0.6888999097109552,
+    "events.all": 0.642365932429595,
+    "events.band": 0.8413117598568762,
+    "events.weight": 0.8303874694461152
+   }
+  },
+  {
+   "case": "PHercParis4_20231210121321",
+   "tile": "t09",
+   "intensity": {
+    "mean.strongest": 0.4755410095251792,
+    "mean.weight": 0.5577031942445924,
+    "events.all": 0.43820185246518073,
+    "events.band": 0.5644414341019489,
+    "events.weight": 0.528964728604649
+   },
+   "spex+": {
+    "events.all": 0.5578912828832583,
+    "events.band": 0.6550015717064158,
+    "events.weight": 0.6247534988155137
+   },
+   "spex-": {
+    "events.all": 0.5834927114507559,
+    "events.band": 0.6686676540308447,
+    "events.weight": 0.6316149937277535
+   },
+   "spex": {
+    "mean.strongest": 0.5544268718355589,
+    "mean.weight": 0.6196353860957563,
+    "events.all": 0.5769797861084678,
+    "events.band": 0.6793259211647902,
+    "events.weight": 0.6501146512716853
+   },
+   "grex": {
+    "mean.strongest": 0.49969713008277705,
+    "mean.weight": 0.5316717088418118,
+    "events.all": 0.5030756010091163,
+    "events.band": 0.5746100651869431,
+    "events.weight": 0.5387722330656896
+   },
+   "igrex": {
+    "mean.weight": 0.5650006237620735,
+    "events.all": 0.5039144745564237,
+    "events.band": 0.5125254966024662,
+    "events.weight": 0.4945590240394494
+   },
+   "grms": {
+    "events.all": 0.5284014868455381,
+    "events.band": 0.6085278257884826,
+    "events.weight": 0.5546707102317081
+   },
+   "lex": {
+    "mean.strongest": 0.5159504998743086,
+    "mean.weight": 0.5293883287986898,
+    "events.all": 0.4939651466308588,
+    "events.band": 0.5813619307837485,
+    "events.weight": 0.5533344971945193
+   }
+  }
+ ]
+}

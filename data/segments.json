@@ -1,0 +1,65 @@
+[
+ {
+  "name": "s1_20230702185753",
+  "sample": "PHercParis4",
+  "segment": "20230702185753",
+  "surface_volume": "PHercParis4/segments/20230702185753/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20230702185753/ink-detection/PHercParis4-20230702185753-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20230929220926",
+  "sample": "PHercParis4",
+  "segment": "20230929220926",
+  "surface_volume": "PHercParis4/segments/20230929220926/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20230929220926/ink-detection/PHercParis4-20230929220926-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231007101619",
+  "sample": "PHercParis4",
+  "segment": "20231007101619",
+  "surface_volume": "PHercParis4/segments/20231007101619/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231007101619/ink-detection/PHercParis4-20231007101619-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231012184424",
+  "sample": "PHercParis4",
+  "segment": "20231012184424",
+  "surface_volume": "PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231012184424/ink-detection/PHercParis4-20231012184424-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231016151002",
+  "sample": "PHercParis4",
+  "segment": "20231016151002",
+  "surface_volume": "PHercParis4/segments/20231016151002/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231016151002/ink-detection/PHercParis4-20231016151002-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231031143852",
+  "sample": "PHercParis4",
+  "segment": "20231031143852",
+  "surface_volume": "PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231031143852/ink-detection/PHercParis4-20231031143852-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231106155351",
+  "sample": "PHercParis4",
+  "segment": "20231106155351",
+  "surface_volume": "PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231106155351/ink-detection/PHercParis4-20231106155351-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231210121321",
+  "sample": "PHercParis4",
+  "segment": "20231210121321",
+  "surface_volume": "PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231210121321/ink-detection/PHercParis4-20231210121321-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ },
+ {
+  "name": "s1_20231221180251",
+  "sample": "PHercParis4",
+  "segment": "20231221180251",
+  "surface_volume": "PHercParis4/segments/20231221180251/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr",
+  "prediction": "PHercParis4/segments/20231221180251/ink-detection/PHercParis4-20231221180251-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+ }
+]
